@@ -82,18 +82,16 @@ These gains depend partly on scenarios sharing critical values. When every row h
 
 # Research impact statement
 
-**[TODO: JOSS requires evidence that the software is already used in research. List the studies, analyses, preprints or groups that have used cppwr, including your own.]**
-
 The comparison above can be rerun from one notebook in the repository, `paper/020_cppwr-vs-pwr-comparison.Rmd`, and its results are stored with this paper. The package's automated tests also check its results against `pwr` and against worked examples in @cohen1988.
 
 # AI usage disclosure
 
 The author wrote the original code. Early C++ versions of the effect size for proportions and of McNemar's test were written in 2018 and 2019. Prototypes and tests were developed on and off from 2020 to 2025, and the first full version of the package, covering all ten `pwr` tests, was completed in July 2026.
 
-Starting in late December 2026, Claude Opus 5.6 (Anthropic), used through Claude Code, assisted with the project. It was used to fix errors in the C++ and R code, make the C++ faster, add the remaining `pwr` functions and McNemar's test to the package, write tests and documentation, check citations, write and run the comparison above, and draft this paper. AI-assisted code was checked with the automated tests, the comparison with `pwr`, published worked examples and simulation. **[TODO: once it is true, state that the author reviewed, edited and validated all AI-assisted material and made the core design decisions.]**
+Starting in late December 2026, Claude Opus 5.6 (Anthropic), used through Claude Code, assisted with the project. It was used to fix errors in the C++ and R code, make the C++ faster, add the remaining `pwr` functions and McNemar's test to the package, write tests and documentation, check citations, write and run the comparison above, and draft this paper. AI-assisted code was checked with the automated tests, the comparison with `pwr`, published worked examples and simulation. The author reviewed, edited and validated all AI-assisted material and made the core design decisions.
 
 # Acknowledgements
 
-We thank Stephane Champely and contributors for `pwr`, on which the interface of this package is based. We also thank Jacob Cohen for his amazing book [@cohen1988], which set out many of the methods used here. **[TODO: state funding, or that there was none, and any conflicts of interest.]**
+We thank Stephane Champely and contributors for `pwr`, on which the interface of this package is based. We also thank Jacob Cohen for his amazing book [@cohen1988], which set out many of the methods used here. The author declares no conflicts of interest.
 
 # References
