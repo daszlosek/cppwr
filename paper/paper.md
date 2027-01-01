@@ -51,31 +51,32 @@ In R, `pwr` [@champely2020] covers the tests in @cohen1988. `WebPower` [@zhang20
 
 # Comparison with pwr
 
-We compared `cppwr` 0.1.0 with `pwr` 1.3-0 in R 4.5.1 on a Windows laptop (Intel Core Ultra 9 288V). For each of the ten tests we drew 10,000 random scenarios covering small to large effects and sample sizes from 5 to 500, at a 5% significance level. For the eight tests with one sample size, we also solved for it in 1,000 random scenarios with target power between 0.50 and 0.99. Times are medians of repeated runs.
+We compared `cppwr` 0.1.0 with `pwr` 1.3-0 in R 4.5.1 on a Windows laptop (Intel Core Ultra 9 288V). For each of the ten tests we drew 10,000 random scenarios covering small to large effects and sample sizes from 5 to 500, at a 5% significance level. For the eight tests with one sample size, we also solved for it in 1,000 random scenarios with target power between 0.50 and 0.99.
 
-**Agreement.** Across all tests and, where available, all three alternative hypotheses, the largest difference in power was $9.8 \times 10^{-10}$. Both packages solved all 8,000 sample size problems. Putting each unrounded answer back into `pwr`'s own power function missed the target by up to $3.3 \times 10^{-6}$ for `pwr` and $8.7 \times 10^{-10}$ for `cppwr`. The whole-number sample sizes were the same in 7,999 problems. In the other, `pwr`'s answer was off by one and `cppwr`'s was correct, so the extra precision rarely matters in practice.
+**Agreement.** Across all tests and, where available, all three alternative hypotheses, the largest difference in power was $9.8 \times 10^{-10}$. Both packages solved all 8,000 sample size problems. Putting each unrounded answer back into `pwr`'s own power function missed the target by up to $3.7 \times 10^{-6}$ for `pwr` and $8.6 \times 10^{-10}$ for `cppwr`. The whole-number sample sizes were the same every time, so the extra precision rarely matters in practice.
 
-**Speed of power calculations.** We timed the `cppwr` grid functions against `pwr` called once per scenario in a loop, and against `pwr` given all scenarios in one vector call. Each timing used a new significance level close to 5%, so that `cppwr` could not reuse critical values from an earlier run. \autoref{tab:results} shows the results for 10,000 scenarios.
+**Speed of power calculations.** We timed the `cppwr` grid functions against `pwr` called once per scenario in a loop, and against `pwr` given all scenarios in one vector call. Because timings vary between runs, we repeated everything in 10 separate R sessions, each with new random scenarios and a random test order. We calculated the speedup within each session and report the median and full range across sessions. Each timing used a new significance level close to 5%, so that `cppwr` could not reuse critical values from an earlier run. \autoref{tab:results} shows the results for 10,000 scenarios.
 
-: Speedup of the cppwr grid functions over pwr for 10,000 power calculations. Values above 1x mean cppwr is faster. Ranges cover the tests in each row, and times are medians of 11 runs. \label{tab:results}
+: Speedup of the cppwr grid functions over pwr for 10,000 power calculations: median (range) over 10 R sessions and the tests in each row. Values above 1x mean cppwr is faster. Times are medians. \label{tab:results}
 
 | Tests (pwr names) | Speedup vs looping pwr | Speedup vs one vector call to pwr | pwr loop (ms) | pwr vector (ms) | cppwr (ms) |
-|:------------------|------:|-----------:|------:|------:|------:|
-| 2p, 2p2n, p, norm | 143–164x | 1.5–1.7x | 260–329 | 2.6–3.4 | 1.6–2.2 |
-| chisq             | 82x      | 23x      | 309     | 87      | 3.7     |
-| r                 | 81x      | 3.1x     | 394     | 15      | 4.9     |
-| t, t2n            | 40–54x   | 3.1–3.4x | 348–406 | 26–27   | 7.6–8.8 |
-| anova, f2         | 20–39x   | 3.0–5.5x | 244–299 | 37–42   | 7.6–12  |
+|:------------------|---------------:|----------------:|------:|------:|------:|
+| 2p, 2p2n, p, norm | 137x (124–151) | 1.6x (1.5–1.8) | 217 | 2.6 | 1.6 |
+| chisq             | 80x (75–84)    | 24x (23–25)    | 250 | 76  | 3.2 |
+| r                 | 64x (57–68)    | 2.7x (2.5–2.9) | 233 | 9.8 | 3.7 |
+| t, t2n            | 46x (41–54)    | 3.4x (3.3–3.8) | 266 | 20  | 5.8 |
+| anova             | 35x (33–38)    | 5.7x (5.3–5.9) | 212 | 34 | 6.1 |
+| f2                | 18x (17–19)    | 2.9x (2.8–3.0) | 210 | 34 | 12 |
 
-`cppwr` was 20 to 164 times faster than a loop. Much of that comes from avoiding repeated function calls, which `pwr` users can also do by passing vectors. Against a vector call, `cppwr` was still faster for every test, by 1.5 to 23 times, and this held at every size from 1 to 100,000 scenarios (\autoref{fig:speed}).
+`cppwr` was typically 18 to 137 times faster than a loop. Much of that comes from avoiding repeated function calls, which `pwr` users can also do by passing vectors. Against a vector call, `cppwr` was typically 1.6 to 24 times faster. It was faster for every test in every session, at every size from 1 to 100,000 scenarios (\autoref{fig:speed}).
 
-These gains depend partly on scenarios sharing critical values. When every row had its own significance level, so that none could be reused, `cppwr` was 1.1 to 2.4 times faster than a vector call for nine tests and 13 times faster for the chi-squared test. One-sided *t* tests, which cannot use the noncentral *F* shortcut, were 1.2 to 1.3 times faster. In absolute terms, both packages evaluated 10,000 scenarios in under 0.1 seconds when vectorized, so the difference matters mainly for very large grids.
+These gains depend partly on scenarios sharing critical values. When every row had its own significance level, so that none could be reused, the speedup over a vector call fell to about 1.1 times for correlations (range 1.05 to 1.2), 1.7 to 2.2 times for the other tests and 11 times for the chi-squared test. One-sided *t* tests, which cannot use the noncentral *F* shortcut, were 1.3 times faster (range 1.2 to 1.4). In absolute terms, both packages evaluated 10,000 scenarios in under 0.1 seconds when vectorized, so the difference matters mainly for very large grids.
 
-![Speedup of the cppwr grid functions over pwr, by number of scenarios. Values above 1x (dashed line) mean cppwr is faster. Loops were timed up to 10,000 scenarios.\label{fig:speed}](speedup.png){ width=100% }
+![Speedup of the cppwr grid functions over pwr, by number of scenarios. Points are medians and bars show the full range over 10 R sessions. Values above 1x (dashed line) mean cppwr is faster. Loops were timed up to 10,000 scenarios.\label{fig:speed}](speedup.png){ width=100% }
 
-**Speed of sample size calculations.** Here neither package is vectorized, so each scenario needs its own call. `cppwr` was faster for all eight tests: 7.0 to 10 times for proportions, the normal mean, correlations and chi-squared tests, and 2.6 to 3.6 times for *t* tests, analysis of variance and linear models.
+**Speed of sample size calculations.** Here neither package is vectorized, so each scenario needs its own call. `cppwr` was faster for all eight tests in every session. Typical speedups were 6.6 to 8.7 times for proportions, the normal mean, correlations and chi-squared tests, and 2.7 to 4.6 times for linear models, analysis of variance and *t* tests. Across all tests and sessions they ranged from 2.5 to 9.4 times.
 
-**McNemar's test.** With no `pwr` function to compare against, we simulated 20,000 datasets for each of 33 scenarios with 50 to 200 pairs. The calculated power differed from the simulated power by 0.014 on average and by 0.054 at most. The largest gap was at 50 pairs, where the normal approximation understated power (0.79 calculated, 0.85 simulated).
+**McNemar's test.** With no `pwr` function to compare against, we simulated 20,000 datasets for each of 33 scenarios with 50 to 200 pairs. The calculated power differed from the simulated power by 0.015 on average and by 0.052 at most. The largest gap was at 50 pairs, where the normal approximation understated power (0.79 calculated, 0.84 simulated).
 
 # Research impact statement
 

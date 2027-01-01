@@ -62,10 +62,10 @@ As in `pwr`:
 The `cppwr_grid_*` functions return a plain vector of powers for equal-length
 inputs, in one C++ loop. `pwr` also accepts vectors, so the fair comparison is a
 vector call, not a loop over `pwr`. Against that, for 10,000 two-sided scenarios,
-`cppwr` is about 23 times faster for chi-squared, 3 to 5.5 times for t tests,
-correlation, ANOVA and linear models, and 1.5 times for proportions and the normal
-mean. The gain is smaller when every row has a different `sig.level`, and for
-one-sided t tests.
+`cppwr` is about 24 times faster for chi-squared, 3 to 6 times for t tests,
+correlation, ANOVA and linear models, and 1.6 times for proportions and the normal
+mean (medians over 10 R sessions). The gain is smaller when every row has a
+different `sig.level`, and for one-sided t tests.
 
 ```r
 grid  <- expand.grid(h = seq(.05, .95, len = 300), n = 2:301)

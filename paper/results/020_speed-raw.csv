@@ -1,221 +1,2601 @@
-"test","scenarios","method","repeats","median_ms","q1_ms","q3_ms"
-"Two proportions",1,"pwr_loop",100,0.0327,0.031275,0.036675
-"Two proportions",1,"pwr_vector",100,0.0236,0.0223,0.025925
-"Two proportions",1,"cppwr_grid",100,0.00645,0.0059,0.0074
-"Two proportions",1,"cppwr_loop",100,0.0328,0.030575,0.04005
-"Two proportions, unequal n",1,"pwr_loop",100,0.02825,0.0277,0.029825
-"Two proportions, unequal n",1,"pwr_vector",100,0.0198,0.0193,0.0211
-"Two proportions, unequal n",1,"cppwr_grid",100,0.0052,0.005,0.0057
-"Two proportions, unequal n",1,"cppwr_loop",100,0.0275,0.0266,0.030275
-"One proportion",1,"pwr_loop",100,0.02855,0.027175,0.02955
-"One proportion",1,"pwr_vector",100,0.0201,0.019375,0.0224
-"One proportion",1,"cppwr_grid",100,0.0056,0.0051,0.0061
-"One proportion",1,"cppwr_loop",100,0.02745,0.0253,0.031825
-"Normal mean",1,"pwr_loop",100,0.0297,0.027875,0.033275
-"Normal mean",1,"pwr_vector",100,0.0213,0.0195,0.024025
-"Normal mean",1,"cppwr_grid",100,0.0059,0.005175,0.0068
-"Normal mean",1,"cppwr_loop",100,0.02895,0.0268,0.038775
-"Correlation",1,"pwr_loop",100,0.0278,0.0273,0.0291
-"Correlation",1,"pwr_vector",100,0.02045,0.0196,0.0214
-"Correlation",1,"cppwr_grid",100,0.00595,0.0057,0.0063
-"Correlation",1,"cppwr_loop",100,0.026,0.024875,0.0277
-"One-way ANOVA",1,"pwr_loop",100,0.0282,0.026175,0.030125
-"One-way ANOVA",1,"pwr_vector",100,0.0199,0.0178,0.02095
-"One-way ANOVA",1,"cppwr_grid",100,0.0048,0.0044,0.0053
-"One-way ANOVA",1,"cppwr_loop",100,0.0283,0.0261,0.030075
-"Chi-squared",1,"pwr_loop",100,0.0319,0.028975,0.037875
-"Chi-squared",1,"pwr_vector",100,0.022,0.0208,0.02515
-"Chi-squared",1,"cppwr_grid",100,0.0045,0.0042,0.0051
-"Chi-squared",1,"cppwr_loop",100,0.02725,0.0253,0.034625
-"Linear model",1,"pwr_loop",100,0.0257,0.025,0.02705
-"Linear model",1,"pwr_vector",100,0.01765,0.0173,0.0183
-"Linear model",1,"cppwr_grid",100,0.0058,0.0055,0.0061
-"Linear model",1,"cppwr_loop",100,0.0261,0.025475,0.0279
-"t test",1,"pwr_loop",100,0.03915,0.0361,0.04285
-"t test",1,"pwr_vector",100,0.0295,0.0277,0.031425
-"t test",1,"cppwr_grid",100,0.00935,0.0086,0.0105
-"t test",1,"cppwr_loop",100,0.0376,0.0344,0.043675
-"t test, unequal n",1,"pwr_loop",100,0.0346,0.032575,0.03845
-"t test, unequal n",1,"pwr_vector",100,0.02565,0.023975,0.030975
-"t test, unequal n",1,"cppwr_grid",100,0.0075,0.007,0.00835
-"t test, unequal n",1,"cppwr_loop",100,0.0329,0.03055,0.0395
-"Two proportions",10,"pwr_loop",100,0.2146,0.18925,0.255675
-"Two proportions",10,"pwr_vector",100,0.0244,0.021975,0.02835
-"Two proportions",10,"cppwr_grid",100,0.00785,0.006575,0.0095
-"Two proportions",10,"cppwr_loop",100,0.1857,0.1624,0.218875
-"Two proportions, unequal n",10,"pwr_loop",100,0.20735,0.195975,0.2296
-"Two proportions, unequal n",10,"pwr_vector",100,0.0247,0.0231,0.027325
-"Two proportions, unequal n",10,"cppwr_grid",100,0.0077,0.0071,0.0088
-"Two proportions, unequal n",10,"cppwr_loop",100,0.18715,0.1744,0.204575
-"One proportion",10,"pwr_loop",100,0.1937,0.17745,0.2289
-"One proportion",10,"pwr_vector",100,0.02415,0.021075,0.02905
-"One proportion",10,"cppwr_grid",100,0.0075,0.0064,0.009275
-"One proportion",10,"cppwr_loop",100,0.17275,0.157675,0.201
-"Normal mean",10,"pwr_loop",100,0.19015,0.17985,0.253825
-"Normal mean",10,"pwr_vector",100,0.0229,0.020875,0.027925
-"Normal mean",10,"cppwr_grid",100,0.0073,0.0065,0.0089
-"Normal mean",10,"cppwr_loop",100,0.1669,0.1565,0.2195
-"Correlation",10,"pwr_loop",100,0.20605,0.19795,0.245075
-"Correlation",10,"pwr_vector",100,0.033,0.0309,0.039125
-"Correlation",10,"cppwr_grid",100,0.0146,0.0134,0.016825
-"Correlation",10,"cppwr_loop",100,0.17845,0.1681,0.203625
-"One-way ANOVA",10,"pwr_loop",100,0.1866,0.181225,0.196375
-"One-way ANOVA",10,"pwr_vector",100,0.0486,0.04675,0.05155
-"One-way ANOVA",10,"cppwr_grid",100,0.0215,0.021,0.0222
-"One-way ANOVA",10,"cppwr_loop",100,0.18595,0.176275,0.199825
-"Chi-squared",10,"pwr_loop",100,0.21945,0.2054,0.231475
-"Chi-squared",10,"pwr_vector",100,0.08085,0.0781,0.0878
-"Chi-squared",10,"cppwr_grid",100,0.0081,0.0075,0.00945
-"Chi-squared",10,"cppwr_loop",100,0.1751,0.1638,0.190575
-"Linear model",10,"pwr_loop",100,0.18165,0.1766,0.205275
-"Linear model",10,"pwr_vector",100,0.0485,0.046575,0.05205
-"Linear model",10,"cppwr_grid",100,0.0231,0.022375,0.02765
-"Linear model",10,"cppwr_loop",100,0.18445,0.17465,0.20515
-"t test",10,"pwr_loop",100,0.2475,0.2366,0.28325
-"t test",10,"pwr_vector",100,0.04625,0.041975,0.060125
-"t test",10,"cppwr_grid",100,0.0193,0.0176,0.024975
-"t test",10,"cppwr_loop",100,0.218,0.201775,0.317
-"t test, unequal n",10,"pwr_loop",100,0.2758,0.25815,0.365375
-"t test, unequal n",10,"pwr_vector",100,0.05495,0.04665,0.085875
-"t test, unequal n",10,"cppwr_grid",100,0.0213,0.018675,0.028425
-"t test, unequal n",10,"cppwr_loop",100,0.25355,0.229975,0.4017
-"Two proportions",100,"pwr_loop",100,2.74795,2.285575,3.86555
-"Two proportions",100,"pwr_vector",100,0.07075,0.057175,0.102175
-"Two proportions",100,"cppwr_grid",100,0.03285,0.0246,0.04245
-"Two proportions",100,"cppwr_loop",100,2.1114,1.887825,2.946425
-"Two proportions, unequal n",100,"pwr_loop",100,2.07245,1.9266,2.98645
-"Two proportions, unequal n",100,"pwr_vector",100,0.05955,0.0539,0.07645
-"Two proportions, unequal n",100,"cppwr_grid",100,0.0296,0.0241,0.040625
-"Two proportions, unequal n",100,"cppwr_loop",100,1.81775,1.70495,2.239225
-"One proportion",100,"pwr_loop",100,1.9623,1.772825,3.2459
-"One proportion",100,"pwr_vector",100,0.0494,0.044325,0.06715
-"One proportion",100,"cppwr_grid",100,0.02365,0.019975,0.030275
-"One proportion",100,"cppwr_loop",100,1.59995,1.492475,1.9909
-"Normal mean",100,"pwr_loop",100,2.1278,1.788025,3.25555
-"Normal mean",100,"pwr_vector",100,0.05365,0.048125,0.074075
-"Normal mean",100,"cppwr_grid",100,0.0249,0.02095,0.0331
-"Normal mean",100,"cppwr_loop",100,1.63695,1.518075,2.338375
-"Correlation",100,"pwr_loop",100,2.1627,1.963075,2.8825
-"Correlation",100,"pwr_vector",100,0.124,0.1157,0.137825
-"Correlation",100,"cppwr_grid",100,0.08405,0.077775,0.097725
-"Correlation",100,"cppwr_loop",100,1.80205,1.64395,2.525125
-"One-way ANOVA",100,"pwr_loop",100,1.87525,1.751225,2.533025
-"One-way ANOVA",100,"pwr_vector",100,0.3194,0.3064,0.354375
-"One-way ANOVA",100,"cppwr_grid",100,0.15635,0.14855,0.173125
-"One-way ANOVA",100,"cppwr_loop",100,1.8125,1.687775,2.7817
-"Chi-squared",100,"pwr_loop",100,2.3976,2.0762,3.192125
-"Chi-squared",100,"pwr_vector",100,0.71255,0.684,0.845975
-"Chi-squared",100,"cppwr_grid",100,0.04185,0.03665,0.053875
-"Chi-squared",100,"cppwr_loop",100,1.6736,1.561975,2.0898
-"Linear model",100,"pwr_loop",100,2.19135,1.981825,2.59865
-"Linear model",100,"pwr_vector",100,0.39755,0.360725,0.45055
-"Linear model",100,"cppwr_grid",100,0.1932,0.177375,0.20905
-"Linear model",100,"cppwr_loop",100,2.05615,1.88795,2.470425
-"t test",100,"pwr_loop",100,3.35165,2.806475,4.084525
-"t test",100,"pwr_vector",100,0.2709,0.244075,0.326725
-"t test",100,"cppwr_grid",100,0.13425,0.109275,0.1614
-"t test",100,"cppwr_loop",100,2.59375,2.237025,3.638575
-"t test, unequal n",100,"pwr_loop",100,2.61325,2.203775,3.3983
-"t test, unequal n",100,"pwr_vector",100,0.25355,0.2248,0.302875
-"t test, unequal n",100,"cppwr_grid",100,0.11795,0.105825,0.138725
-"t test, unequal n",100,"cppwr_loop",100,2.20975,1.94465,2.7171
-"Two proportions",1000,"pwr_loop",20,27.70865,24.170075,28.479825
-"Two proportions",1000,"pwr_vector",20,0.36015,0.33435,0.3728
-"Two proportions",1000,"cppwr_grid",20,0.2027,0.19565,0.211
-"Two proportions",1000,"cppwr_loop",20,24.4734,22.313425,26.361475
-"Two proportions, unequal n",1000,"pwr_loop",20,31.04675,27.391825,32.51115
-"Two proportions, unequal n",1000,"pwr_vector",20,0.37415,0.347725,0.3951
-"Two proportions, unequal n",1000,"cppwr_grid",20,0.2135,0.205625,0.25505
-"Two proportions, unequal n",1000,"cppwr_loop",20,27.3913,24.236075,30.6847
-"One proportion",1000,"pwr_loop",20,27.16745,24.8896,30.4675
-"One proportion",1000,"pwr_vector",20,0.31435,0.29505,0.3576
-"One proportion",1000,"cppwr_grid",20,0.19895,0.1898,0.205025
-"One proportion",1000,"cppwr_loop",20,22.775,21.013575,25.084125
-"Normal mean",1000,"pwr_loop",20,27.2659,25.0906,29.352325
-"Normal mean",1000,"pwr_vector",20,0.37185,0.350275,0.44255
-"Normal mean",1000,"cppwr_grid",20,0.1987,0.193625,0.2069
-"Normal mean",1000,"cppwr_loop",20,21.74685,20.54515,24.9644
-"Correlation",1000,"pwr_loop",20,29.4449,27.4984,31.904475
-"Correlation",1000,"pwr_vector",20,1.17325,1.1096,1.249875
-"Correlation",1000,"cppwr_grid",20,0.6405,0.629775,0.665875
-"Correlation",1000,"cppwr_loop",20,23.31505,21.620075,25.89135
-"One-way ANOVA",1000,"pwr_loop",20,24.9576,23.857975,26.4011
-"One-way ANOVA",1000,"pwr_vector",20,3.88505,3.775,4.330675
-"One-way ANOVA",1000,"cppwr_grid",20,1.14825,1.132075,1.3106
-"One-way ANOVA",1000,"cppwr_loop",20,21.7712,21.017825,23.030825
-"Chi-squared",1000,"pwr_loop",20,29.8293,27.7419,32.69435
-"Chi-squared",1000,"pwr_vector",20,9.20455,8.596525,9.839125
-"Chi-squared",1000,"cppwr_grid",20,0.35375,0.344075,0.376925
-"Chi-squared",1000,"cppwr_loop",20,20.77105,19.38015,22.615275
-"Linear model",1000,"pwr_loop",20,25.9291,24.62655,28.2563
-"Linear model",1000,"pwr_vector",20,3.8619,3.571625,4.4538
-"Linear model",1000,"cppwr_grid",20,1.70555,1.6776,2.1086
-"Linear model",1000,"cppwr_loop",20,25.67025,23.817725,27.555175
-"t test",1000,"pwr_loop",20,36.4393,33.005775,38.92135
-"t test",1000,"pwr_vector",20,2.3371,2.100675,2.8628
-"t test",1000,"cppwr_grid",20,0.7346,0.704575,0.7772
-"t test",1000,"cppwr_loop",20,28.14845,25.61735,29.94855
-"t test, unequal n",1000,"pwr_loop",20,30.6386,27.60285,32.927375
-"t test, unequal n",1000,"pwr_vector",20,2.23315,2.1196,2.463175
-"t test, unequal n",1000,"cppwr_grid",20,0.8388,0.787825,0.99855
-"t test, unequal n",1000,"cppwr_loop",20,25.05465,23.30005,26.718275
-"Two proportions",10000,"pwr_loop",11,328.7124,317.51275,345.213
-"Two proportions",10000,"pwr_vector",11,3.0849,3.0056,4.54165
-"Two proportions",10000,"cppwr_grid",11,1.9998,1.8616,2.63935
-"Two proportions",10000,"cppwr_loop",11,264.8333,244.931,270.20455
-"Two proportions, unequal n",10000,"pwr_loop",11,315.6346,302.0207,352.2332
-"Two proportions, unequal n",10000,"pwr_vector",11,3.4186,3.1894,3.75375
-"Two proportions, unequal n",10000,"cppwr_grid",11,2.2057,1.83075,2.28455
-"Two proportions, unequal n",10000,"cppwr_loop",11,275.4337,263.96935,324.65265
-"One proportion",10000,"pwr_loop",11,260.238,245.99085,272.13065
-"One proportion",10000,"pwr_vector",11,2.6466,2.52265,2.83355
-"One proportion",10000,"cppwr_grid",11,1.6097,1.57535,1.6906
-"One proportion",10000,"cppwr_loop",11,222.025,206.492,232.06775
-"Normal mean",10000,"pwr_loop",11,296.5545,244.20825,316.6512
-"Normal mean",10000,"pwr_vector",11,3.0971,2.78075,3.45415
-"Normal mean",10000,"cppwr_grid",11,1.8213,1.6353,2.1139
-"Normal mean",10000,"cppwr_loop",11,219.7464,208.0145,270.74675
-"Correlation",10000,"pwr_loop",11,394.1398,348.9601,418.37375
-"Correlation",10000,"pwr_vector",11,14.9122,13.91,17.28395
-"Correlation",10000,"cppwr_grid",11,4.871,4.63255,5.4555
-"Correlation",10000,"cppwr_loop",11,303.1033,281.1713,310.49005
-"One-way ANOVA",10000,"pwr_loop",11,298.6881,278.0736,324.1961
-"One-way ANOVA",10000,"pwr_vector",11,42.0641,40.0531,44.5649
-"One-way ANOVA",10000,"cppwr_grid",11,7.6076,7.40925,8.66935
-"One-way ANOVA",10000,"cppwr_loop",11,269.3432,238.3587,303.9516
-"Chi-squared",10000,"pwr_loop",11,308.6968,296.2894,336.53595
-"Chi-squared",10000,"pwr_vector",11,86.8934,83.4055,90.9676
-"Chi-squared",10000,"cppwr_grid",11,3.7499,3.38655,3.94675
-"Chi-squared",10000,"cppwr_loop",11,228.4561,212.95545,233.9588
-"Linear model",10000,"pwr_loop",11,243.9412,230.03735,270.79765
-"Linear model",10000,"pwr_vector",11,36.675,36.21565,38.0644
-"Linear model",10000,"cppwr_grid",11,12.3074,12.1654,12.9811
-"Linear model",10000,"cppwr_loop",11,269.2289,251.088,301.18855
-"t test",10000,"pwr_loop",11,406.0124,381.55915,490.7751
-"t test",10000,"pwr_vector",11,26.0351,24.33285,30.0984
-"t test",10000,"cppwr_grid",11,7.5843,6.7231,7.8829
-"t test",10000,"cppwr_loop",11,368.6314,337.21555,444.96495
-"t test, unequal n",10000,"pwr_loop",11,348.1579,334.93405,418.6708
-"t test, unequal n",10000,"pwr_vector",11,27.0376,24.72855,37.8491
-"t test, unequal n",10000,"cppwr_grid",11,8.8105,7.2438,10.10645
-"t test, unequal n",10000,"cppwr_loop",11,311.9703,274.8309,476.3265
-"Two proportions",1e+05,"pwr_vector",7,35.6142,33.1616,35.90645
-"Two proportions",1e+05,"cppwr_grid",7,22.5162,21.4099,23.1925
-"Two proportions, unequal n",1e+05,"pwr_vector",7,35.4509,33.60835,41.5672
-"Two proportions, unequal n",1e+05,"cppwr_grid",7,23.1098,19.80825,24.885
-"One proportion",1e+05,"pwr_vector",7,26.0721,25.74965,26.9807
-"One proportion",1e+05,"cppwr_grid",7,16.9542,16.7155,17.7637
-"Normal mean",1e+05,"pwr_vector",7,28.4392,27.565,33.63405
-"Normal mean",1e+05,"cppwr_grid",7,17.6088,17.0438,18.3956
-"Correlation",1e+05,"pwr_vector",7,126.0375,114.71055,133.2894
-"Correlation",1e+05,"cppwr_grid",7,44.7812,41.41775,50.7562
-"One-way ANOVA",1e+05,"pwr_vector",7,501.4319,487.163,587.0292
-"One-way ANOVA",1e+05,"cppwr_grid",7,75.4244,71.23615,80.2499
-"Chi-squared",1e+05,"pwr_vector",7,865.1986,828.6746,980.59395
-"Chi-squared",1e+05,"cppwr_grid",7,41.1567,35.99635,44.6312
-"Linear model",1e+05,"pwr_vector",7,355.5378,344.5914,472.1201
-"Linear model",1e+05,"cppwr_grid",7,127.0242,113.2534,136.4819
-"t test",1e+05,"pwr_vector",7,239.1266,233.92955,248.70735
-"t test",1e+05,"cppwr_grid",7,65.651,64.347,67.32995
-"t test, unequal n",1e+05,"pwr_vector",7,202.5513,196.7019,210.0571
-"t test, unequal n",1e+05,"cppwr_grid",7,59.5878,58.0267,66.98185
+"session","case","test","scenarios","method","median_ms"
+1,"one-sided","t test",10000,"pwr_vector",13.608
+1,"one-sided","t test",10000,"cppwr_grid",11.0741
+1,"standard","One-way ANOVA",1000,"pwr_loop",22.3214
+1,"standard","One-way ANOVA",1000,"pwr_vector",3.1703
+1,"standard","One-way ANOVA",1000,"cppwr_grid",0.9696
+1,"standard","One-way ANOVA",1000,"cppwr_loop",20.5787
+1,"standard","Two proportions",100,"pwr_loop",1.96065
+1,"standard","Two proportions",100,"pwr_vector",0.05235
+1,"standard","Two proportions",100,"cppwr_grid",0.0248
+1,"standard","Two proportions",100,"cppwr_loop",1.50965
+1,"sample size","Chi-squared",1000,"pwr_loop",289.9648
+1,"sample size","Chi-squared",1000,"cppwr_loop",33.7685
+1,"sample size","Linear model",1000,"pwr_loop",234.7913
+1,"sample size","Linear model",1000,"cppwr_loop",84.5519
+1,"standard","Two proportions, unequal n",10000,"pwr_loop",235.2116
+1,"standard","Two proportions, unequal n",10000,"pwr_vector",2.6988
+1,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.5943
+1,"standard","Two proportions, unequal n",10000,"cppwr_loop",211.1521
+1,"standard","Two proportions, unequal n",1000,"pwr_loop",20.4287
+1,"standard","Two proportions, unequal n",1000,"pwr_vector",0.2908
+1,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.1592
+1,"standard","Two proportions, unequal n",1000,"cppwr_loop",19.664
+1,"standard","Two proportions, unequal n",100,"pwr_loop",1.8524
+1,"standard","Two proportions, unequal n",100,"pwr_vector",0.0531
+1,"standard","Two proportions, unequal n",100,"cppwr_grid",0.02485
+1,"standard","Two proportions, unequal n",100,"cppwr_loop",1.67755
+1,"standard","Two proportions, unequal n",1e+05,"pwr_vector",26.0037
+1,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",15.2419
+1,"standard","Linear model",1000,"pwr_loop",19.1411
+1,"standard","Linear model",1000,"pwr_vector",3.1336
+1,"standard","Linear model",1000,"cppwr_grid",1.5233
+1,"standard","Linear model",1000,"cppwr_loop",18.3914
+1,"sample size","One-way ANOVA",1000,"pwr_loop",249.2481
+1,"sample size","One-way ANOVA",1000,"cppwr_loop",69.0088
+1,"standard","t test",1,"pwr_loop",0.032
+1,"standard","t test",1,"pwr_vector",0.02415
+1,"standard","t test",1,"cppwr_grid",0.0076
+1,"standard","t test",1,"cppwr_loop",0.0293
+1,"different sig.level","t test",10000,"pwr_vector",18.6195
+1,"different sig.level","t test",10000,"cppwr_grid",10.1526
+1,"standard","t test",10000,"pwr_loop",257.1351
+1,"standard","t test",10000,"pwr_vector",18.6074
+1,"standard","t test",10000,"cppwr_grid",5.1398
+1,"standard","t test",10000,"cppwr_loop",217.6286
+1,"standard","Correlation",100,"pwr_loop",1.9292
+1,"standard","Correlation",100,"pwr_vector",0.12085
+1,"standard","Correlation",100,"cppwr_grid",0.0838
+1,"standard","Correlation",100,"cppwr_loop",1.576
+1,"standard","Chi-squared",1000,"pwr_loop",23.1353
+1,"standard","Chi-squared",1000,"pwr_vector",7.7163
+1,"standard","Chi-squared",1000,"cppwr_grid",0.3158
+1,"standard","Chi-squared",1000,"cppwr_loop",16.9368
+1,"standard","Normal mean",1000,"pwr_loop",19.1334
+1,"standard","Normal mean",1000,"pwr_vector",0.2491
+1,"standard","Normal mean",1000,"cppwr_grid",0.1639
+1,"standard","Normal mean",1000,"cppwr_loop",16.0905
+1,"different sig.level","One proportion",10000,"pwr_vector",3.0789
+1,"different sig.level","One proportion",10000,"cppwr_grid",1.8164
+1,"standard","One proportion",10,"pwr_loop",0.184
+1,"standard","One proportion",10,"pwr_vector",0.0216
+1,"standard","One proportion",10,"cppwr_grid",0.0069
+1,"standard","One proportion",10,"cppwr_loop",0.1634
+1,"sample size","Correlation",1000,"pwr_loop",254.6248
+1,"sample size","Correlation",1000,"cppwr_loop",37.1372
+1,"standard","Two proportions, unequal n",1,"pwr_loop",0.0269
+1,"standard","Two proportions, unequal n",1,"pwr_vector",0.019
+1,"standard","Two proportions, unequal n",1,"cppwr_grid",0.0053
+1,"standard","Two proportions, unequal n",1,"cppwr_loop",0.02625
+1,"sample size","Normal mean",1000,"pwr_loop",185.937
+1,"sample size","Normal mean",1000,"cppwr_loop",21.7466
+1,"standard","One-way ANOVA",10000,"pwr_loop",201.7907
+1,"standard","One-way ANOVA",10000,"pwr_vector",31.6361
+1,"standard","One-way ANOVA",10000,"cppwr_grid",5.7103
+1,"standard","One-way ANOVA",10000,"cppwr_loop",179.6805
+1,"sample size","One proportion",1000,"pwr_loop",189.348
+1,"sample size","One proportion",1000,"cppwr_loop",20.8844
+1,"standard","Correlation",1e+05,"pwr_vector",90.5446
+1,"standard","Correlation",1e+05,"cppwr_grid",37.2694
+1,"standard","t test",10,"pwr_loop",0.24565
+1,"standard","t test",10,"pwr_vector",0.04215
+1,"standard","t test",10,"cppwr_grid",0.0174
+1,"standard","t test",10,"cppwr_loop",0.20235
+1,"different sig.level","One-way ANOVA",10000,"pwr_vector",32.9327
+1,"different sig.level","One-way ANOVA",10000,"cppwr_grid",15.1706
+1,"standard","Chi-squared",10,"pwr_loop",0.23185
+1,"standard","Chi-squared",10,"pwr_vector",0.09915
+1,"standard","Chi-squared",10,"cppwr_grid",0.00785
+1,"standard","Chi-squared",10,"cppwr_loop",0.1613
+1,"standard","Two proportions",10000,"pwr_loop",203.0163
+1,"standard","Two proportions",10000,"pwr_vector",2.4483
+1,"standard","Two proportions",10000,"cppwr_grid",1.5507
+1,"standard","Two proportions",10000,"cppwr_loop",185.1342
+1,"different sig.level","Normal mean",10000,"pwr_vector",3.4132
+1,"different sig.level","Normal mean",10000,"cppwr_grid",1.96
+1,"standard","One proportion",10000,"pwr_loop",205.2348
+1,"standard","One proportion",10000,"pwr_vector",2.365
+1,"standard","One proportion",10000,"cppwr_grid",1.5113
+1,"standard","One proportion",10000,"cppwr_loop",188.6011
+1,"standard","t test",1000,"pwr_loop",27.3457
+1,"standard","t test",1000,"pwr_vector",2.022
+1,"standard","t test",1000,"cppwr_grid",0.7372
+1,"standard","t test",1000,"cppwr_loop",21.4681
+1,"standard","t test",1e+05,"pwr_vector",196.5001
+1,"standard","t test",1e+05,"cppwr_grid",50.8148
+1,"standard","Two proportions",10,"pwr_loop",0.1879
+1,"standard","Two proportions",10,"pwr_vector",0.0229
+1,"standard","Two proportions",10,"cppwr_grid",0.0071
+1,"standard","Two proportions",10,"cppwr_loop",0.165
+1,"standard","Two proportions",1000,"pwr_loop",20.0452
+1,"standard","Two proportions",1000,"pwr_vector",0.2741
+1,"standard","Two proportions",1000,"cppwr_grid",0.1775
+1,"standard","Two proportions",1000,"cppwr_loop",16.2946
+1,"standard","Linear model",10,"pwr_loop",0.1912
+1,"standard","Linear model",10,"pwr_vector",0.05385
+1,"standard","Linear model",10,"cppwr_grid",0.0214
+1,"standard","Linear model",10,"cppwr_loop",0.18165
+1,"sample size","Two proportions",1000,"pwr_loop",186.8155
+1,"sample size","Two proportions",1000,"cppwr_loop",22.8019
+1,"standard","Two proportions",1,"pwr_loop",0.02875
+1,"standard","Two proportions",1,"pwr_vector",0.0198
+1,"standard","Two proportions",1,"cppwr_grid",0.0057
+1,"standard","Two proportions",1,"cppwr_loop",0.02685
+1,"standard","One-way ANOVA",10,"pwr_loop",0.1916
+1,"standard","One-way ANOVA",10,"pwr_vector",0.0455
+1,"standard","One-way ANOVA",10,"cppwr_grid",0.0201
+1,"standard","One-way ANOVA",10,"cppwr_loop",0.1841
+1,"standard","Normal mean",1e+05,"pwr_vector",25.9494
+1,"standard","Normal mean",1e+05,"cppwr_grid",15.0831
+1,"standard","t test, unequal n",1000,"pwr_loop",22.1768
+1,"standard","t test, unequal n",1000,"pwr_vector",1.9773
+1,"standard","t test, unequal n",1000,"cppwr_grid",0.7445
+1,"standard","t test, unequal n",1000,"cppwr_loop",19.639
+1,"standard","Normal mean",10000,"pwr_loop",204.8963
+1,"standard","Normal mean",10000,"pwr_vector",2.6958
+1,"standard","Normal mean",10000,"cppwr_grid",1.5598
+1,"standard","Normal mean",10000,"cppwr_loop",179.0101
+1,"standard","Two proportions",1e+05,"pwr_vector",26.6642
+1,"standard","Two proportions",1e+05,"cppwr_grid",16.2376
+1,"standard","One proportion",1000,"pwr_loop",19.574
+1,"standard","One proportion",1000,"pwr_vector",0.2911
+1,"standard","One proportion",1000,"cppwr_grid",0.1639
+1,"standard","One proportion",1000,"cppwr_loop",17.7837
+1,"standard","Linear model",1,"pwr_loop",0.0268
+1,"standard","Linear model",1,"pwr_vector",0.0185
+1,"standard","Linear model",1,"cppwr_grid",0.00495
+1,"standard","Linear model",1,"cppwr_loop",0.0263
+1,"standard","t test, unequal n",100,"pwr_loop",2.2583
+1,"standard","t test, unequal n",100,"pwr_vector",0.2267
+1,"standard","t test, unequal n",100,"cppwr_grid",0.11085
+1,"standard","t test, unequal n",100,"cppwr_loop",2.14725
+1,"standard","t test, unequal n",10000,"pwr_loop",260.9625
+1,"standard","t test, unequal n",10000,"pwr_vector",20.5353
+1,"standard","t test, unequal n",10000,"cppwr_grid",6.0578
+1,"standard","t test, unequal n",10000,"cppwr_loop",231.8901
+1,"standard","Two proportions, unequal n",10,"pwr_loop",0.2015
+1,"standard","Two proportions, unequal n",10,"pwr_vector",0.0248
+1,"standard","Two proportions, unequal n",10,"cppwr_grid",0.0077
+1,"standard","Two proportions, unequal n",10,"cppwr_loop",0.1827
+1,"standard","One-way ANOVA",1e+05,"pwr_vector",334.7042
+1,"standard","One-way ANOVA",1e+05,"cppwr_grid",54.9852
+1,"standard","Normal mean",100,"pwr_loop",1.82395
+1,"standard","Normal mean",100,"pwr_vector",0.0515
+1,"standard","Normal mean",100,"cppwr_grid",0.02195
+1,"standard","Normal mean",100,"cppwr_loop",1.60325
+1,"standard","Chi-squared",100,"pwr_loop",2.26935
+1,"standard","Chi-squared",100,"pwr_vector",0.7273
+1,"standard","Chi-squared",100,"cppwr_grid",0.0408
+1,"standard","Chi-squared",100,"cppwr_loop",1.64475
+1,"standard","Correlation",10,"pwr_loop",0.1963
+1,"standard","Correlation",10,"pwr_vector",0.02995
+1,"standard","Correlation",10,"cppwr_grid",0.0137
+1,"standard","Correlation",10,"cppwr_loop",0.1663
+1,"different sig.level","Two proportions",10000,"pwr_vector",3.2543
+1,"different sig.level","Two proportions",10000,"cppwr_grid",1.9887
+1,"standard","Linear model",1e+05,"pwr_vector",329.9588
+1,"standard","Linear model",1e+05,"cppwr_grid",99.1817
+1,"different sig.level","t test, unequal n",10000,"pwr_vector",19.7358
+1,"different sig.level","t test, unequal n",10000,"cppwr_grid",9.9562
+1,"standard","One-way ANOVA",1,"pwr_loop",0.0252
+1,"standard","One-way ANOVA",1,"pwr_vector",0.0174
+1,"standard","One-way ANOVA",1,"cppwr_grid",0.0044
+1,"standard","One-way ANOVA",1,"cppwr_loop",0.0249
+1,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.2432
+1,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",1.8893
+1,"standard","t test",100,"pwr_loop",2.36
+1,"standard","t test",100,"pwr_vector",0.2132
+1,"standard","t test",100,"cppwr_grid",0.1053
+1,"standard","t test",100,"cppwr_loop",2.08155
+1,"standard","Correlation",1,"pwr_loop",0.0276
+1,"standard","Correlation",1,"pwr_vector",0.0202
+1,"standard","Correlation",1,"cppwr_grid",0.0058
+1,"standard","Correlation",1,"cppwr_loop",0.02545
+1,"different sig.level","Linear model",10000,"pwr_vector",33.4268
+1,"different sig.level","Linear model",10000,"cppwr_grid",16.681
+1,"standard","Linear model",10000,"pwr_loop",216.2732
+1,"standard","Linear model",10000,"pwr_vector",34.5359
+1,"standard","Linear model",10000,"cppwr_grid",11.3243
+1,"standard","Linear model",10000,"cppwr_loop",195.9412
+1,"standard","Correlation",1000,"pwr_loop",21.7678
+1,"standard","Correlation",1000,"pwr_vector",0.9799
+1,"standard","Correlation",1000,"cppwr_grid",0.539
+1,"standard","Correlation",1000,"cppwr_loop",17.8556
+1,"sample size","t test",1000,"pwr_loop",255.214
+1,"sample size","t test",1000,"cppwr_loop",54.9013
+1,"different sig.level","Chi-squared",10000,"pwr_vector",75.2395
+1,"different sig.level","Chi-squared",10000,"cppwr_grid",7.2477
+1,"standard","Normal mean",10,"pwr_loop",0.1807
+1,"standard","Normal mean",10,"pwr_vector",0.02265
+1,"standard","Normal mean",10,"cppwr_grid",0.0071
+1,"standard","Normal mean",10,"cppwr_loop",0.1596
+1,"standard","t test, unequal n",1,"pwr_loop",0.0297
+1,"standard","t test, unequal n",1,"pwr_vector",0.0209
+1,"standard","t test, unequal n",1,"cppwr_grid",0.0062
+1,"standard","t test, unequal n",1,"cppwr_loop",0.0278
+1,"standard","Normal mean",1,"pwr_loop",0.02565
+1,"standard","Normal mean",1,"pwr_vector",0.01825
+1,"standard","Normal mean",1,"cppwr_grid",0.0051
+1,"standard","Normal mean",1,"cppwr_loop",0.0246
+1,"standard","One proportion",100,"pwr_loop",1.8192
+1,"standard","One proportion",100,"pwr_vector",0.04615
+1,"standard","One proportion",100,"cppwr_grid",0.0217
+1,"standard","One proportion",100,"cppwr_loop",1.5031
+1,"standard","Chi-squared",1e+05,"pwr_vector",736.4284
+1,"standard","Chi-squared",1e+05,"cppwr_grid",31.1313
+1,"standard","Chi-squared",1,"pwr_loop",0.0302
+1,"standard","Chi-squared",1,"pwr_vector",0.02275
+1,"standard","Chi-squared",1,"cppwr_grid",0.0038
+1,"standard","Chi-squared",1,"cppwr_loop",0.0239
+1,"standard","Correlation",10000,"pwr_loop",223.2668
+1,"standard","Correlation",10000,"pwr_vector",9.7951
+1,"standard","Correlation",10000,"cppwr_grid",3.5381
+1,"standard","Correlation",10000,"cppwr_loop",180.8763
+1,"standard","One-way ANOVA",100,"pwr_loop",1.8633
+1,"standard","One-way ANOVA",100,"pwr_vector",0.34135
+1,"standard","One-way ANOVA",100,"cppwr_grid",0.16145
+1,"standard","One-way ANOVA",100,"cppwr_loop",1.74145
+1,"standard","Chi-squared",10000,"pwr_loop",255.8775
+1,"standard","Chi-squared",10000,"pwr_vector",75.6605
+1,"standard","Chi-squared",10000,"cppwr_grid",3.1151
+1,"standard","Chi-squared",10000,"cppwr_loop",187.5153
+1,"standard","t test, unequal n",10,"pwr_loop",0.22455
+1,"standard","t test, unequal n",10,"pwr_vector",0.0425
+1,"standard","t test, unequal n",10,"cppwr_grid",0.01645
+1,"standard","t test, unequal n",10,"cppwr_loop",0.1963
+1,"standard","One proportion",1e+05,"pwr_vector",24.0628
+1,"standard","One proportion",1e+05,"cppwr_grid",14.9706
+1,"standard","Linear model",100,"pwr_loop",1.8129
+1,"standard","Linear model",100,"pwr_vector",0.3399
+1,"standard","Linear model",100,"cppwr_grid",0.1868
+1,"standard","Linear model",100,"cppwr_loop",1.9005
+1,"standard","One proportion",1,"pwr_loop",0.02555
+1,"standard","One proportion",1,"pwr_vector",0.0179
+1,"standard","One proportion",1,"cppwr_grid",0.0051
+1,"standard","One proportion",1,"cppwr_loop",0.025
+1,"one-sided","t test, unequal n",10000,"pwr_vector",13.0083
+1,"one-sided","t test, unequal n",10000,"cppwr_grid",9.905
+1,"different sig.level","Correlation",10000,"pwr_vector",9.5756
+1,"different sig.level","Correlation",10000,"cppwr_grid",8.4927
+1,"standard","t test, unequal n",1e+05,"pwr_vector",191.104
+1,"standard","t test, unequal n",1e+05,"cppwr_grid",53.1404
+2,"standard","Correlation",10000,"pwr_loop",223.3705
+2,"standard","Correlation",10000,"pwr_vector",9.9106
+2,"standard","Correlation",10000,"cppwr_grid",3.8957
+2,"standard","Correlation",10000,"cppwr_loop",175.4485
+2,"standard","Correlation",1000,"pwr_loop",22.0882
+2,"standard","Correlation",1000,"pwr_vector",0.9863
+2,"standard","Correlation",1000,"cppwr_grid",0.5741
+2,"standard","Correlation",1000,"cppwr_loop",18.6121
+2,"standard","One-way ANOVA",1e+05,"pwr_vector",332.5419
+2,"standard","One-way ANOVA",1e+05,"cppwr_grid",58.3462
+2,"different sig.level","Two proportions",10000,"pwr_vector",3.2164
+2,"different sig.level","Two proportions",10000,"cppwr_grid",1.8586
+2,"standard","One proportion",1,"pwr_loop",0.02625
+2,"standard","One proportion",1,"pwr_vector",0.01835
+2,"standard","One proportion",1,"cppwr_grid",0.0051
+2,"standard","One proportion",1,"cppwr_loop",0.02485
+2,"standard","t test, unequal n",1,"pwr_loop",0.03405
+2,"standard","t test, unequal n",1,"pwr_vector",0.02505
+2,"standard","t test, unequal n",1,"cppwr_grid",0.007
+2,"standard","t test, unequal n",1,"cppwr_loop",0.03275
+2,"standard","Normal mean",1000,"pwr_loop",21.1705
+2,"standard","Normal mean",1000,"pwr_vector",0.345
+2,"standard","Normal mean",1000,"cppwr_grid",0.1758
+2,"standard","Normal mean",1000,"cppwr_loop",19.9123
+2,"standard","t test, unequal n",10000,"pwr_loop",270.0874
+2,"standard","t test, unequal n",10000,"pwr_vector",20.5791
+2,"standard","t test, unequal n",10000,"cppwr_grid",5.9672
+2,"standard","t test, unequal n",10000,"cppwr_loop",222.8222
+2,"standard","Correlation",1,"pwr_loop",0.0298
+2,"standard","Correlation",1,"pwr_vector",0.0214
+2,"standard","Correlation",1,"cppwr_grid",0.00615
+2,"standard","Correlation",1,"cppwr_loop",0.02765
+2,"standard","Two proportions",1000,"pwr_loop",21.7897
+2,"standard","Two proportions",1000,"pwr_vector",0.3094
+2,"standard","Two proportions",1000,"cppwr_grid",0.1865
+2,"standard","Two proportions",1000,"cppwr_loop",17.4906
+2,"standard","Two proportions, unequal n",1,"pwr_loop",0.0288
+2,"standard","Two proportions, unequal n",1,"pwr_vector",0.02035
+2,"standard","Two proportions, unequal n",1,"cppwr_grid",0.00575
+2,"standard","Two proportions, unequal n",1,"cppwr_loop",0.02805
+2,"standard","t test, unequal n",1e+05,"pwr_vector",201.6588
+2,"standard","t test, unequal n",1e+05,"cppwr_grid",58.8955
+2,"standard","Normal mean",1e+05,"pwr_vector",24.8851
+2,"standard","Normal mean",1e+05,"cppwr_grid",15.1041
+2,"standard","Linear model",100,"pwr_loop",2.02935
+2,"standard","Linear model",100,"pwr_vector",0.3363
+2,"standard","Linear model",100,"cppwr_grid",0.16145
+2,"standard","Linear model",100,"cppwr_loop",1.74625
+2,"sample size","t test",1000,"pwr_loop",245.6667
+2,"sample size","t test",1000,"cppwr_loop",55.7809
+2,"standard","Chi-squared",1e+05,"pwr_vector",741.9979
+2,"standard","Chi-squared",1e+05,"cppwr_grid",31.4812
+2,"standard","t test",1000,"pwr_loop",26.8096
+2,"standard","t test",1000,"pwr_vector",2.0004
+2,"standard","t test",1000,"cppwr_grid",0.7574
+2,"standard","t test",1000,"cppwr_loop",21.1488
+2,"standard","One proportion",1000,"pwr_loop",19.1486
+2,"standard","One proportion",1000,"pwr_vector",0.2511
+2,"standard","One proportion",1000,"cppwr_grid",0.161
+2,"standard","One proportion",1000,"cppwr_loop",16.9243
+2,"one-sided","t test, unequal n",10000,"pwr_vector",12.5616
+2,"one-sided","t test, unequal n",10000,"cppwr_grid",10.1769
+2,"standard","Two proportions",1e+05,"pwr_vector",25.6855
+2,"standard","Two proportions",1e+05,"cppwr_grid",16.8625
+2,"different sig.level","Linear model",10000,"pwr_vector",33.6826
+2,"different sig.level","Linear model",10000,"cppwr_grid",16.9597
+2,"standard","Chi-squared",1,"pwr_loop",0.0379
+2,"standard","Chi-squared",1,"pwr_vector",0.02975
+2,"standard","Chi-squared",1,"cppwr_grid",0.0042
+2,"standard","Chi-squared",1,"cppwr_loop",0.0256
+2,"standard","One proportion",100,"pwr_loop",1.7315
+2,"standard","One proportion",100,"pwr_vector",0.04765
+2,"standard","One proportion",100,"cppwr_grid",0.0222
+2,"standard","One proportion",100,"cppwr_loop",1.5694
+2,"standard","Two proportions, unequal n",1000,"pwr_loop",20.0822
+2,"standard","Two proportions, unequal n",1000,"pwr_vector",0.305
+2,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.1673
+2,"standard","Two proportions, unequal n",1000,"cppwr_loop",17.9763
+2,"standard","Two proportions, unequal n",10000,"pwr_loop",228.6186
+2,"standard","Two proportions, unequal n",10000,"pwr_vector",2.799
+2,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.8485
+2,"standard","Two proportions, unequal n",10000,"cppwr_loop",225.538
+2,"standard","Normal mean",10,"pwr_loop",0.20595
+2,"standard","Normal mean",10,"pwr_vector",0.02385
+2,"standard","Normal mean",10,"cppwr_grid",0.00765
+2,"standard","Normal mean",10,"cppwr_loop",0.1796
+2,"different sig.level","Chi-squared",10000,"pwr_vector",79.8807
+2,"different sig.level","Chi-squared",10000,"cppwr_grid",7.6027
+2,"standard","Linear model",1000,"pwr_loop",20.6695
+2,"standard","Linear model",1000,"pwr_vector",3.5521
+2,"standard","Linear model",1000,"cppwr_grid",1.622
+2,"standard","Linear model",1000,"cppwr_loop",20.313
+2,"standard","Chi-squared",100,"pwr_loop",2.23145
+2,"standard","Chi-squared",100,"pwr_vector",0.8115
+2,"standard","Chi-squared",100,"cppwr_grid",0.04285
+2,"standard","Chi-squared",100,"cppwr_loop",1.7062
+2,"standard","Chi-squared",1000,"pwr_loop",24.5862
+2,"standard","Chi-squared",1000,"pwr_vector",7.5013
+2,"standard","Chi-squared",1000,"cppwr_grid",0.3348
+2,"standard","Chi-squared",1000,"cppwr_loop",17.5826
+2,"standard","Two proportions",1,"pwr_loop",0.0268
+2,"standard","Two proportions",1,"pwr_vector",0.019
+2,"standard","Two proportions",1,"cppwr_grid",0.0053
+2,"standard","Two proportions",1,"cppwr_loop",0.0259
+2,"different sig.level","Correlation",10000,"pwr_vector",9.809
+2,"different sig.level","Correlation",10000,"cppwr_grid",8.628
+2,"sample size","Correlation",1000,"pwr_loop",254.3721
+2,"sample size","Correlation",1000,"cppwr_loop",38.9976
+2,"standard","Linear model",10,"pwr_loop",0.1807
+2,"standard","Linear model",10,"pwr_vector",0.048
+2,"standard","Linear model",10,"cppwr_grid",0.0201
+2,"standard","Linear model",10,"cppwr_loop",0.17635
+2,"standard","Two proportions",100,"pwr_loop",1.8919
+2,"standard","Two proportions",100,"pwr_vector",0.0512
+2,"standard","Two proportions",100,"cppwr_grid",0.0236
+2,"standard","Two proportions",100,"cppwr_loop",1.59615
+2,"standard","Normal mean",1,"pwr_loop",0.02595
+2,"standard","Normal mean",1,"pwr_vector",0.0187
+2,"standard","Normal mean",1,"cppwr_grid",0.00505
+2,"standard","Normal mean",1,"cppwr_loop",0.02485
+2,"standard","t test, unequal n",1000,"pwr_loop",23.5841
+2,"standard","t test, unequal n",1000,"pwr_vector",1.9421
+2,"standard","t test, unequal n",1000,"cppwr_grid",0.7423
+2,"standard","t test, unequal n",1000,"cppwr_loop",18.8946
+2,"standard","One-way ANOVA",100,"pwr_loop",1.9622
+2,"standard","One-way ANOVA",100,"pwr_vector",0.35525
+2,"standard","One-way ANOVA",100,"cppwr_grid",0.1658
+2,"standard","One-way ANOVA",100,"cppwr_loop",1.7925
+2,"one-sided","t test",10000,"pwr_vector",13.0116
+2,"one-sided","t test",10000,"cppwr_grid",9.821
+2,"standard","t test",10000,"pwr_loop",284.4813
+2,"standard","t test",10000,"pwr_vector",20.3854
+2,"standard","t test",10000,"cppwr_grid",5.7251
+2,"standard","t test",10000,"cppwr_loop",229.3792
+2,"standard","Two proportions",10000,"pwr_loop",205.4589
+2,"standard","Two proportions",10000,"pwr_vector",2.6314
+2,"standard","Two proportions",10000,"cppwr_grid",1.5891
+2,"standard","Two proportions",10000,"cppwr_loop",190.8798
+2,"standard","One-way ANOVA",10,"pwr_loop",0.2025
+2,"standard","One-way ANOVA",10,"pwr_vector",0.05355
+2,"standard","One-way ANOVA",10,"cppwr_grid",0.01815
+2,"standard","One-way ANOVA",10,"cppwr_loop",0.1846
+2,"sample size","Chi-squared",1000,"pwr_loop",271.6429
+2,"sample size","Chi-squared",1000,"cppwr_loop",33.3558
+2,"standard","One-way ANOVA",10000,"pwr_loop",210.5349
+2,"standard","One-way ANOVA",10000,"pwr_vector",34.0918
+2,"standard","One-way ANOVA",10000,"cppwr_grid",6.4467
+2,"standard","One-way ANOVA",10000,"cppwr_loop",176.8476
+2,"standard","One-way ANOVA",1000,"pwr_loop",20.4296
+2,"standard","One-way ANOVA",1000,"pwr_vector",3.4598
+2,"standard","One-way ANOVA",1000,"cppwr_grid",1.0487
+2,"standard","One-way ANOVA",1000,"cppwr_loop",18.7418
+2,"standard","One-way ANOVA",1,"pwr_loop",0.02865
+2,"standard","One-way ANOVA",1,"pwr_vector",0.0199
+2,"standard","One-way ANOVA",1,"cppwr_grid",0.0053
+2,"standard","One-way ANOVA",1,"cppwr_loop",0.02655
+2,"standard","Linear model",1,"pwr_loop",0.0282
+2,"standard","Linear model",1,"pwr_vector",0.0198
+2,"standard","Linear model",1,"cppwr_grid",0.0052
+2,"standard","Linear model",1,"cppwr_loop",0.0268
+2,"standard","t test",10,"pwr_loop",0.2543
+2,"standard","t test",10,"pwr_vector",0.04535
+2,"standard","t test",10,"cppwr_grid",0.0181
+2,"standard","t test",10,"cppwr_loop",0.21025
+2,"different sig.level","t test, unequal n",10000,"pwr_vector",20.0555
+2,"different sig.level","t test, unequal n",10000,"cppwr_grid",10.7042
+2,"sample size","Linear model",1000,"pwr_loop",226.29
+2,"sample size","Linear model",1000,"cppwr_loop",89.1213
+2,"standard","Two proportions, unequal n",100,"pwr_loop",1.9478
+2,"standard","Two proportions, unequal n",100,"pwr_vector",0.0574
+2,"standard","Two proportions, unequal n",100,"cppwr_grid",0.0253
+2,"standard","Two proportions, unequal n",100,"cppwr_loop",1.9031
+2,"standard","Chi-squared",10,"pwr_loop",0.213
+2,"standard","Chi-squared",10,"pwr_vector",0.08505
+2,"standard","Chi-squared",10,"cppwr_grid",0.0088
+2,"standard","Chi-squared",10,"cppwr_loop",0.16435
+2,"standard","Correlation",100,"pwr_loop",2.09055
+2,"standard","Correlation",100,"pwr_vector",0.1158
+2,"standard","Correlation",100,"cppwr_grid",0.08115
+2,"standard","Correlation",100,"cppwr_loop",1.631
+2,"standard","Correlation",10,"pwr_loop",0.1977
+2,"standard","Correlation",10,"pwr_vector",0.0297
+2,"standard","Correlation",10,"cppwr_grid",0.0137
+2,"standard","Correlation",10,"cppwr_loop",0.1688
+2,"standard","One proportion",10000,"pwr_loop",226.4016
+2,"standard","One proportion",10000,"pwr_vector",2.3515
+2,"standard","One proportion",10000,"cppwr_grid",1.5009
+2,"standard","One proportion",10000,"cppwr_loop",190.0759
+2,"sample size","Normal mean",1000,"pwr_loop",191.9464
+2,"sample size","Normal mean",1000,"cppwr_loop",23.4129
+2,"standard","Linear model",10000,"pwr_loop",214.9488
+2,"standard","Linear model",10000,"pwr_vector",35.4484
+2,"standard","Linear model",10000,"cppwr_grid",12.4635
+2,"standard","Linear model",10000,"cppwr_loop",203.2703
+2,"different sig.level","t test",10000,"pwr_vector",20.4774
+2,"different sig.level","t test",10000,"cppwr_grid",11.5721
+2,"standard","Two proportions",10,"pwr_loop",0.18765
+2,"standard","Two proportions",10,"pwr_vector",0.0227
+2,"standard","Two proportions",10,"cppwr_grid",0.00735
+2,"standard","Two proportions",10,"cppwr_loop",0.16735
+2,"standard","Two proportions, unequal n",10,"pwr_loop",0.205
+2,"standard","Two proportions, unequal n",10,"pwr_vector",0.0246
+2,"standard","Two proportions, unequal n",10,"cppwr_grid",0.0078
+2,"standard","Two proportions, unequal n",10,"cppwr_loop",0.18525
+2,"standard","One proportion",1e+05,"pwr_vector",23.8166
+2,"standard","One proportion",1e+05,"cppwr_grid",15.6034
+2,"different sig.level","One proportion",10000,"pwr_vector",3.0818
+2,"different sig.level","One proportion",10000,"cppwr_grid",1.8311
+2,"sample size","Two proportions",1000,"pwr_loop",184.7973
+2,"sample size","Two proportions",1000,"cppwr_loop",21.4827
+2,"standard","One proportion",10,"pwr_loop",0.18295
+2,"standard","One proportion",10,"pwr_vector",0.02175
+2,"standard","One proportion",10,"cppwr_grid",0.00735
+2,"standard","One proportion",10,"cppwr_loop",0.16325
+2,"standard","t test, unequal n",100,"pwr_loop",2.2685
+2,"standard","t test, unequal n",100,"pwr_vector",0.2253
+2,"standard","t test, unequal n",100,"cppwr_grid",0.10435
+2,"standard","t test, unequal n",100,"cppwr_loop",1.9284
+2,"standard","Linear model",1e+05,"pwr_vector",327.3807
+2,"standard","Linear model",1e+05,"cppwr_grid",91.3166
+2,"standard","Normal mean",100,"pwr_loop",1.79855
+2,"standard","Normal mean",100,"pwr_vector",0.04805
+2,"standard","Normal mean",100,"cppwr_grid",0.0229
+2,"standard","Normal mean",100,"cppwr_loop",1.5301
+2,"standard","t test",1,"pwr_loop",0.0318
+2,"standard","t test",1,"pwr_vector",0.02375
+2,"standard","t test",1,"cppwr_grid",0.0077
+2,"standard","t test",1,"cppwr_loop",0.02895
+2,"standard","Normal mean",10000,"pwr_loop",208.2502
+2,"standard","Normal mean",10000,"pwr_vector",2.4846
+2,"standard","Normal mean",10000,"cppwr_grid",1.5525
+2,"standard","Normal mean",10000,"cppwr_loop",167.6522
+2,"different sig.level","One-way ANOVA",10000,"pwr_vector",35.6307
+2,"different sig.level","One-way ANOVA",10000,"cppwr_grid",16.9247
+2,"standard","Correlation",1e+05,"pwr_vector",94.983
+2,"standard","Correlation",1e+05,"cppwr_grid",33.1542
+2,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.3136
+2,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",1.9554
+2,"standard","Two proportions, unequal n",1e+05,"pwr_vector",25.6921
+2,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",16.2082
+2,"standard","Chi-squared",10000,"pwr_loop",245.327
+2,"standard","Chi-squared",10000,"pwr_vector",74.0855
+2,"standard","Chi-squared",10000,"cppwr_grid",3.1372
+2,"standard","Chi-squared",10000,"cppwr_loop",181.4771
+2,"standard","t test",100,"pwr_loop",2.3903
+2,"standard","t test",100,"pwr_vector",0.2196
+2,"standard","t test",100,"cppwr_grid",0.1105
+2,"standard","t test",100,"cppwr_loop",2.04915
+2,"sample size","One-way ANOVA",1000,"pwr_loop",254.6127
+2,"sample size","One-way ANOVA",1000,"cppwr_loop",68.8221
+2,"standard","t test, unequal n",10,"pwr_loop",0.2119
+2,"standard","t test, unequal n",10,"pwr_vector",0.03985
+2,"standard","t test, unequal n",10,"cppwr_grid",0.01725
+2,"standard","t test, unequal n",10,"cppwr_loop",0.18785
+2,"standard","t test",1e+05,"pwr_vector",190.292
+2,"standard","t test",1e+05,"cppwr_grid",51.6294
+2,"different sig.level","Normal mean",10000,"pwr_vector",3.1822
+2,"different sig.level","Normal mean",10000,"cppwr_grid",1.9441
+2,"sample size","One proportion",1000,"pwr_loop",186.1836
+2,"sample size","One proportion",1000,"cppwr_loop",22.3214
+3,"standard","t test",1000,"pwr_loop",25.4979
+3,"standard","t test",1000,"pwr_vector",1.9576
+3,"standard","t test",1000,"cppwr_grid",0.7263
+3,"standard","t test",1000,"cppwr_loop",20.543
+3,"standard","One-way ANOVA",1000,"pwr_loop",20.7712
+3,"standard","One-way ANOVA",1000,"pwr_vector",3.3435
+3,"standard","One-way ANOVA",1000,"cppwr_grid",1.0172
+3,"standard","One-way ANOVA",1000,"cppwr_loop",17.7475
+3,"standard","Chi-squared",100,"pwr_loop",2.33065
+3,"standard","Chi-squared",100,"pwr_vector",0.8314
+3,"standard","Chi-squared",100,"cppwr_grid",0.04365
+3,"standard","Chi-squared",100,"cppwr_loop",1.66485
+3,"different sig.level","Correlation",10000,"pwr_vector",9.7774
+3,"different sig.level","Correlation",10000,"cppwr_grid",8.3436
+3,"sample size","Linear model",1000,"pwr_loop",229.7441
+3,"sample size","Linear model",1000,"cppwr_loop",84.6175
+3,"different sig.level","One-way ANOVA",10000,"pwr_vector",34.7465
+3,"different sig.level","One-way ANOVA",10000,"cppwr_grid",16.8522
+3,"standard","Normal mean",100,"pwr_loop",1.8195
+3,"standard","Normal mean",100,"pwr_vector",0.0508
+3,"standard","Normal mean",100,"cppwr_grid",0.0245
+3,"standard","Normal mean",100,"cppwr_loop",1.6554
+3,"standard","Linear model",1,"pwr_loop",0.0253
+3,"standard","Linear model",1,"pwr_vector",0.01705
+3,"standard","Linear model",1,"cppwr_grid",0.00495
+3,"standard","Linear model",1,"cppwr_loop",0.02645
+3,"standard","Chi-squared",1e+05,"pwr_vector",726.6286
+3,"standard","Chi-squared",1e+05,"cppwr_grid",31.0238
+3,"standard","One proportion",1000,"pwr_loop",20.1097
+3,"standard","One proportion",1000,"pwr_vector",0.2495
+3,"standard","One proportion",1000,"cppwr_grid",0.1602
+3,"standard","One proportion",1000,"cppwr_loop",17.631
+3,"standard","Chi-squared",10,"pwr_loop",0.23495
+3,"standard","Chi-squared",10,"pwr_vector",0.10505
+3,"standard","Chi-squared",10,"cppwr_grid",0.0085
+3,"standard","Chi-squared",10,"cppwr_loop",0.1623
+3,"standard","Correlation",1,"pwr_loop",0.02835
+3,"standard","Correlation",1,"pwr_vector",0.0208
+3,"standard","Correlation",1,"cppwr_grid",0.0062
+3,"standard","Correlation",1,"cppwr_loop",0.02695
+3,"standard","Two proportions, unequal n",1,"pwr_loop",0.0279
+3,"standard","Two proportions, unequal n",1,"pwr_vector",0.01975
+3,"standard","Two proportions, unequal n",1,"cppwr_grid",0.00555
+3,"standard","Two proportions, unequal n",1,"cppwr_loop",0.027
+3,"standard","Linear model",100,"pwr_loop",1.832
+3,"standard","Linear model",100,"pwr_vector",0.32795
+3,"standard","Linear model",100,"cppwr_grid",0.1734
+3,"standard","Linear model",100,"cppwr_loop",1.7314
+3,"sample size","Normal mean",1000,"pwr_loop",185.5251
+3,"sample size","Normal mean",1000,"cppwr_loop",20.1813
+3,"standard","One-way ANOVA",10,"pwr_loop",0.19165
+3,"standard","One-way ANOVA",10,"pwr_vector",0.04915
+3,"standard","One-way ANOVA",10,"cppwr_grid",0.01615
+3,"standard","One-way ANOVA",10,"cppwr_loop",0.1802
+3,"standard","t test, unequal n",1,"pwr_loop",0.0294
+3,"standard","t test, unequal n",1,"pwr_vector",0.0222
+3,"standard","t test, unequal n",1,"cppwr_grid",0.0069
+3,"standard","t test, unequal n",1,"cppwr_loop",0.0289
+3,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.4821
+3,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",2.1692
+3,"standard","Correlation",1e+05,"pwr_vector",94.2773
+3,"standard","Correlation",1e+05,"cppwr_grid",34.3169
+3,"standard","Normal mean",10000,"pwr_loop",217.0607
+3,"standard","Normal mean",10000,"pwr_vector",2.4813
+3,"standard","Normal mean",10000,"cppwr_grid",1.5867
+3,"standard","Normal mean",10000,"cppwr_loop",183.7336
+3,"standard","One-way ANOVA",10000,"pwr_loop",217.7502
+3,"standard","One-way ANOVA",10000,"pwr_vector",34.7707
+3,"standard","One-way ANOVA",10000,"cppwr_grid",5.9263
+3,"standard","One-way ANOVA",10000,"cppwr_loop",190.7806
+3,"standard","One proportion",1e+05,"pwr_vector",25.2227
+3,"standard","One proportion",1e+05,"cppwr_grid",15.5079
+3,"standard","Two proportions",1e+05,"pwr_vector",26.0516
+3,"standard","Two proportions",1e+05,"cppwr_grid",16.0272
+3,"standard","Two proportions",1000,"pwr_loop",19.9507
+3,"standard","Two proportions",1000,"pwr_vector",0.2743
+3,"standard","Two proportions",1000,"cppwr_grid",0.1686
+3,"standard","Two proportions",1000,"cppwr_loop",16.9687
+3,"standard","One proportion",10000,"pwr_loop",217.6251
+3,"standard","One proportion",10000,"pwr_vector",2.4418
+3,"standard","One proportion",10000,"cppwr_grid",1.531
+3,"standard","One proportion",10000,"cppwr_loop",181.1312
+3,"standard","One-way ANOVA",100,"pwr_loop",1.95555
+3,"standard","One-way ANOVA",100,"pwr_vector",0.35195
+3,"standard","One-way ANOVA",100,"cppwr_grid",0.15105
+3,"standard","One-way ANOVA",100,"cppwr_loop",1.86275
+3,"standard","Linear model",1e+05,"pwr_vector",334.2736
+3,"standard","Linear model",1e+05,"cppwr_grid",102.8322
+3,"sample size","One-way ANOVA",1000,"pwr_loop",257.4698
+3,"sample size","One-way ANOVA",1000,"cppwr_loop",68.3553
+3,"different sig.level","Two proportions",10000,"pwr_vector",3.4227
+3,"different sig.level","Two proportions",10000,"cppwr_grid",2.0173
+3,"one-sided","t test, unequal n",10000,"pwr_vector",12.4006
+3,"one-sided","t test, unequal n",10000,"cppwr_grid",9.7686
+3,"standard","Correlation",1000,"pwr_loop",21.7101
+3,"standard","Correlation",1000,"pwr_vector",0.9182
+3,"standard","Correlation",1000,"cppwr_grid",0.5269
+3,"standard","Correlation",1000,"cppwr_loop",17.6281
+3,"standard","Linear model",10000,"pwr_loop",208.2353
+3,"standard","Linear model",10000,"pwr_vector",34.537
+3,"standard","Linear model",10000,"cppwr_grid",11.4865
+3,"standard","Linear model",10000,"cppwr_loop",194.5623
+3,"standard","Chi-squared",1000,"pwr_loop",21.7343
+3,"standard","Chi-squared",1000,"pwr_vector",7.6604
+3,"standard","Chi-squared",1000,"cppwr_grid",0.3298
+3,"standard","Chi-squared",1000,"cppwr_loop",17.428
+3,"standard","One-way ANOVA",1e+05,"pwr_vector",339.9141
+3,"standard","One-way ANOVA",1e+05,"cppwr_grid",57.0083
+3,"standard","One proportion",10,"pwr_loop",0.1793
+3,"standard","One proportion",10,"pwr_vector",0.0222
+3,"standard","One proportion",10,"cppwr_grid",0.00705
+3,"standard","One proportion",10,"cppwr_loop",0.1626
+3,"standard","Chi-squared",10000,"pwr_loop",242.8879
+3,"standard","Chi-squared",10000,"pwr_vector",73.5255
+3,"standard","Chi-squared",10000,"cppwr_grid",3.0407
+3,"standard","Chi-squared",10000,"cppwr_loop",182.761
+3,"different sig.level","Linear model",10000,"pwr_vector",35.0642
+3,"different sig.level","Linear model",10000,"cppwr_grid",17.2203
+3,"different sig.level","t test, unequal n",10000,"pwr_vector",19.6469
+3,"different sig.level","t test, unequal n",10000,"cppwr_grid",10.2057
+3,"standard","Two proportions, unequal n",1e+05,"pwr_vector",27.0147
+3,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",15.8916
+3,"standard","t test",100,"pwr_loop",2.43565
+3,"standard","t test",100,"pwr_vector",0.2211
+3,"standard","t test",100,"cppwr_grid",0.11145
+3,"standard","t test",100,"cppwr_loop",2.397
+3,"standard","t test, unequal n",1000,"pwr_loop",22.4453
+3,"standard","t test, unequal n",1000,"pwr_vector",1.9457
+3,"standard","t test, unequal n",1000,"cppwr_grid",0.7341
+3,"standard","t test, unequal n",1000,"cppwr_loop",19.5093
+3,"standard","t test, unequal n",10,"pwr_loop",0.2221
+3,"standard","t test, unequal n",10,"pwr_vector",0.0411
+3,"standard","t test, unequal n",10,"cppwr_grid",0.016
+3,"standard","t test, unequal n",10,"cppwr_loop",0.19405
+3,"different sig.level","One proportion",10000,"pwr_vector",3.1272
+3,"different sig.level","One proportion",10000,"cppwr_grid",1.9024
+3,"standard","t test",10000,"pwr_loop",285.2747
+3,"standard","t test",10000,"pwr_vector",20.4383
+3,"standard","t test",10000,"cppwr_grid",6.0215
+3,"standard","t test",10000,"cppwr_loop",225.2494
+3,"standard","Two proportions, unequal n",1000,"pwr_loop",21.5667
+3,"standard","Two proportions, unequal n",1000,"pwr_vector",0.3239
+3,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.1742
+3,"standard","Two proportions, unequal n",1000,"cppwr_loop",18.9144
+3,"standard","Two proportions",100,"pwr_loop",1.91445
+3,"standard","Two proportions",100,"pwr_vector",0.05405
+3,"standard","Two proportions",100,"cppwr_grid",0.0278
+3,"standard","Two proportions",100,"cppwr_loop",1.71735
+3,"standard","t test, unequal n",100,"pwr_loop",2.17365
+3,"standard","t test, unequal n",100,"pwr_vector",0.2226
+3,"standard","t test, unequal n",100,"cppwr_grid",0.11295
+3,"standard","t test, unequal n",100,"cppwr_loop",1.868
+3,"standard","Two proportions, unequal n",10,"pwr_loop",0.2081
+3,"standard","Two proportions, unequal n",10,"pwr_vector",0.0253
+3,"standard","Two proportions, unequal n",10,"cppwr_grid",0.0081
+3,"standard","Two proportions, unequal n",10,"cppwr_loop",0.1977
+3,"standard","Correlation",100,"pwr_loop",2.2019
+3,"standard","Correlation",100,"pwr_vector",0.13855
+3,"standard","Correlation",100,"cppwr_grid",0.0947
+3,"standard","Correlation",100,"cppwr_loop",1.88155
+3,"standard","Linear model",1000,"pwr_loop",20.6056
+3,"standard","Linear model",1000,"pwr_vector",3.5225
+3,"standard","Linear model",1000,"cppwr_grid",1.6349
+3,"standard","Linear model",1000,"cppwr_loop",18.9536
+3,"standard","Normal mean",10,"pwr_loop",0.18695
+3,"standard","Normal mean",10,"pwr_vector",0.02215
+3,"standard","Normal mean",10,"cppwr_grid",0.00745
+3,"standard","Normal mean",10,"cppwr_loop",0.16615
+3,"sample size","Chi-squared",1000,"pwr_loop",287.5612
+3,"sample size","Chi-squared",1000,"cppwr_loop",31.769
+3,"different sig.level","Normal mean",10000,"pwr_vector",3.4203
+3,"different sig.level","Normal mean",10000,"cppwr_grid",2.0364
+3,"sample size","t test",1000,"pwr_loop",249.5962
+3,"sample size","t test",1000,"cppwr_loop",55.233
+3,"one-sided","t test",10000,"pwr_vector",13.0558
+3,"one-sided","t test",10000,"cppwr_grid",10.5418
+3,"standard","Normal mean",1000,"pwr_loop",19.8351
+3,"standard","Normal mean",1000,"pwr_vector",0.2683
+3,"standard","Normal mean",1000,"cppwr_grid",0.1595
+3,"standard","Normal mean",1000,"cppwr_loop",16.8947
+3,"sample size","Two proportions",1000,"pwr_loop",191.8185
+3,"sample size","Two proportions",1000,"cppwr_loop",21.0451
+3,"standard","Two proportions",10000,"pwr_loop",211.5522
+3,"standard","Two proportions",10000,"pwr_vector",2.6312
+3,"standard","Two proportions",10000,"cppwr_grid",1.5712
+3,"standard","Two proportions",10000,"cppwr_loop",191.5257
+3,"standard","Correlation",10,"pwr_loop",0.20815
+3,"standard","Correlation",10,"pwr_vector",0.03245
+3,"standard","Correlation",10,"cppwr_grid",0.0147
+3,"standard","Correlation",10,"cppwr_loop",0.1822
+3,"standard","Chi-squared",1,"pwr_loop",0.025
+3,"standard","Chi-squared",1,"pwr_vector",0.0165
+3,"standard","Chi-squared",1,"cppwr_grid",0.00465
+3,"standard","Chi-squared",1,"cppwr_loop",0.02665
+3,"standard","t test, unequal n",1e+05,"pwr_vector",200.6748
+3,"standard","t test, unequal n",1e+05,"cppwr_grid",58.7455
+3,"standard","Two proportions, unequal n",10000,"pwr_loop",229.6853
+3,"standard","Two proportions, unequal n",10000,"pwr_vector",2.711
+3,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.7038
+3,"standard","Two proportions, unequal n",10000,"cppwr_loop",197.7793
+3,"standard","t test",1,"pwr_loop",0.0336
+3,"standard","t test",1,"pwr_vector",0.0263
+3,"standard","t test",1,"cppwr_grid",0.00795
+3,"standard","t test",1,"cppwr_loop",0.0315
+3,"standard","Two proportions",10,"pwr_loop",0.19595
+3,"standard","Two proportions",10,"pwr_vector",0.02325
+3,"standard","Two proportions",10,"cppwr_grid",0.00735
+3,"standard","Two proportions",10,"cppwr_loop",0.17145
+3,"standard","t test",1e+05,"pwr_vector",198.0416
+3,"standard","t test",1e+05,"cppwr_grid",53.3841
+3,"standard","Normal mean",1e+05,"pwr_vector",23.843
+3,"standard","Normal mean",1e+05,"cppwr_grid",15.3766
+3,"different sig.level","t test",10000,"pwr_vector",20.1685
+3,"different sig.level","t test",10000,"cppwr_grid",10.5152
+3,"different sig.level","Chi-squared",10000,"pwr_vector",72.5324
+3,"different sig.level","Chi-squared",10000,"cppwr_grid",6.6064
+3,"standard","t test",10,"pwr_loop",0.24095
+3,"standard","t test",10,"pwr_vector",0.04295
+3,"standard","t test",10,"cppwr_grid",0.01725
+3,"standard","t test",10,"cppwr_loop",0.208
+3,"standard","Two proportions, unequal n",100,"pwr_loop",1.92325
+3,"standard","Two proportions, unequal n",100,"pwr_vector",0.057
+3,"standard","Two proportions, unequal n",100,"cppwr_grid",0.02615
+3,"standard","Two proportions, unequal n",100,"cppwr_loop",1.70455
+3,"standard","One-way ANOVA",1,"pwr_loop",0.02625
+3,"standard","One-way ANOVA",1,"pwr_vector",0.01865
+3,"standard","One-way ANOVA",1,"cppwr_grid",0.0061
+3,"standard","One-way ANOVA",1,"cppwr_loop",0.0269
+3,"standard","Normal mean",1,"pwr_loop",0.0266
+3,"standard","Normal mean",1,"pwr_vector",0.0185
+3,"standard","Normal mean",1,"cppwr_grid",0.0052
+3,"standard","Normal mean",1,"cppwr_loop",0.0254
+3,"standard","Linear model",10,"pwr_loop",0.17805
+3,"standard","Linear model",10,"pwr_vector",0.04475
+3,"standard","Linear model",10,"cppwr_grid",0.01915
+3,"standard","Linear model",10,"cppwr_loop",0.1734
+3,"standard","Two proportions",1,"pwr_loop",0.0264
+3,"standard","Two proportions",1,"pwr_vector",0.0192
+3,"standard","Two proportions",1,"cppwr_grid",0.0051
+3,"standard","Two proportions",1,"cppwr_loop",0.0256
+3,"standard","Correlation",10000,"pwr_loop",229.8686
+3,"standard","Correlation",10000,"pwr_vector",10.0928
+3,"standard","Correlation",10000,"cppwr_grid",3.775
+3,"standard","Correlation",10000,"cppwr_loop",193.7147
+3,"standard","One proportion",100,"pwr_loop",1.90555
+3,"standard","One proportion",100,"pwr_vector",0.0464
+3,"standard","One proportion",100,"cppwr_grid",0.02145
+3,"standard","One proportion",100,"cppwr_loop",1.53985
+3,"sample size","Correlation",1000,"pwr_loop",270.4084
+3,"sample size","Correlation",1000,"cppwr_loop",39.2084
+3,"sample size","One proportion",1000,"pwr_loop",189.9361
+3,"sample size","One proportion",1000,"cppwr_loop",21.9703
+3,"standard","t test, unequal n",10000,"pwr_loop",249.2433
+3,"standard","t test, unequal n",10000,"pwr_vector",20.2881
+3,"standard","t test, unequal n",10000,"cppwr_grid",6.1397
+3,"standard","t test, unequal n",10000,"cppwr_loop",215.857
+3,"standard","One proportion",1,"pwr_loop",0.02725
+3,"standard","One proportion",1,"pwr_vector",0.01905
+3,"standard","One proportion",1,"cppwr_grid",0.00545
+3,"standard","One proportion",1,"cppwr_loop",0.0258
+4,"one-sided","t test",10000,"pwr_vector",13.2471
+4,"one-sided","t test",10000,"cppwr_grid",9.832
+4,"standard","Two proportions",10,"pwr_loop",0.1865
+4,"standard","Two proportions",10,"pwr_vector",0.0235
+4,"standard","Two proportions",10,"cppwr_grid",0.00755
+4,"standard","Two proportions",10,"cppwr_loop",0.17125
+4,"standard","Chi-squared",1e+05,"pwr_vector",728.6157
+4,"standard","Chi-squared",1e+05,"cppwr_grid",31.1381
+4,"standard","Correlation",1e+05,"pwr_vector",91.2375
+4,"standard","Correlation",1e+05,"cppwr_grid",30.7694
+4,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.4245
+4,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",1.9627
+4,"sample size","One-way ANOVA",1000,"pwr_loop",251.2319
+4,"sample size","One-way ANOVA",1000,"cppwr_loop",67.2422
+4,"standard","One proportion",100,"pwr_loop",1.7358
+4,"standard","One proportion",100,"pwr_vector",0.04535
+4,"standard","One proportion",100,"cppwr_grid",0.0225
+4,"standard","One proportion",100,"cppwr_loop",1.61925
+4,"standard","t test",10000,"pwr_loop",280.9664
+4,"standard","t test",10000,"pwr_vector",19.9469
+4,"standard","t test",10000,"cppwr_grid",5.3077
+4,"standard","t test",10000,"cppwr_loop",216.1713
+4,"standard","Correlation",100,"pwr_loop",2.0461
+4,"standard","Correlation",100,"pwr_vector",0.12835
+4,"standard","Correlation",100,"cppwr_grid",0.08835
+4,"standard","Correlation",100,"cppwr_loop",1.86245
+4,"different sig.level","Two proportions",10000,"pwr_vector",3.5518
+4,"different sig.level","Two proportions",10000,"cppwr_grid",2.0715
+4,"standard","Normal mean",1e+05,"pwr_vector",26.2613
+4,"standard","Normal mean",1e+05,"cppwr_grid",15.7744
+4,"standard","One-way ANOVA",100,"pwr_loop",1.96655
+4,"standard","One-way ANOVA",100,"pwr_vector",0.34995
+4,"standard","One-way ANOVA",100,"cppwr_grid",0.18285
+4,"standard","One-way ANOVA",100,"cppwr_loop",1.898
+4,"standard","Linear model",1,"pwr_loop",0.0274
+4,"standard","Linear model",1,"pwr_vector",0.0192
+4,"standard","Linear model",1,"cppwr_grid",0.00505
+4,"standard","Linear model",1,"cppwr_loop",0.0266
+4,"standard","t test, unequal n",1000,"pwr_loop",22.8643
+4,"standard","t test, unequal n",1000,"pwr_vector",1.9598
+4,"standard","t test, unequal n",1000,"cppwr_grid",0.7607
+4,"standard","t test, unequal n",1000,"cppwr_loop",19.8384
+4,"standard","Normal mean",10000,"pwr_loop",210.4861
+4,"standard","Normal mean",10000,"pwr_vector",2.5742
+4,"standard","Normal mean",10000,"cppwr_grid",1.5654
+4,"standard","Normal mean",10000,"cppwr_loop",171.5513
+4,"different sig.level","Normal mean",10000,"pwr_vector",3.4026
+4,"different sig.level","Normal mean",10000,"cppwr_grid",2.0794
+4,"standard","Two proportions, unequal n",10,"pwr_loop",0.21045
+4,"standard","Two proportions, unequal n",10,"pwr_vector",0.0262
+4,"standard","Two proportions, unequal n",10,"cppwr_grid",0.0081
+4,"standard","Two proportions, unequal n",10,"cppwr_loop",0.19595
+4,"standard","Correlation",1000,"pwr_loop",22.0065
+4,"standard","Correlation",1000,"pwr_vector",1.0058
+4,"standard","Correlation",1000,"cppwr_grid",0.5418
+4,"standard","Correlation",1000,"cppwr_loop",18.0983
+4,"standard","t test, unequal n",100,"pwr_loop",2.266
+4,"standard","t test, unequal n",100,"pwr_vector",0.2242
+4,"standard","t test, unequal n",100,"cppwr_grid",0.10755
+4,"standard","t test, unequal n",100,"cppwr_loop",1.9819
+4,"standard","Chi-squared",100,"pwr_loop",2.09735
+4,"standard","Chi-squared",100,"pwr_vector",0.6616
+4,"standard","Chi-squared",100,"cppwr_grid",0.04465
+4,"standard","Chi-squared",100,"cppwr_loop",1.6502
+4,"standard","Linear model",1000,"pwr_loop",19.6799
+4,"standard","Linear model",1000,"pwr_vector",3.4923
+4,"standard","Linear model",1000,"cppwr_grid",1.5596
+4,"standard","Linear model",1000,"cppwr_loop",18.8967
+4,"standard","t test",1e+05,"pwr_vector",192.4341
+4,"standard","t test",1e+05,"cppwr_grid",50.8361
+4,"standard","t test, unequal n",10,"pwr_loop",0.2152
+4,"standard","t test, unequal n",10,"pwr_vector",0.03975
+4,"standard","t test, unequal n",10,"cppwr_grid",0.0175
+4,"standard","t test, unequal n",10,"cppwr_loop",0.1954
+4,"standard","One-way ANOVA",1e+05,"pwr_vector",321.2595
+4,"standard","One-way ANOVA",1e+05,"cppwr_grid",55.0823
+4,"standard","One-way ANOVA",10000,"pwr_loop",250.356
+4,"standard","One-way ANOVA",10000,"pwr_vector",38.5603
+4,"standard","One-way ANOVA",10000,"cppwr_grid",6.6714
+4,"standard","One-way ANOVA",10000,"cppwr_loop",180.457
+4,"standard","One proportion",1e+05,"pwr_vector",29.6584
+4,"standard","One proportion",1e+05,"cppwr_grid",18.0151
+4,"standard","Two proportions, unequal n",10000,"pwr_loop",266.9762
+4,"standard","Two proportions, unequal n",10000,"pwr_vector",3.1976
+4,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.8403
+4,"standard","Two proportions, unequal n",10000,"cppwr_loop",228.0434
+4,"standard","Chi-squared",1,"pwr_loop",0.04165
+4,"standard","Chi-squared",1,"pwr_vector",0.0325
+4,"standard","Chi-squared",1,"cppwr_grid",0.00515
+4,"standard","Chi-squared",1,"cppwr_loop",0.02945
+4,"sample size","Linear model",1000,"pwr_loop",243.1513
+4,"sample size","Linear model",1000,"cppwr_loop",89.4375
+4,"sample size","Normal mean",1000,"pwr_loop",196.9279
+4,"sample size","Normal mean",1000,"cppwr_loop",21.5137
+4,"sample size","Chi-squared",1000,"pwr_loop",275.6754
+4,"sample size","Chi-squared",1000,"cppwr_loop",32.6142
+4,"standard","Two proportions",1,"pwr_loop",0.026
+4,"standard","Two proportions",1,"pwr_vector",0.01835
+4,"standard","Two proportions",1,"cppwr_grid",0.005
+4,"standard","Two proportions",1,"cppwr_loop",0.02475
+4,"standard","Correlation",10000,"pwr_loop",230.0979
+4,"standard","Correlation",10000,"pwr_vector",9.7883
+4,"standard","Correlation",10000,"cppwr_grid",3.5267
+4,"standard","Correlation",10000,"cppwr_loop",175.1301
+4,"standard","Normal mean",1000,"pwr_loop",19.3461
+4,"standard","Normal mean",1000,"pwr_vector",0.2772
+4,"standard","Normal mean",1000,"cppwr_grid",0.1619
+4,"standard","Normal mean",1000,"cppwr_loop",17.3353
+4,"standard","Two proportions, unequal n",100,"pwr_loop",2.16605
+4,"standard","Two proportions, unequal n",100,"pwr_vector",0.0574
+4,"standard","Two proportions, unequal n",100,"cppwr_grid",0.0283
+4,"standard","Two proportions, unequal n",100,"cppwr_loop",1.9382
+4,"standard","t test",1,"pwr_loop",0.034
+4,"standard","t test",1,"pwr_vector",0.02545
+4,"standard","t test",1,"cppwr_grid",0.0082
+4,"standard","t test",1,"cppwr_loop",0.0311
+4,"standard","Two proportions, unequal n",1e+05,"pwr_vector",27.7003
+4,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",17.543
+4,"standard","Two proportions",100,"pwr_loop",1.8845
+4,"standard","Two proportions",100,"pwr_vector",0.0489
+4,"standard","Two proportions",100,"cppwr_grid",0.02315
+4,"standard","Two proportions",100,"cppwr_loop",1.6272
+4,"standard","Two proportions, unequal n",1,"pwr_loop",0.0292
+4,"standard","Two proportions, unequal n",1,"pwr_vector",0.0207
+4,"standard","Two proportions, unequal n",1,"cppwr_grid",0.00565
+4,"standard","Two proportions, unequal n",1,"cppwr_loop",0.02805
+4,"standard","Normal mean",10,"pwr_loop",0.18815
+4,"standard","Normal mean",10,"pwr_vector",0.023
+4,"standard","Normal mean",10,"cppwr_grid",0.00715
+4,"standard","Normal mean",10,"cppwr_loop",0.168
+4,"standard","One proportion",1000,"pwr_loop",19.3001
+4,"standard","One proportion",1000,"pwr_vector",0.2544
+4,"standard","One proportion",1000,"cppwr_grid",0.1605
+4,"standard","One proportion",1000,"cppwr_loop",16.2237
+4,"standard","One proportion",1,"pwr_loop",0.02715
+4,"standard","One proportion",1,"pwr_vector",0.01935
+4,"standard","One proportion",1,"cppwr_grid",0.00545
+4,"standard","One proportion",1,"cppwr_loop",0.02655
+4,"sample size","Two proportions",1000,"pwr_loop",193.4199
+4,"sample size","Two proportions",1000,"cppwr_loop",24.8225
+4,"one-sided","t test, unequal n",10000,"pwr_vector",13.6573
+4,"one-sided","t test, unequal n",10000,"cppwr_grid",10.8915
+4,"standard","Two proportions",1e+05,"pwr_vector",28.1815
+4,"standard","Two proportions",1e+05,"cppwr_grid",16.763
+4,"standard","Correlation",1,"pwr_loop",0.03125
+4,"standard","Correlation",1,"pwr_vector",0.02335
+4,"standard","Correlation",1,"cppwr_grid",0.0066
+4,"standard","Correlation",1,"cppwr_loop",0.02915
+4,"standard","t test, unequal n",1e+05,"pwr_vector",207.0366
+4,"standard","t test, unequal n",1e+05,"cppwr_grid",59.311
+4,"standard","One-way ANOVA",1,"pwr_loop",0.02825
+4,"standard","One-way ANOVA",1,"pwr_vector",0.0201
+4,"standard","One-way ANOVA",1,"cppwr_grid",0.0048
+4,"standard","One-way ANOVA",1,"cppwr_loop",0.02635
+4,"standard","Two proportions",1000,"pwr_loop",20.9396
+4,"standard","Two proportions",1000,"pwr_vector",0.3097
+4,"standard","Two proportions",1000,"cppwr_grid",0.1689
+4,"standard","Two proportions",1000,"cppwr_loop",16.8183
+4,"standard","Two proportions, unequal n",1000,"pwr_loop",21.4579
+4,"standard","Two proportions, unequal n",1000,"pwr_vector",0.3315
+4,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.1728
+4,"standard","Two proportions, unequal n",1000,"cppwr_loop",19.9814
+4,"different sig.level","One-way ANOVA",10000,"pwr_vector",35.7147
+4,"different sig.level","One-way ANOVA",10000,"cppwr_grid",16.7311
+4,"standard","Chi-squared",10000,"pwr_loop",254.618
+4,"standard","Chi-squared",10000,"pwr_vector",74.3318
+4,"standard","Chi-squared",10000,"cppwr_grid",3.1205
+4,"standard","Chi-squared",10000,"cppwr_loop",183.4167
+4,"standard","Linear model",1e+05,"pwr_vector",333.1662
+4,"standard","Linear model",1e+05,"cppwr_grid",95.8608
+4,"standard","t test",100,"pwr_loop",2.7313
+4,"standard","t test",100,"pwr_vector",0.21625
+4,"standard","t test",100,"cppwr_grid",0.10525
+4,"standard","t test",100,"cppwr_loop",1.99765
+4,"standard","Two proportions",10000,"pwr_loop",222.9796
+4,"standard","Two proportions",10000,"pwr_vector",2.7852
+4,"standard","Two proportions",10000,"cppwr_grid",1.5805
+4,"standard","Two proportions",10000,"cppwr_loop",187.8532
+4,"different sig.level","Linear model",10000,"pwr_vector",36.1476
+4,"different sig.level","Linear model",10000,"cppwr_grid",17.8547
+4,"different sig.level","Correlation",10000,"pwr_vector",9.5038
+4,"different sig.level","Correlation",10000,"cppwr_grid",8.328
+4,"different sig.level","t test",10000,"pwr_vector",20.3864
+4,"different sig.level","t test",10000,"cppwr_grid",10.7065
+4,"standard","Linear model",10000,"pwr_loop",204.7813
+4,"standard","Linear model",10000,"pwr_vector",34.1569
+4,"standard","Linear model",10000,"cppwr_grid",11.6584
+4,"standard","Linear model",10000,"cppwr_loop",192.9285
+4,"standard","One-way ANOVA",10,"pwr_loop",0.18615
+4,"standard","One-way ANOVA",10,"pwr_vector",0.04515
+4,"standard","One-way ANOVA",10,"cppwr_grid",0.0183
+4,"standard","One-way ANOVA",10,"cppwr_loop",0.1791
+4,"standard","Linear model",100,"pwr_loop",1.92055
+4,"standard","Linear model",100,"pwr_vector",0.3584
+4,"standard","Linear model",100,"cppwr_grid",0.18255
+4,"standard","Linear model",100,"cppwr_loop",1.79425
+4,"different sig.level","One proportion",10000,"pwr_vector",3.2753
+4,"different sig.level","One proportion",10000,"cppwr_grid",1.9349
+4,"standard","One-way ANOVA",1000,"pwr_loop",20.1784
+4,"standard","One-way ANOVA",1000,"pwr_vector",3.3556
+4,"standard","One-way ANOVA",1000,"cppwr_grid",1.0415
+4,"standard","One-way ANOVA",1000,"cppwr_loop",18.4362
+4,"standard","Correlation",10,"pwr_loop",0.2062
+4,"standard","Correlation",10,"pwr_vector",0.0319
+4,"standard","Correlation",10,"cppwr_grid",0.01485
+4,"standard","Correlation",10,"cppwr_loop",0.17755
+4,"standard","Normal mean",1,"pwr_loop",0.02585
+4,"standard","Normal mean",1,"pwr_vector",0.01815
+4,"standard","Normal mean",1,"cppwr_grid",0.005
+4,"standard","Normal mean",1,"cppwr_loop",0.0249
+4,"standard","t test",10,"pwr_loop",0.2522
+4,"standard","t test",10,"pwr_vector",0.0452
+4,"standard","t test",10,"cppwr_grid",0.01925
+4,"standard","t test",10,"cppwr_loop",0.21375
+4,"standard","Linear model",10,"pwr_loop",0.1834
+4,"standard","Linear model",10,"pwr_vector",0.04915
+4,"standard","Linear model",10,"cppwr_grid",0.02075
+4,"standard","Linear model",10,"cppwr_loop",0.1794
+4,"sample size","Correlation",1000,"pwr_loop",260.3836
+4,"sample size","Correlation",1000,"cppwr_loop",38.5342
+4,"sample size","One proportion",1000,"pwr_loop",192.7024
+4,"sample size","One proportion",1000,"cppwr_loop",22.8227
+4,"standard","t test",1000,"pwr_loop",26.2633
+4,"standard","t test",1000,"pwr_vector",1.9725
+4,"standard","t test",1000,"cppwr_grid",0.6647
+4,"standard","t test",1000,"cppwr_loop",21.8401
+4,"standard","Chi-squared",1000,"pwr_loop",24.6466
+4,"standard","Chi-squared",1000,"pwr_vector",7.3913
+4,"standard","Chi-squared",1000,"cppwr_grid",0.3346
+4,"standard","Chi-squared",1000,"cppwr_loop",16.8234
+4,"standard","t test, unequal n",10000,"pwr_loop",246.5664
+4,"standard","t test, unequal n",10000,"pwr_vector",20.0059
+4,"standard","t test, unequal n",10000,"cppwr_grid",5.7693
+4,"standard","t test, unequal n",10000,"cppwr_loop",223.3953
+4,"different sig.level","t test, unequal n",10000,"pwr_vector",20.9637
+4,"different sig.level","t test, unequal n",10000,"cppwr_grid",11.0017
+4,"standard","t test, unequal n",1,"pwr_loop",0.0316
+4,"standard","t test, unequal n",1,"pwr_vector",0.0233
+4,"standard","t test, unequal n",1,"cppwr_grid",0.00695
+4,"standard","t test, unequal n",1,"cppwr_loop",0.03015
+4,"standard","One proportion",10000,"pwr_loop",227.0177
+4,"standard","One proportion",10000,"pwr_vector",2.5125
+4,"standard","One proportion",10000,"cppwr_grid",1.5841
+4,"standard","One proportion",10000,"cppwr_loop",179.2413
+4,"standard","Normal mean",100,"pwr_loop",1.8174
+4,"standard","Normal mean",100,"pwr_vector",0.0496
+4,"standard","Normal mean",100,"cppwr_grid",0.02325
+4,"standard","Normal mean",100,"cppwr_loop",1.5832
+4,"standard","Chi-squared",10,"pwr_loop",0.2055
+4,"standard","Chi-squared",10,"pwr_vector",0.0688
+4,"standard","Chi-squared",10,"cppwr_grid",0.00855
+4,"standard","Chi-squared",10,"cppwr_loop",0.17105
+4,"sample size","t test",1000,"pwr_loop",257.8295
+4,"sample size","t test",1000,"cppwr_loop",57.2199
+4,"different sig.level","Chi-squared",10000,"pwr_vector",74.4565
+4,"different sig.level","Chi-squared",10000,"cppwr_grid",6.9604
+4,"standard","One proportion",10,"pwr_loop",0.1834
+4,"standard","One proportion",10,"pwr_vector",0.0222
+4,"standard","One proportion",10,"cppwr_grid",0.0074
+4,"standard","One proportion",10,"cppwr_loop",0.16345
+5,"one-sided","t test",10000,"pwr_vector",13.3292
+5,"one-sided","t test",10000,"cppwr_grid",10.2053
+5,"standard","Linear model",10000,"pwr_loop",207.2213
+5,"standard","Linear model",10000,"pwr_vector",34.3986
+5,"standard","Linear model",10000,"cppwr_grid",11.6954
+5,"standard","Linear model",10000,"cppwr_loop",196.3426
+5,"standard","Chi-squared",1000,"pwr_loop",23.5647
+5,"standard","Chi-squared",1000,"pwr_vector",7.6732
+5,"standard","Chi-squared",1000,"cppwr_grid",0.3518
+5,"standard","Chi-squared",1000,"cppwr_loop",17.3826
+5,"standard","Normal mean",1e+05,"pwr_vector",24.7628
+5,"standard","Normal mean",1e+05,"cppwr_grid",15.2186
+5,"sample size","Two proportions",1000,"pwr_loop",193.5323
+5,"sample size","Two proportions",1000,"cppwr_loop",26.7981
+5,"standard","Two proportions, unequal n",1e+05,"pwr_vector",27.5925
+5,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",16.9727
+5,"standard","t test, unequal n",10,"pwr_loop",0.2235
+5,"standard","t test, unequal n",10,"pwr_vector",0.04305
+5,"standard","t test, unequal n",10,"cppwr_grid",0.017
+5,"standard","t test, unequal n",10,"cppwr_loop",0.19965
+5,"standard","Correlation",10,"pwr_loop",0.2117
+5,"standard","Correlation",10,"pwr_vector",0.03315
+5,"standard","Correlation",10,"cppwr_grid",0.0142
+5,"standard","Correlation",10,"cppwr_loop",0.17445
+5,"standard","Normal mean",10,"pwr_loop",0.18445
+5,"standard","Normal mean",10,"pwr_vector",0.0226
+5,"standard","Normal mean",10,"cppwr_grid",0.007
+5,"standard","Normal mean",10,"cppwr_loop",0.16205
+5,"standard","One-way ANOVA",1000,"pwr_loop",21.9138
+5,"standard","One-way ANOVA",1000,"pwr_vector",3.2569
+5,"standard","One-way ANOVA",1000,"cppwr_grid",1.0254
+5,"standard","One-way ANOVA",1000,"cppwr_loop",18.7597
+5,"different sig.level","One-way ANOVA",10000,"pwr_vector",35.1709
+5,"different sig.level","One-way ANOVA",10000,"cppwr_grid",16.2646
+5,"standard","Two proportions",1e+05,"pwr_vector",25.9004
+5,"standard","Two proportions",1e+05,"cppwr_grid",15.3444
+5,"standard","Two proportions, unequal n",10,"pwr_loop",0.20165
+5,"standard","Two proportions, unequal n",10,"pwr_vector",0.0248
+5,"standard","Two proportions, unequal n",10,"cppwr_grid",0.00795
+5,"standard","Two proportions, unequal n",10,"cppwr_loop",0.1831
+5,"standard","t test",10,"pwr_loop",0.2512
+5,"standard","t test",10,"pwr_vector",0.04375
+5,"standard","t test",10,"cppwr_grid",0.01735
+5,"standard","t test",10,"cppwr_loop",0.20845
+5,"standard","t test, unequal n",100,"pwr_loop",2.20815
+5,"standard","t test, unequal n",100,"pwr_vector",0.2177
+5,"standard","t test, unequal n",100,"cppwr_grid",0.106
+5,"standard","t test, unequal n",100,"cppwr_loop",1.80255
+5,"standard","Correlation",10000,"pwr_loop",237.1094
+5,"standard","Correlation",10000,"pwr_vector",9.8384
+5,"standard","Correlation",10000,"cppwr_grid",3.6907
+5,"standard","Correlation",10000,"cppwr_loop",192.4671
+5,"one-sided","t test, unequal n",10000,"pwr_vector",14.0555
+5,"one-sided","t test, unequal n",10000,"cppwr_grid",10.2727
+5,"standard","One-way ANOVA",10,"pwr_loop",0.19575
+5,"standard","One-way ANOVA",10,"pwr_vector",0.04935
+5,"standard","One-way ANOVA",10,"cppwr_grid",0.01825
+5,"standard","One-way ANOVA",10,"cppwr_loop",0.1843
+5,"standard","Chi-squared",1e+05,"pwr_vector",742.488
+5,"standard","Chi-squared",1e+05,"cppwr_grid",32.3094
+5,"standard","Two proportions",10000,"pwr_loop",210.8484
+5,"standard","Two proportions",10000,"pwr_vector",2.6204
+5,"standard","Two proportions",10000,"cppwr_grid",1.61
+5,"standard","Two proportions",10000,"cppwr_loop",188.1772
+5,"standard","t test, unequal n",1e+05,"pwr_vector",207.4113
+5,"standard","t test, unequal n",1e+05,"cppwr_grid",55.4522
+5,"standard","t test, unequal n",10000,"pwr_loop",245.3
+5,"standard","t test, unequal n",10000,"pwr_vector",20.5045
+5,"standard","t test, unequal n",10000,"cppwr_grid",5.664
+5,"standard","t test, unequal n",10000,"cppwr_loop",210.9198
+5,"sample size","One-way ANOVA",1000,"pwr_loop",261.7262
+5,"sample size","One-way ANOVA",1000,"cppwr_loop",75.4657
+5,"standard","One-way ANOVA",100,"pwr_loop",1.8085
+5,"standard","One-way ANOVA",100,"pwr_vector",0.3534
+5,"standard","One-way ANOVA",100,"cppwr_grid",0.1586
+5,"standard","One-way ANOVA",100,"cppwr_loop",1.73885
+5,"different sig.level","One proportion",10000,"pwr_vector",3.2077
+5,"different sig.level","One proportion",10000,"cppwr_grid",1.9218
+5,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.5194
+5,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",2.0933
+5,"standard","Correlation",1000,"pwr_loop",23.4013
+5,"standard","Correlation",1000,"pwr_vector",1.0424
+5,"standard","Correlation",1000,"cppwr_grid",0.5574
+5,"standard","Correlation",1000,"cppwr_loop",18.6204
+5,"standard","t test",1,"pwr_loop",0.0327
+5,"standard","t test",1,"pwr_vector",0.02475
+5,"standard","t test",1,"cppwr_grid",0.0082
+5,"standard","t test",1,"cppwr_loop",0.03055
+5,"standard","Correlation",1,"pwr_loop",0.0304
+5,"standard","Correlation",1,"pwr_vector",0.02195
+5,"standard","Correlation",1,"cppwr_grid",0.0065
+5,"standard","Correlation",1,"cppwr_loop",0.0306
+5,"standard","Two proportions",1000,"pwr_loop",20.6313
+5,"standard","Two proportions",1000,"pwr_vector",0.2832
+5,"standard","Two proportions",1000,"cppwr_grid",0.1814
+5,"standard","Two proportions",1000,"cppwr_loop",18.8504
+5,"standard","Chi-squared",100,"pwr_loop",2.3731
+5,"standard","Chi-squared",100,"pwr_vector",0.84775
+5,"standard","Chi-squared",100,"cppwr_grid",0.04255
+5,"standard","Chi-squared",100,"cppwr_loop",1.65755
+5,"standard","Correlation",1e+05,"pwr_vector",98.2728
+5,"standard","Correlation",1e+05,"cppwr_grid",34.4991
+5,"standard","Normal mean",1,"pwr_loop",0.0321
+5,"standard","Normal mean",1,"pwr_vector",0.0226
+5,"standard","Normal mean",1,"cppwr_grid",0.01235
+5,"standard","Normal mean",1,"cppwr_loop",0.0408
+5,"standard","Chi-squared",10000,"pwr_loop",255.6303
+5,"standard","Chi-squared",10000,"pwr_vector",77.2497
+5,"standard","Chi-squared",10000,"cppwr_grid",3.1696
+5,"standard","Chi-squared",10000,"cppwr_loop",185.8895
+5,"standard","Linear model",1,"pwr_loop",0.02945
+5,"standard","Linear model",1,"pwr_vector",0.02055
+5,"standard","Linear model",1,"cppwr_grid",0.0054
+5,"standard","Linear model",1,"cppwr_loop",0.02835
+5,"standard","Two proportions, unequal n",1,"pwr_loop",0.0298
+5,"standard","Two proportions, unequal n",1,"pwr_vector",0.0207
+5,"standard","Two proportions, unequal n",1,"cppwr_grid",0.00575
+5,"standard","Two proportions, unequal n",1,"cppwr_loop",0.02915
+5,"different sig.level","Normal mean",10000,"pwr_vector",3.5355
+5,"different sig.level","Normal mean",10000,"cppwr_grid",1.9628
+5,"sample size","Chi-squared",1000,"pwr_loop",305.5731
+5,"sample size","Chi-squared",1000,"cppwr_loop",36.7087
+5,"standard","Two proportions, unequal n",100,"pwr_loop",2.07115
+5,"standard","Two proportions, unequal n",100,"pwr_vector",0.0569
+5,"standard","Two proportions, unequal n",100,"cppwr_grid",0.0282
+5,"standard","Two proportions, unequal n",100,"cppwr_loop",1.9005
+5,"different sig.level","Chi-squared",10000,"pwr_vector",76.3256
+5,"different sig.level","Chi-squared",10000,"cppwr_grid",6.906
+5,"standard","Chi-squared",10,"pwr_loop",0.22055
+5,"standard","Chi-squared",10,"pwr_vector",0.0858
+5,"standard","Chi-squared",10,"cppwr_grid",0.00825
+5,"standard","Chi-squared",10,"cppwr_loop",0.16935
+5,"standard","Chi-squared",1,"pwr_loop",0.031
+5,"standard","Chi-squared",1,"pwr_vector",0.0229
+5,"standard","Chi-squared",1,"cppwr_grid",0.00415
+5,"standard","Chi-squared",1,"cppwr_loop",0.02485
+5,"sample size","One proportion",1000,"pwr_loop",201.6094
+5,"sample size","One proportion",1000,"cppwr_loop",23.0712
+5,"standard","Two proportions",10,"pwr_loop",0.1881
+5,"standard","Two proportions",10,"pwr_vector",0.02275
+5,"standard","Two proportions",10,"cppwr_grid",0.0069
+5,"standard","Two proportions",10,"cppwr_loop",0.1662
+5,"sample size","t test",1000,"pwr_loop",253.6629
+5,"sample size","t test",1000,"cppwr_loop",55.4219
+5,"standard","One proportion",100,"pwr_loop",1.7503
+5,"standard","One proportion",100,"pwr_vector",0.0472
+5,"standard","One proportion",100,"cppwr_grid",0.02155
+5,"standard","One proportion",100,"cppwr_loop",1.51955
+5,"different sig.level","t test",10000,"pwr_vector",19.9072
+5,"different sig.level","t test",10000,"cppwr_grid",10.745
+5,"sample size","Normal mean",1000,"pwr_loop",190.9164
+5,"sample size","Normal mean",1000,"cppwr_loop",23.2003
+5,"standard","Linear model",1e+05,"pwr_vector",345.3226
+5,"standard","Linear model",1e+05,"cppwr_grid",106.7732
+5,"different sig.level","Linear model",10000,"pwr_vector",33.0887
+5,"different sig.level","Linear model",10000,"cppwr_grid",16.6445
+5,"standard","One proportion",1000,"pwr_loop",20.211
+5,"standard","One proportion",1000,"pwr_vector",0.2552
+5,"standard","One proportion",1000,"cppwr_grid",0.1562
+5,"standard","One proportion",1000,"cppwr_loop",16.6336
+5,"standard","t test",1000,"pwr_loop",25.3157
+5,"standard","t test",1000,"pwr_vector",1.9338
+5,"standard","t test",1000,"cppwr_grid",0.6654
+5,"standard","t test",1000,"cppwr_loop",20.3602
+5,"standard","One-way ANOVA",10000,"pwr_loop",211.8378
+5,"standard","One-way ANOVA",10000,"pwr_vector",34.3273
+5,"standard","One-way ANOVA",10000,"cppwr_grid",6.0631
+5,"standard","One-way ANOVA",10000,"cppwr_loop",187.2436
+5,"standard","Linear model",1000,"pwr_loop",19.9132
+5,"standard","Linear model",1000,"pwr_vector",3.3441
+5,"standard","Linear model",1000,"cppwr_grid",1.59
+5,"standard","Linear model",1000,"cppwr_loop",17.461
+5,"standard","Correlation",100,"pwr_loop",2.10845
+5,"standard","Correlation",100,"pwr_vector",0.125
+5,"standard","Correlation",100,"cppwr_grid",0.08685
+5,"standard","Correlation",100,"cppwr_loop",1.73775
+5,"standard","Linear model",10,"pwr_loop",0.1856
+5,"standard","Linear model",10,"pwr_vector",0.0474
+5,"standard","Linear model",10,"cppwr_grid",0.0206
+5,"standard","Linear model",10,"cppwr_loop",0.18025
+5,"standard","Two proportions",1,"pwr_loop",0.0272
+5,"standard","Two proportions",1,"pwr_vector",0.0191
+5,"standard","Two proportions",1,"cppwr_grid",0.0054
+5,"standard","Two proportions",1,"cppwr_loop",0.0256
+5,"standard","t test",1e+05,"pwr_vector",195.3112
+5,"standard","t test",1e+05,"cppwr_grid",50.6598
+5,"standard","One-way ANOVA",1,"pwr_loop",0.0273
+5,"standard","One-way ANOVA",1,"pwr_vector",0.0196
+5,"standard","One-way ANOVA",1,"cppwr_grid",0.004
+5,"standard","One-way ANOVA",1,"cppwr_loop",0.02435
+5,"standard","t test, unequal n",1,"pwr_loop",0.03215
+5,"standard","t test, unequal n",1,"pwr_vector",0.02505
+5,"standard","t test, unequal n",1,"cppwr_grid",0.00715
+5,"standard","t test, unequal n",1,"cppwr_loop",0.03
+5,"standard","Normal mean",100,"pwr_loop",1.8179
+5,"standard","Normal mean",100,"pwr_vector",0.0504
+5,"standard","Normal mean",100,"cppwr_grid",0.02395
+5,"standard","Normal mean",100,"cppwr_loop",1.59235
+5,"standard","Two proportions",100,"pwr_loop",1.7268
+5,"standard","Two proportions",100,"pwr_vector",0.04855
+5,"standard","Two proportions",100,"cppwr_grid",0.02365
+5,"standard","Two proportions",100,"cppwr_loop",1.5278
+5,"standard","Normal mean",10000,"pwr_loop",205.3599
+5,"standard","Normal mean",10000,"pwr_vector",2.4679
+5,"standard","Normal mean",10000,"cppwr_grid",1.5261
+5,"standard","Normal mean",10000,"cppwr_loop",186.152
+5,"standard","Normal mean",1000,"pwr_loop",18.2211
+5,"standard","Normal mean",1000,"pwr_vector",0.2707
+5,"standard","Normal mean",1000,"cppwr_grid",0.1644
+5,"standard","Normal mean",1000,"cppwr_loop",16.2531
+5,"sample size","Linear model",1000,"pwr_loop",244.2399
+5,"sample size","Linear model",1000,"cppwr_loop",86.6393
+5,"different sig.level","t test, unequal n",10000,"pwr_vector",19.8764
+5,"different sig.level","t test, unequal n",10000,"cppwr_grid",10.5532
+5,"standard","Linear model",100,"pwr_loop",1.78985
+5,"standard","Linear model",100,"pwr_vector",0.3462
+5,"standard","Linear model",100,"cppwr_grid",0.1701
+5,"standard","Linear model",100,"cppwr_loop",1.8041
+5,"different sig.level","Two proportions",10000,"pwr_vector",3.2583
+5,"different sig.level","Two proportions",10000,"cppwr_grid",1.9021
+5,"standard","One proportion",1e+05,"pwr_vector",22.8282
+5,"standard","One proportion",1e+05,"cppwr_grid",14.4902
+5,"standard","t test",100,"pwr_loop",2.54125
+5,"standard","t test",100,"pwr_vector",0.21905
+5,"standard","t test",100,"cppwr_grid",0.10795
+5,"standard","t test",100,"cppwr_loop",2.0514
+5,"standard","Two proportions, unequal n",1000,"pwr_loop",21.8328
+5,"standard","Two proportions, unequal n",1000,"pwr_vector",0.3049
+5,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.172
+5,"standard","Two proportions, unequal n",1000,"cppwr_loop",17.9321
+5,"standard","One-way ANOVA",1e+05,"pwr_vector",317.5108
+5,"standard","One-way ANOVA",1e+05,"cppwr_grid",53.0242
+5,"standard","One proportion",10,"pwr_loop",0.17695
+5,"standard","One proportion",10,"pwr_vector",0.02165
+5,"standard","One proportion",10,"cppwr_grid",0.00665
+5,"standard","One proportion",10,"cppwr_loop",0.1713
+5,"sample size","Correlation",1000,"pwr_loop",247.6206
+5,"sample size","Correlation",1000,"cppwr_loop",38.175
+5,"standard","t test",10000,"pwr_loop",271.6794
+5,"standard","t test",10000,"pwr_vector",19.7114
+5,"standard","t test",10000,"cppwr_grid",5.3193
+5,"standard","t test",10000,"cppwr_loop",214.6314
+5,"standard","t test, unequal n",1000,"pwr_loop",23.637
+5,"standard","t test, unequal n",1000,"pwr_vector",2.0157
+5,"standard","t test, unequal n",1000,"cppwr_grid",0.7984
+5,"standard","t test, unequal n",1000,"cppwr_loop",18.8304
+5,"standard","Two proportions, unequal n",10000,"pwr_loop",228.9948
+5,"standard","Two proportions, unequal n",10000,"pwr_vector",2.8709
+5,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.711
+5,"standard","Two proportions, unequal n",10000,"cppwr_loop",202.6432
+5,"standard","One proportion",1,"pwr_loop",0.0278
+5,"standard","One proportion",1,"pwr_vector",0.0202
+5,"standard","One proportion",1,"cppwr_grid",0.00555
+5,"standard","One proportion",1,"cppwr_loop",0.02645
+5,"standard","One proportion",10000,"pwr_loop",209.3953
+5,"standard","One proportion",10000,"pwr_vector",2.4041
+5,"standard","One proportion",10000,"cppwr_grid",1.51
+5,"standard","One proportion",10000,"cppwr_loop",186.4929
+5,"different sig.level","Correlation",10000,"pwr_vector",10.5022
+5,"different sig.level","Correlation",10000,"cppwr_grid",9.1482
+6,"standard","One-way ANOVA",1,"pwr_loop",0.0272
+6,"standard","One-way ANOVA",1,"pwr_vector",0.01905
+6,"standard","One-way ANOVA",1,"cppwr_grid",0.0061
+6,"standard","One-way ANOVA",1,"cppwr_loop",0.02755
+6,"standard","Two proportions, unequal n",100,"pwr_loop",2.0768
+6,"standard","Two proportions, unequal n",100,"pwr_vector",0.0507
+6,"standard","Two proportions, unequal n",100,"cppwr_grid",0.0249
+6,"standard","Two proportions, unequal n",100,"cppwr_loop",1.84085
+6,"sample size","Linear model",1000,"pwr_loop",239.6535
+6,"sample size","Linear model",1000,"cppwr_loop",87.192
+6,"sample size","One-way ANOVA",1000,"pwr_loop",255.2626
+6,"sample size","One-way ANOVA",1000,"cppwr_loop",70.7949
+6,"different sig.level","Chi-squared",10000,"pwr_vector",74.2775
+6,"different sig.level","Chi-squared",10000,"cppwr_grid",6.6446
+6,"standard","Linear model",1,"pwr_loop",0.02555
+6,"standard","Linear model",1,"pwr_vector",0.0172
+6,"standard","Linear model",1,"cppwr_grid",0.00525
+6,"standard","Linear model",1,"cppwr_loop",0.0261
+6,"one-sided","t test, unequal n",10000,"pwr_vector",12.1071
+6,"one-sided","t test, unequal n",10000,"cppwr_grid",9.6192
+6,"different sig.level","Two proportions",10000,"pwr_vector",3.3268
+6,"different sig.level","Two proportions",10000,"cppwr_grid",1.9882
+6,"different sig.level","Linear model",10000,"pwr_vector",33.6355
+6,"different sig.level","Linear model",10000,"cppwr_grid",16.8931
+6,"standard","One-way ANOVA",100,"pwr_loop",1.8171
+6,"standard","One-way ANOVA",100,"pwr_vector",0.34045
+6,"standard","One-way ANOVA",100,"cppwr_grid",0.15945
+6,"standard","One-way ANOVA",100,"cppwr_loop",2.1306
+6,"standard","t test, unequal n",10000,"pwr_loop",256.1281
+6,"standard","t test, unequal n",10000,"pwr_vector",19.5069
+6,"standard","t test, unequal n",10000,"cppwr_grid",5.8643
+6,"standard","t test, unequal n",10000,"cppwr_loop",215.2867
+6,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.6287
+6,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",2.1974
+6,"different sig.level","One proportion",10000,"pwr_vector",3.0485
+6,"different sig.level","One proportion",10000,"cppwr_grid",2.0223
+6,"standard","Correlation",100,"pwr_loop",2.1397
+6,"standard","Correlation",100,"pwr_vector",0.1195
+6,"standard","Correlation",100,"cppwr_grid",0.0831
+6,"standard","Correlation",100,"cppwr_loop",1.66115
+6,"standard","Chi-squared",10,"pwr_loop",0.23795
+6,"standard","Chi-squared",10,"pwr_vector",0.1007
+6,"standard","Chi-squared",10,"cppwr_grid",0.0083
+6,"standard","Chi-squared",10,"cppwr_loop",0.1744
+6,"sample size","t test",1000,"pwr_loop",250.2688
+6,"sample size","t test",1000,"cppwr_loop",55.6029
+6,"different sig.level","Normal mean",10000,"pwr_vector",3.4656
+6,"different sig.level","Normal mean",10000,"cppwr_grid",2.2138
+6,"standard","Two proportions",1,"pwr_loop",0.02855
+6,"standard","Two proportions",1,"pwr_vector",0.0202
+6,"standard","Two proportions",1,"cppwr_grid",0.0057
+6,"standard","Two proportions",1,"cppwr_loop",0.02755
+6,"standard","One-way ANOVA",1000,"pwr_loop",20.9805
+6,"standard","One-way ANOVA",1000,"pwr_vector",3.3533
+6,"standard","One-way ANOVA",1000,"cppwr_grid",1.0099
+6,"standard","One-way ANOVA",1000,"cppwr_loop",19.0932
+6,"standard","Linear model",10,"pwr_loop",0.18695
+6,"standard","Linear model",10,"pwr_vector",0.05015
+6,"standard","Linear model",10,"cppwr_grid",0.02
+6,"standard","Linear model",10,"cppwr_loop",0.18155
+6,"standard","t test",10,"pwr_loop",0.2434
+6,"standard","t test",10,"pwr_vector",0.0422
+6,"standard","t test",10,"cppwr_grid",0.0175
+6,"standard","t test",10,"cppwr_loop",0.20995
+6,"standard","Chi-squared",1,"pwr_loop",0.0365
+6,"standard","Chi-squared",1,"pwr_vector",0.02835
+6,"standard","Chi-squared",1,"cppwr_grid",0.0045
+6,"standard","Chi-squared",1,"cppwr_loop",0.02545
+6,"standard","t test, unequal n",1000,"pwr_loop",23.1618
+6,"standard","t test, unequal n",1000,"pwr_vector",1.9293
+6,"standard","t test, unequal n",1000,"cppwr_grid",0.7295
+6,"standard","t test, unequal n",1000,"cppwr_loop",19.4831
+6,"standard","Linear model",1e+05,"pwr_vector",337.3775
+6,"standard","Linear model",1e+05,"cppwr_grid",91.7927
+6,"standard","One proportion",1000,"pwr_loop",18.8584
+6,"standard","One proportion",1000,"pwr_vector",0.2725
+6,"standard","One proportion",1000,"cppwr_grid",0.1535
+6,"standard","One proportion",1000,"cppwr_loop",17.5782
+6,"standard","Normal mean",10000,"pwr_loop",215.7282
+6,"standard","Normal mean",10000,"pwr_vector",2.5612
+6,"standard","Normal mean",10000,"cppwr_grid",1.5312
+6,"standard","Normal mean",10000,"cppwr_loop",183.4661
+6,"standard","Normal mean",100,"pwr_loop",1.80865
+6,"standard","Normal mean",100,"pwr_vector",0.04965
+6,"standard","Normal mean",100,"cppwr_grid",0.02425
+6,"standard","Normal mean",100,"cppwr_loop",1.58995
+6,"standard","Two proportions",10000,"pwr_loop",219.4222
+6,"standard","Two proportions",10000,"pwr_vector",2.554
+6,"standard","Two proportions",10000,"cppwr_grid",1.5875
+6,"standard","Two proportions",10000,"cppwr_loop",192.9041
+6,"standard","One-way ANOVA",1e+05,"pwr_vector",335.3454
+6,"standard","One-way ANOVA",1e+05,"cppwr_grid",53.4188
+6,"standard","Normal mean",10,"pwr_loop",0.1978
+6,"standard","Normal mean",10,"pwr_vector",0.0243
+6,"standard","Normal mean",10,"cppwr_grid",0.0079
+6,"standard","Normal mean",10,"cppwr_loop",0.1663
+6,"standard","Normal mean",1e+05,"pwr_vector",23.4098
+6,"standard","Normal mean",1e+05,"cppwr_grid",14.4099
+6,"standard","Correlation",1000,"pwr_loop",19.8609
+6,"standard","Correlation",1000,"pwr_vector",0.9628
+6,"standard","Correlation",1000,"cppwr_grid",0.5121
+6,"standard","Correlation",1000,"cppwr_loop",17.2469
+6,"different sig.level","t test",10000,"pwr_vector",19.2084
+6,"different sig.level","t test",10000,"cppwr_grid",10.417
+6,"different sig.level","t test, unequal n",10000,"pwr_vector",20.0229
+6,"different sig.level","t test, unequal n",10000,"cppwr_grid",10.4617
+6,"standard","Correlation",1e+05,"pwr_vector",92.2527
+6,"standard","Correlation",1e+05,"cppwr_grid",32.1671
+6,"standard","t test",1e+05,"pwr_vector",188.5173
+6,"standard","t test",1e+05,"cppwr_grid",49.8649
+6,"one-sided","t test",10000,"pwr_vector",12.2755
+6,"one-sided","t test",10000,"cppwr_grid",9.6848
+6,"standard","Chi-squared",1e+05,"pwr_vector",735.5424
+6,"standard","Chi-squared",1e+05,"cppwr_grid",31.4963
+6,"standard","Normal mean",1000,"pwr_loop",18.7894
+6,"standard","Normal mean",1000,"pwr_vector",0.2588
+6,"standard","Normal mean",1000,"cppwr_grid",0.157
+6,"standard","Normal mean",1000,"cppwr_loop",17.267
+6,"standard","Normal mean",1,"pwr_loop",0.02575
+6,"standard","Normal mean",1,"pwr_vector",0.0181
+6,"standard","Normal mean",1,"cppwr_grid",0.0052
+6,"standard","Normal mean",1,"cppwr_loop",0.0245
+6,"sample size","Chi-squared",1000,"pwr_loop",275.0778
+6,"sample size","Chi-squared",1000,"cppwr_loop",31.5719
+6,"standard","Two proportions",1e+05,"pwr_vector",25.271
+6,"standard","Two proportions",1e+05,"cppwr_grid",15.8267
+6,"standard","Two proportions, unequal n",10000,"pwr_loop",223.1871
+6,"standard","Two proportions, unequal n",10000,"pwr_vector",2.6633
+6,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.6196
+6,"standard","Two proportions, unequal n",10000,"cppwr_loop",212.5
+6,"standard","Two proportions",10,"pwr_loop",0.1937
+6,"standard","Two proportions",10,"pwr_vector",0.02365
+6,"standard","Two proportions",10,"cppwr_grid",0.00745
+6,"standard","Two proportions",10,"cppwr_loop",0.17195
+6,"standard","t test, unequal n",10,"pwr_loop",0.23725
+6,"standard","t test, unequal n",10,"pwr_vector",0.0462
+6,"standard","t test, unequal n",10,"cppwr_grid",0.0193
+6,"standard","t test, unequal n",10,"cppwr_loop",0.22005
+6,"standard","t test, unequal n",1,"pwr_loop",0.03135
+6,"standard","t test, unequal n",1,"pwr_vector",0.02295
+6,"standard","t test, unequal n",1,"cppwr_grid",0.0072
+6,"standard","t test, unequal n",1,"cppwr_loop",0.03045
+6,"standard","One-way ANOVA",10,"pwr_loop",0.19495
+6,"standard","One-way ANOVA",10,"pwr_vector",0.0474
+6,"standard","One-way ANOVA",10,"cppwr_grid",0.01655
+6,"standard","One-way ANOVA",10,"cppwr_loop",0.18815
+6,"standard","Chi-squared",100,"pwr_loop",2.4824
+6,"standard","Chi-squared",100,"pwr_vector",0.8213
+6,"standard","Chi-squared",100,"cppwr_grid",0.04515
+6,"standard","Chi-squared",100,"cppwr_loop",1.7089
+6,"sample size","Correlation",1000,"pwr_loop",279.9528
+6,"sample size","Correlation",1000,"cppwr_loop",37.6197
+6,"different sig.level","One-way ANOVA",10000,"pwr_vector",36.7415
+6,"different sig.level","One-way ANOVA",10000,"cppwr_grid",16.6871
+6,"standard","t test",10000,"pwr_loop",286.7746
+6,"standard","t test",10000,"pwr_vector",20.0007
+6,"standard","t test",10000,"cppwr_grid",5.8082
+6,"standard","t test",10000,"cppwr_loop",231.7411
+6,"standard","Linear model",100,"pwr_loop",1.93435
+6,"standard","Linear model",100,"pwr_vector",0.3723
+6,"standard","Linear model",100,"cppwr_grid",0.1783
+6,"standard","Linear model",100,"cppwr_loop",1.87165
+6,"standard","t test, unequal n",1e+05,"pwr_vector",200.5413
+6,"standard","t test, unequal n",1e+05,"cppwr_grid",57.8574
+6,"standard","t test",1,"pwr_loop",0.03315
+6,"standard","t test",1,"pwr_vector",0.0254
+6,"standard","t test",1,"cppwr_grid",0.00825
+6,"standard","t test",1,"cppwr_loop",0.03055
+6,"standard","Correlation",10,"pwr_loop",0.208
+6,"standard","Correlation",10,"pwr_vector",0.0319
+6,"standard","Correlation",10,"cppwr_grid",0.01405
+6,"standard","Correlation",10,"cppwr_loop",0.1727
+6,"sample size","One proportion",1000,"pwr_loop",190.2013
+6,"sample size","One proportion",1000,"cppwr_loop",21.5417
+6,"standard","Linear model",1000,"pwr_loop",21.2635
+6,"standard","Linear model",1000,"pwr_vector",3.4359
+6,"standard","Linear model",1000,"cppwr_grid",1.6581
+6,"standard","Linear model",1000,"cppwr_loop",21.2198
+6,"standard","Chi-squared",1000,"pwr_loop",27.3163
+6,"standard","Chi-squared",1000,"pwr_vector",7.962
+6,"standard","Chi-squared",1000,"cppwr_grid",0.3522
+6,"standard","Chi-squared",1000,"cppwr_loop",18.5811
+6,"standard","Two proportions",100,"pwr_loop",2.0873
+6,"standard","Two proportions",100,"pwr_vector",0.05855
+6,"standard","Two proportions",100,"cppwr_grid",0.02835
+6,"standard","Two proportions",100,"cppwr_loop",1.7672
+6,"standard","t test",100,"pwr_loop",2.93615
+6,"standard","t test",100,"pwr_vector",0.24195
+6,"standard","t test",100,"cppwr_grid",0.1236
+6,"standard","t test",100,"cppwr_loop",2.30605
+6,"standard","One proportion",10,"pwr_loop",0.1991
+6,"standard","One proportion",10,"pwr_vector",0.02345
+6,"standard","One proportion",10,"cppwr_grid",0.0076
+6,"standard","One proportion",10,"cppwr_loop",0.17875
+6,"standard","t test, unequal n",100,"pwr_loop",2.6306
+6,"standard","t test, unequal n",100,"pwr_vector",0.2545
+6,"standard","t test, unequal n",100,"cppwr_grid",0.12425
+6,"standard","t test, unequal n",100,"cppwr_loop",2.16255
+6,"standard","One proportion",1e+05,"pwr_vector",26.4321
+6,"standard","One proportion",1e+05,"cppwr_grid",16.4647
+6,"standard","Two proportions, unequal n",1e+05,"pwr_vector",30.3012
+6,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",18.3158
+6,"standard","Two proportions, unequal n",10,"pwr_loop",0.24685
+6,"standard","Two proportions, unequal n",10,"pwr_vector",0.0299
+6,"standard","Two proportions, unequal n",10,"cppwr_grid",0.00955
+6,"standard","Two proportions, unequal n",10,"cppwr_loop",0.2224
+6,"standard","One proportion",1,"pwr_loop",0.0327
+6,"standard","One proportion",1,"pwr_vector",0.0231
+6,"standard","One proportion",1,"cppwr_grid",0.0066
+6,"standard","One proportion",1,"cppwr_loop",0.03185
+6,"standard","Chi-squared",10000,"pwr_loop",287.2299
+6,"standard","Chi-squared",10000,"pwr_vector",81.6304
+6,"standard","Chi-squared",10000,"cppwr_grid",3.3995
+6,"standard","Chi-squared",10000,"cppwr_loop",200.7199
+6,"standard","One proportion",100,"pwr_loop",1.88155
+6,"standard","One proportion",100,"pwr_vector",0.0547
+6,"standard","One proportion",100,"cppwr_grid",0.0247
+6,"standard","One proportion",100,"cppwr_loop",1.5686
+6,"sample size","Two proportions",1000,"pwr_loop",201.9555
+6,"sample size","Two proportions",1000,"cppwr_loop",23.007
+6,"standard","One-way ANOVA",10000,"pwr_loop",215.6242
+6,"standard","One-way ANOVA",10000,"pwr_vector",34.4571
+6,"standard","One-way ANOVA",10000,"cppwr_grid",6.2969
+6,"standard","One-way ANOVA",10000,"cppwr_loop",207.367
+6,"standard","Two proportions",1000,"pwr_loop",19.1971
+6,"standard","Two proportions",1000,"pwr_vector",0.306
+6,"standard","Two proportions",1000,"cppwr_grid",0.1692
+6,"standard","Two proportions",1000,"cppwr_loop",17.6468
+6,"standard","Linear model",10000,"pwr_loop",220.4274
+6,"standard","Linear model",10000,"pwr_vector",34.331
+6,"standard","Linear model",10000,"cppwr_grid",12.2317
+6,"standard","Linear model",10000,"cppwr_loop",192.5475
+6,"different sig.level","Correlation",10000,"pwr_vector",9.5985
+6,"different sig.level","Correlation",10000,"cppwr_grid",8.3278
+6,"standard","One proportion",10000,"pwr_loop",215.7698
+6,"standard","One proportion",10000,"pwr_vector",2.3234
+6,"standard","One proportion",10000,"cppwr_grid",1.5436
+6,"standard","One proportion",10000,"cppwr_loop",188.8311
+6,"standard","Two proportions, unequal n",1,"pwr_loop",0.0296
+6,"standard","Two proportions, unequal n",1,"pwr_vector",0.0208
+6,"standard","Two proportions, unequal n",1,"cppwr_grid",0.0058
+6,"standard","Two proportions, unequal n",1,"cppwr_loop",0.02855
+6,"standard","t test",1000,"pwr_loop",26.2451
+6,"standard","t test",1000,"pwr_vector",2.0092
+6,"standard","t test",1000,"cppwr_grid",0.7164
+6,"standard","t test",1000,"cppwr_loop",22.1285
+6,"standard","Correlation",10000,"pwr_loop",247.2093
+6,"standard","Correlation",10000,"pwr_vector",10.3271
+6,"standard","Correlation",10000,"cppwr_grid",3.6108
+6,"standard","Correlation",10000,"cppwr_loop",197.8539
+6,"sample size","Normal mean",1000,"pwr_loop",196.0181
+6,"sample size","Normal mean",1000,"cppwr_loop",23.8046
+6,"standard","Two proportions, unequal n",1000,"pwr_loop",22.1854
+6,"standard","Two proportions, unequal n",1000,"pwr_vector",0.3307
+6,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.1897
+6,"standard","Two proportions, unequal n",1000,"cppwr_loop",19.5152
+6,"standard","Correlation",1,"pwr_loop",0.03035
+6,"standard","Correlation",1,"pwr_vector",0.02215
+6,"standard","Correlation",1,"cppwr_grid",0.0065
+6,"standard","Correlation",1,"cppwr_loop",0.02835
+7,"standard","Correlation",1e+05,"pwr_vector",120.3916
+7,"standard","Correlation",1e+05,"cppwr_grid",35.5482
+7,"standard","t test",1,"pwr_loop",0.0359
+7,"standard","t test",1,"pwr_vector",0.02665
+7,"standard","t test",1,"cppwr_grid",0.0088
+7,"standard","t test",1,"cppwr_loop",0.0333
+7,"standard","Linear model",1,"pwr_loop",0.0331
+7,"standard","Linear model",1,"pwr_vector",0.0231
+7,"standard","Linear model",1,"cppwr_grid",0.0074
+7,"standard","Linear model",1,"cppwr_loop",0.03555
+7,"sample size","Chi-squared",1000,"pwr_loop",315.3672
+7,"sample size","Chi-squared",1000,"cppwr_loop",36.2929
+7,"different sig.level","t test",10000,"pwr_vector",20.9096
+7,"different sig.level","t test",10000,"cppwr_grid",11.3568
+7,"standard","Two proportions, unequal n",1e+05,"pwr_vector",27.7693
+7,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",17.3775
+7,"different sig.level","Two proportions",10000,"pwr_vector",3.2244
+7,"different sig.level","Two proportions",10000,"cppwr_grid",1.9607
+7,"standard","Two proportions, unequal n",1,"pwr_loop",0.02975
+7,"standard","Two proportions, unequal n",1,"pwr_vector",0.0217
+7,"standard","Two proportions, unequal n",1,"cppwr_grid",0.0061
+7,"standard","Two proportions, unequal n",1,"cppwr_loop",0.0296
+7,"standard","One-way ANOVA",1e+05,"pwr_vector",339.5201
+7,"standard","One-way ANOVA",1e+05,"cppwr_grid",56.4544
+7,"standard","One proportion",100,"pwr_loop",1.7523
+7,"standard","One proportion",100,"pwr_vector",0.05165
+7,"standard","One proportion",100,"cppwr_grid",0.02285
+7,"standard","One proportion",100,"cppwr_loop",1.71845
+7,"standard","t test, unequal n",1000,"pwr_loop",21.9603
+7,"standard","t test, unequal n",1000,"pwr_vector",1.9292
+7,"standard","t test, unequal n",1000,"cppwr_grid",0.7318
+7,"standard","t test, unequal n",1000,"cppwr_loop",18.99
+7,"standard","t test, unequal n",10,"pwr_loop",0.21645
+7,"standard","t test, unequal n",10,"pwr_vector",0.04025
+7,"standard","t test, unequal n",10,"cppwr_grid",0.0164
+7,"standard","t test, unequal n",10,"cppwr_loop",0.19155
+7,"sample size","Two proportions",1000,"pwr_loop",205.6297
+7,"sample size","Two proportions",1000,"cppwr_loop",25.3351
+7,"standard","t test",10,"pwr_loop",0.2494
+7,"standard","t test",10,"pwr_vector",0.04365
+7,"standard","t test",10,"cppwr_grid",0.01855
+7,"standard","t test",10,"cppwr_loop",0.21245
+7,"standard","Linear model",1e+05,"pwr_vector",334.9354
+7,"standard","Linear model",1e+05,"cppwr_grid",92.7262
+7,"standard","Correlation",10000,"pwr_loop",236.4482
+7,"standard","Correlation",10000,"pwr_vector",9.7661
+7,"standard","Correlation",10000,"cppwr_grid",3.6072
+7,"standard","Correlation",10000,"cppwr_loop",192.881
+7,"different sig.level","One proportion",10000,"pwr_vector",3.2767
+7,"different sig.level","One proportion",10000,"cppwr_grid",1.9755
+7,"standard","Two proportions, unequal n",10,"pwr_loop",0.21245
+7,"standard","Two proportions, unequal n",10,"pwr_vector",0.02405
+7,"standard","Two proportions, unequal n",10,"cppwr_grid",0.0081
+7,"standard","Two proportions, unequal n",10,"cppwr_loop",0.19115
+7,"standard","Two proportions, unequal n",10000,"pwr_loop",232.1853
+7,"standard","Two proportions, unequal n",10000,"pwr_vector",2.8044
+7,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.7922
+7,"standard","Two proportions, unequal n",10000,"cppwr_loop",197.431
+7,"standard","Normal mean",1,"pwr_loop",0.0292
+7,"standard","Normal mean",1,"pwr_vector",0.0205
+7,"standard","Normal mean",1,"cppwr_grid",0.0058
+7,"standard","Normal mean",1,"cppwr_loop",0.0286
+7,"standard","t test, unequal n",1e+05,"pwr_vector",195.9062
+7,"standard","t test, unequal n",1e+05,"cppwr_grid",56.8564
+7,"standard","Correlation",10,"pwr_loop",0.21585
+7,"standard","Correlation",10,"pwr_vector",0.0339
+7,"standard","Correlation",10,"cppwr_grid",0.0147
+7,"standard","Correlation",10,"cppwr_loop",0.19745
+7,"sample size","Correlation",1000,"pwr_loop",249.3574
+7,"sample size","Correlation",1000,"cppwr_loop",40.4174
+7,"different sig.level","Chi-squared",10000,"pwr_vector",72.8434
+7,"different sig.level","Chi-squared",10000,"cppwr_grid",6.9137
+7,"standard","Two proportions, unequal n",100,"pwr_loop",1.90385
+7,"standard","Two proportions, unequal n",100,"pwr_vector",0.0558
+7,"standard","Two proportions, unequal n",100,"cppwr_grid",0.0275
+7,"standard","Two proportions, unequal n",100,"cppwr_loop",1.8889
+7,"standard","Normal mean",10000,"pwr_loop",219.0017
+7,"standard","Normal mean",10000,"pwr_vector",2.4405
+7,"standard","Normal mean",10000,"cppwr_grid",1.5217
+7,"standard","Normal mean",10000,"cppwr_loop",175.0302
+7,"standard","Chi-squared",1000,"pwr_loop",22.4605
+7,"standard","Chi-squared",1000,"pwr_vector",7.8182
+7,"standard","Chi-squared",1000,"cppwr_grid",0.3431
+7,"standard","Chi-squared",1000,"cppwr_loop",17.973
+7,"different sig.level","Linear model",10000,"pwr_vector",35.3153
+7,"different sig.level","Linear model",10000,"cppwr_grid",17.5168
+7,"standard","One-way ANOVA",10000,"pwr_loop",217.3055
+7,"standard","One-way ANOVA",10000,"pwr_vector",34.2675
+7,"standard","One-way ANOVA",10000,"cppwr_grid",6.044
+7,"standard","One-way ANOVA",10000,"cppwr_loop",193.6521
+7,"standard","Normal mean",100,"pwr_loop",1.97045
+7,"standard","Normal mean",100,"pwr_vector",0.0505
+7,"standard","Normal mean",100,"cppwr_grid",0.02585
+7,"standard","Normal mean",100,"cppwr_loop",1.75185
+7,"standard","t test",1e+05,"pwr_vector",199.0283
+7,"standard","t test",1e+05,"cppwr_grid",53.0103
+7,"standard","Chi-squared",1e+05,"pwr_vector",752.6844
+7,"standard","Chi-squared",1e+05,"cppwr_grid",30.7318
+7,"one-sided","t test",10000,"pwr_vector",12.1363
+7,"one-sided","t test",10000,"cppwr_grid",9.3479
+7,"standard","One-way ANOVA",10,"pwr_loop",0.18425
+7,"standard","One-way ANOVA",10,"pwr_vector",0.0476
+7,"standard","One-way ANOVA",10,"cppwr_grid",0.02315
+7,"standard","One-way ANOVA",10,"cppwr_loop",0.1827
+7,"standard","t test",100,"pwr_loop",2.49225
+7,"standard","t test",100,"pwr_vector",0.21895
+7,"standard","t test",100,"cppwr_grid",0.108
+7,"standard","t test",100,"cppwr_loop",2.0341
+7,"standard","One-way ANOVA",1,"pwr_loop",0.0263
+7,"standard","One-way ANOVA",1,"pwr_vector",0.01845
+7,"standard","One-way ANOVA",1,"cppwr_grid",0.0059
+7,"standard","One-way ANOVA",1,"cppwr_loop",0.02695
+7,"standard","Two proportions",100,"pwr_loop",1.8418
+7,"standard","Two proportions",100,"pwr_vector",0.04925
+7,"standard","Two proportions",100,"cppwr_grid",0.0237
+7,"standard","Two proportions",100,"cppwr_loop",1.6108
+7,"standard","Two proportions",1000,"pwr_loop",19.2615
+7,"standard","Two proportions",1000,"pwr_vector",0.2784
+7,"standard","Two proportions",1000,"cppwr_grid",0.1689
+7,"standard","Two proportions",1000,"cppwr_loop",16.7154
+7,"standard","Linear model",1000,"pwr_loop",18.5173
+7,"standard","Linear model",1000,"pwr_vector",3.2615
+7,"standard","Linear model",1000,"cppwr_grid",1.5995
+7,"standard","Linear model",1000,"cppwr_loop",20.1303
+7,"standard","Linear model",10,"pwr_loop",0.18055
+7,"standard","Linear model",10,"pwr_vector",0.0459
+7,"standard","Linear model",10,"cppwr_grid",0.02055
+7,"standard","Linear model",10,"cppwr_loop",0.17975
+7,"standard","Two proportions",1e+05,"pwr_vector",26.1966
+7,"standard","Two proportions",1e+05,"cppwr_grid",16.33
+7,"standard","Normal mean",1e+05,"pwr_vector",24.084
+7,"standard","Normal mean",1e+05,"cppwr_grid",15.6039
+7,"standard","One proportion",1000,"pwr_loop",19.2294
+7,"standard","One proportion",1000,"pwr_vector",0.2518
+7,"standard","One proportion",1000,"cppwr_grid",0.1648
+7,"standard","One proportion",1000,"cppwr_loop",17.0194
+7,"standard","One proportion",10000,"pwr_loop",216.7533
+7,"standard","One proportion",10000,"pwr_vector",2.3512
+7,"standard","One proportion",10000,"cppwr_grid",1.5356
+7,"standard","One proportion",10000,"cppwr_loop",178.7945
+7,"sample size","t test",1000,"pwr_loop",269.095
+7,"sample size","t test",1000,"cppwr_loop",55.3956
+7,"different sig.level","Correlation",10000,"pwr_vector",10.3338
+7,"different sig.level","Correlation",10000,"cppwr_grid",9.2094
+7,"sample size","One-way ANOVA",1000,"pwr_loop",256.7274
+7,"sample size","One-way ANOVA",1000,"cppwr_loop",68.4897
+7,"standard","Correlation",1000,"pwr_loop",21.8374
+7,"standard","Correlation",1000,"pwr_vector",0.9895
+7,"standard","Correlation",1000,"cppwr_grid",0.5406
+7,"standard","Correlation",1000,"cppwr_loop",17.1424
+7,"sample size","Normal mean",1000,"pwr_loop",194.5343
+7,"sample size","Normal mean",1000,"cppwr_loop",22.3327
+7,"standard","Chi-squared",10000,"pwr_loop",268.9857
+7,"standard","Chi-squared",10000,"pwr_vector",81.1364
+7,"standard","Chi-squared",10000,"cppwr_grid",3.2293
+7,"standard","Chi-squared",10000,"cppwr_loop",198.316
+7,"standard","Normal mean",1000,"pwr_loop",20.0738
+7,"standard","Normal mean",1000,"pwr_vector",0.2729
+7,"standard","Normal mean",1000,"cppwr_grid",0.1642
+7,"standard","Normal mean",1000,"cppwr_loop",16.9532
+7,"different sig.level","t test, unequal n",10000,"pwr_vector",21.4992
+7,"different sig.level","t test, unequal n",10000,"cppwr_grid",10.7047
+7,"standard","Two proportions",1,"pwr_loop",0.0277
+7,"standard","Two proportions",1,"pwr_vector",0.01925
+7,"standard","Two proportions",1,"cppwr_grid",0.0053
+7,"standard","Two proportions",1,"cppwr_loop",0.02585
+7,"standard","Two proportions",10000,"pwr_loop",222.0582
+7,"standard","Two proportions",10000,"pwr_vector",2.7885
+7,"standard","Two proportions",10000,"cppwr_grid",1.5933
+7,"standard","Two proportions",10000,"cppwr_loop",185.2081
+7,"standard","t test, unequal n",1,"pwr_loop",0.03385
+7,"standard","t test, unequal n",1,"pwr_vector",0.02415
+7,"standard","t test, unequal n",1,"cppwr_grid",0.0071
+7,"standard","t test, unequal n",1,"cppwr_loop",0.0317
+7,"standard","t test",1000,"pwr_loop",26.7864
+7,"standard","t test",1000,"pwr_vector",2.0855
+7,"standard","t test",1000,"cppwr_grid",0.7204
+7,"standard","t test",1000,"cppwr_loop",21.8965
+7,"standard","t test, unequal n",100,"pwr_loop",2.46935
+7,"standard","t test, unequal n",100,"pwr_vector",0.24555
+7,"standard","t test, unequal n",100,"cppwr_grid",0.12445
+7,"standard","t test, unequal n",100,"cppwr_loop",2.1304
+7,"standard","Normal mean",10,"pwr_loop",0.2005
+7,"standard","Normal mean",10,"pwr_vector",0.02495
+7,"standard","Normal mean",10,"cppwr_grid",0.00795
+7,"standard","Normal mean",10,"cppwr_loop",0.1787
+7,"different sig.level","One-way ANOVA",10000,"pwr_vector",37.9712
+7,"different sig.level","One-way ANOVA",10000,"cppwr_grid",17.5679
+7,"standard","Correlation",100,"pwr_loop",2.3951
+7,"standard","Correlation",100,"pwr_vector",0.15045
+7,"standard","Correlation",100,"cppwr_grid",0.0961
+7,"standard","Correlation",100,"cppwr_loop",1.92615
+7,"sample size","One proportion",1000,"pwr_loop",202.2141
+7,"sample size","One proportion",1000,"cppwr_loop",24.642
+7,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.9155
+7,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",2.3159
+7,"different sig.level","Normal mean",10000,"pwr_vector",3.5307
+7,"different sig.level","Normal mean",10000,"cppwr_grid",2.1646
+7,"standard","Chi-squared",10,"pwr_loop",0.2562
+7,"standard","Chi-squared",10,"pwr_vector",0.1019
+7,"standard","Chi-squared",10,"cppwr_grid",0.0107
+7,"standard","Chi-squared",10,"cppwr_loop",0.1925
+7,"standard","Chi-squared",100,"pwr_loop",2.5602
+7,"standard","Chi-squared",100,"pwr_vector",0.8706
+7,"standard","Chi-squared",100,"cppwr_grid",0.0501
+7,"standard","Chi-squared",100,"cppwr_loop",1.92965
+7,"standard","One-way ANOVA",100,"pwr_loop",2.21775
+7,"standard","One-way ANOVA",100,"pwr_vector",0.3993
+7,"standard","One-way ANOVA",100,"cppwr_grid",0.1724
+7,"standard","One-way ANOVA",100,"cppwr_loop",2.00085
+7,"standard","One proportion",1,"pwr_loop",0.03035
+7,"standard","One proportion",1,"pwr_vector",0.0212
+7,"standard","One proportion",1,"cppwr_grid",0.0061
+7,"standard","One proportion",1,"cppwr_loop",0.0292
+7,"standard","Linear model",100,"pwr_loop",2.08715
+7,"standard","Linear model",100,"pwr_vector",0.3894
+7,"standard","Linear model",100,"cppwr_grid",0.19825
+7,"standard","Linear model",100,"cppwr_loop",2.00255
+7,"standard","Correlation",1,"pwr_loop",0.03215
+7,"standard","Correlation",1,"pwr_vector",0.0234
+7,"standard","Correlation",1,"cppwr_grid",0.00705
+7,"standard","Correlation",1,"cppwr_loop",0.0305
+7,"standard","Two proportions, unequal n",1000,"pwr_loop",22.1379
+7,"standard","Two proportions, unequal n",1000,"pwr_vector",0.3292
+7,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.1865
+7,"standard","Two proportions, unequal n",1000,"cppwr_loop",20.4719
+7,"standard","t test",10000,"pwr_loop",287.9065
+7,"standard","t test",10000,"pwr_vector",20.4328
+7,"standard","t test",10000,"cppwr_grid",6.0266
+7,"standard","t test",10000,"cppwr_loop",228.3396
+7,"standard","One-way ANOVA",1000,"pwr_loop",21.105
+7,"standard","One-way ANOVA",1000,"pwr_vector",3.5045
+7,"standard","One-way ANOVA",1000,"cppwr_grid",1.0233
+7,"standard","One-way ANOVA",1000,"cppwr_loop",18.34
+7,"standard","One proportion",1e+05,"pwr_vector",24.4055
+7,"standard","One proportion",1e+05,"cppwr_grid",16.3659
+7,"standard","Linear model",10000,"pwr_loop",214.822
+7,"standard","Linear model",10000,"pwr_vector",34.2659
+7,"standard","Linear model",10000,"cppwr_grid",12.0464
+7,"standard","Linear model",10000,"cppwr_loop",201.793
+7,"standard","t test, unequal n",10000,"pwr_loop",259.6932
+7,"standard","t test, unequal n",10000,"pwr_vector",19.8319
+7,"standard","t test, unequal n",10000,"cppwr_grid",5.8758
+7,"standard","t test, unequal n",10000,"cppwr_loop",212.4678
+7,"sample size","Linear model",1000,"pwr_loop",249.5534
+7,"sample size","Linear model",1000,"cppwr_loop",86.1218
+7,"one-sided","t test, unequal n",10000,"pwr_vector",12.7491
+7,"one-sided","t test, unequal n",10000,"cppwr_grid",10.1817
+7,"standard","One proportion",10,"pwr_loop",0.18305
+7,"standard","One proportion",10,"pwr_vector",0.02235
+7,"standard","One proportion",10,"cppwr_grid",0.007
+7,"standard","One proportion",10,"cppwr_loop",0.1665
+7,"standard","Two proportions",10,"pwr_loop",0.1828
+7,"standard","Two proportions",10,"pwr_vector",0.0212
+7,"standard","Two proportions",10,"cppwr_grid",0.00705
+7,"standard","Two proportions",10,"cppwr_loop",0.15995
+7,"standard","Chi-squared",1,"pwr_loop",0.02425
+7,"standard","Chi-squared",1,"pwr_vector",0.016
+7,"standard","Chi-squared",1,"cppwr_grid",0.0046
+7,"standard","Chi-squared",1,"cppwr_loop",0.0255
+8,"one-sided","t test, unequal n",10000,"pwr_vector",12.9428
+8,"one-sided","t test, unequal n",10000,"cppwr_grid",10.4166
+8,"standard","Two proportions, unequal n",1000,"pwr_loop",21.386
+8,"standard","Two proportions, unequal n",1000,"pwr_vector",0.3294
+8,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.1745
+8,"standard","Two proportions, unequal n",1000,"cppwr_loop",19.1709
+8,"sample size","One proportion",1000,"pwr_loop",199.6015
+8,"sample size","One proportion",1000,"cppwr_loop",21.6332
+8,"standard","Two proportions, unequal n",1e+05,"pwr_vector",28.3496
+8,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",16.3097
+8,"standard","One proportion",1,"pwr_loop",0.03105
+8,"standard","One proportion",1,"pwr_vector",0.02175
+8,"standard","One proportion",1,"cppwr_grid",0.00605
+8,"standard","One proportion",1,"cppwr_loop",0.0316
+8,"standard","Two proportions",1,"pwr_loop",0.02775
+8,"standard","Two proportions",1,"pwr_vector",0.0195
+8,"standard","Two proportions",1,"cppwr_grid",0.00515
+8,"standard","Two proportions",1,"cppwr_loop",0.0257
+8,"standard","Chi-squared",1,"pwr_loop",0.0308
+8,"standard","Chi-squared",1,"pwr_vector",0.0229
+8,"standard","Chi-squared",1,"cppwr_grid",0.0046
+8,"standard","Chi-squared",1,"cppwr_loop",0.0261
+8,"standard","Chi-squared",100,"pwr_loop",2.3872
+8,"standard","Chi-squared",100,"pwr_vector",0.6587
+8,"standard","Chi-squared",100,"cppwr_grid",0.04645
+8,"standard","Chi-squared",100,"cppwr_loop",1.7288
+8,"standard","One-way ANOVA",10,"pwr_loop",0.19545
+8,"standard","One-way ANOVA",10,"pwr_vector",0.0534
+8,"standard","One-way ANOVA",10,"cppwr_grid",0.0217
+8,"standard","One-way ANOVA",10,"cppwr_loop",0.18465
+8,"standard","Correlation",1e+05,"pwr_vector",102.5098
+8,"standard","Correlation",1e+05,"cppwr_grid",33.6959
+8,"standard","t test",1000,"pwr_loop",28.4475
+8,"standard","t test",1000,"pwr_vector",2.2032
+8,"standard","t test",1000,"cppwr_grid",0.7619
+8,"standard","t test",1000,"cppwr_loop",22.5299
+8,"standard","Correlation",100,"pwr_loop",2.28485
+8,"standard","Correlation",100,"pwr_vector",0.13825
+8,"standard","Correlation",100,"cppwr_grid",0.0913
+8,"standard","Correlation",100,"cppwr_loop",1.83085
+8,"different sig.level","One proportion",10000,"pwr_vector",3.4898
+8,"different sig.level","One proportion",10000,"cppwr_grid",2.1991
+8,"standard","t test",1,"pwr_loop",0.03535
+8,"standard","t test",1,"pwr_vector",0.02635
+8,"standard","t test",1,"cppwr_grid",0.0084
+8,"standard","t test",1,"cppwr_loop",0.03255
+8,"standard","Linear model",1e+05,"pwr_vector",362.6188
+8,"standard","Linear model",1e+05,"cppwr_grid",104.4759
+8,"standard","t test, unequal n",100,"pwr_loop",2.08985
+8,"standard","t test, unequal n",100,"pwr_vector",0.21975
+8,"standard","t test, unequal n",100,"cppwr_grid",0.10065
+8,"standard","t test, unequal n",100,"cppwr_loop",2.3483
+8,"standard","One proportion",10,"pwr_loop",0.18455
+8,"standard","One proportion",10,"pwr_vector",0.02295
+8,"standard","One proportion",10,"cppwr_grid",0.0072
+8,"standard","One proportion",10,"cppwr_loop",0.1638
+8,"different sig.level","Correlation",10000,"pwr_vector",9.956
+8,"different sig.level","Correlation",10000,"cppwr_grid",9.4523
+8,"standard","Correlation",1000,"pwr_loop",21.6675
+8,"standard","Correlation",1000,"pwr_vector",1.0012
+8,"standard","Correlation",1000,"cppwr_grid",0.5324
+8,"standard","Correlation",1000,"cppwr_loop",17.5728
+8,"standard","t test, unequal n",1e+05,"pwr_vector",195.2733
+8,"standard","t test, unequal n",1e+05,"cppwr_grid",57.2486
+8,"one-sided","t test",10000,"pwr_vector",13.2305
+8,"one-sided","t test",10000,"cppwr_grid",10.3035
+8,"standard","Chi-squared",1e+05,"pwr_vector",788.767
+8,"standard","Chi-squared",1e+05,"cppwr_grid",32.0338
+8,"standard","Normal mean",1000,"pwr_loop",19.1955
+8,"standard","Normal mean",1000,"pwr_vector",0.2603
+8,"standard","Normal mean",1000,"cppwr_grid",0.1638
+8,"standard","Normal mean",1000,"cppwr_loop",16.9267
+8,"standard","One-way ANOVA",1000,"pwr_loop",19.5574
+8,"standard","One-way ANOVA",1000,"pwr_vector",3.2344
+8,"standard","One-way ANOVA",1000,"cppwr_grid",0.9698
+8,"standard","One-way ANOVA",1000,"cppwr_loop",19.0447
+8,"standard","Two proportions",1e+05,"pwr_vector",25.8355
+8,"standard","Two proportions",1e+05,"cppwr_grid",15.1114
+8,"different sig.level","One-way ANOVA",10000,"pwr_vector",35.1626
+8,"different sig.level","One-way ANOVA",10000,"cppwr_grid",16.7335
+8,"standard","Normal mean",10000,"pwr_loop",218.2943
+8,"standard","Normal mean",10000,"pwr_vector",2.5061
+8,"standard","Normal mean",10000,"cppwr_grid",1.5071
+8,"standard","Normal mean",10000,"cppwr_loop",179.488
+8,"standard","t test, unequal n",10000,"pwr_loop",245.6675
+8,"standard","t test, unequal n",10000,"pwr_vector",20.0886
+8,"standard","t test, unequal n",10000,"cppwr_grid",5.9206
+8,"standard","t test, unequal n",10000,"cppwr_loop",204.0177
+8,"standard","Two proportions",10000,"pwr_loop",209.1262
+8,"standard","Two proportions",10000,"pwr_vector",2.6058
+8,"standard","Two proportions",10000,"cppwr_grid",1.6411
+8,"standard","Two proportions",10000,"cppwr_loop",192.8519
+8,"standard","One-way ANOVA",1,"pwr_loop",0.02645
+8,"standard","One-way ANOVA",1,"pwr_vector",0.0182
+8,"standard","One-way ANOVA",1,"cppwr_grid",0.0041
+8,"standard","One-way ANOVA",1,"cppwr_loop",0.0257
+8,"standard","Two proportions, unequal n",10,"pwr_loop",0.21465
+8,"standard","Two proportions, unequal n",10,"pwr_vector",0.02575
+8,"standard","Two proportions, unequal n",10,"cppwr_grid",0.00795
+8,"standard","Two proportions, unequal n",10,"cppwr_loop",0.1916
+8,"standard","Two proportions",1000,"pwr_loop",19.7583
+8,"standard","Two proportions",1000,"pwr_vector",0.2843
+8,"standard","Two proportions",1000,"cppwr_grid",0.1698
+8,"standard","Two proportions",1000,"cppwr_loop",17.0451
+8,"standard","Normal mean",1e+05,"pwr_vector",26.3989
+8,"standard","Normal mean",1e+05,"cppwr_grid",15.6076
+8,"standard","One proportion",1000,"pwr_loop",19.7079
+8,"standard","One proportion",1000,"pwr_vector",0.2764
+8,"standard","One proportion",1000,"cppwr_grid",0.1566
+8,"standard","One proportion",1000,"cppwr_loop",17.2497
+8,"standard","Two proportions, unequal n",100,"pwr_loop",2.0727
+8,"standard","Two proportions, unequal n",100,"pwr_vector",0.0559
+8,"standard","Two proportions, unequal n",100,"cppwr_grid",0.0252
+8,"standard","Two proportions, unequal n",100,"cppwr_loop",1.7788
+8,"standard","Chi-squared",10000,"pwr_loop",245.2545
+8,"standard","Chi-squared",10000,"pwr_vector",73.9069
+8,"standard","Chi-squared",10000,"cppwr_grid",3.2665
+8,"standard","Chi-squared",10000,"cppwr_loop",196.6848
+8,"standard","Chi-squared",1000,"pwr_loop",22.5443
+8,"standard","Chi-squared",1000,"pwr_vector",7.0598
+8,"standard","Chi-squared",1000,"cppwr_grid",0.3311
+8,"standard","Chi-squared",1000,"cppwr_loop",16.8569
+8,"sample size","One-way ANOVA",1000,"pwr_loop",249.5741
+8,"sample size","One-way ANOVA",1000,"cppwr_loop",76.258
+8,"different sig.level","t test, unequal n",10000,"pwr_vector",19.8908
+8,"different sig.level","t test, unequal n",10000,"cppwr_grid",10.2968
+8,"standard","One-way ANOVA",10000,"pwr_loop",208.1078
+8,"standard","One-way ANOVA",10000,"pwr_vector",34.1753
+8,"standard","One-way ANOVA",10000,"cppwr_grid",6.0516
+8,"standard","One-way ANOVA",10000,"cppwr_loop",186.6537
+8,"sample size","Normal mean",1000,"pwr_loop",187.5208
+8,"sample size","Normal mean",1000,"cppwr_loop",23.7818
+8,"standard","Normal mean",100,"pwr_loop",1.73555
+8,"standard","Normal mean",100,"pwr_vector",0.0562
+8,"standard","Normal mean",100,"cppwr_grid",0.0234
+8,"standard","Normal mean",100,"cppwr_loop",1.571
+8,"different sig.level","Two proportions",10000,"pwr_vector",3.5242
+8,"different sig.level","Two proportions",10000,"cppwr_grid",2.0698
+8,"different sig.level","t test",10000,"pwr_vector",19.9367
+8,"different sig.level","t test",10000,"cppwr_grid",10.6993
+8,"standard","Linear model",1,"pwr_loop",0.02795
+8,"standard","Linear model",1,"pwr_vector",0.0198
+8,"standard","Linear model",1,"cppwr_grid",0.0061
+8,"standard","Linear model",1,"cppwr_loop",0.02865
+8,"standard","Correlation",10,"pwr_loop",0.2041
+8,"standard","Correlation",10,"pwr_vector",0.03125
+8,"standard","Correlation",10,"cppwr_grid",0.014
+8,"standard","Correlation",10,"cppwr_loop",0.17485
+8,"standard","t test",1e+05,"pwr_vector",190.0989
+8,"standard","t test",1e+05,"cppwr_grid",49.2284
+8,"standard","Linear model",1000,"pwr_loop",18.5632
+8,"standard","Linear model",1000,"pwr_vector",3.1107
+8,"standard","Linear model",1000,"cppwr_grid",1.4926
+8,"standard","Linear model",1000,"cppwr_loop",18.2128
+8,"standard","Normal mean",1,"pwr_loop",0.02895
+8,"standard","Normal mean",1,"pwr_vector",0.0197
+8,"standard","Normal mean",1,"cppwr_grid",0.0055
+8,"standard","Normal mean",1,"cppwr_loop",0.0274
+8,"sample size","Linear model",1000,"pwr_loop",233.9335
+8,"sample size","Linear model",1000,"cppwr_loop",85.9329
+8,"sample size","t test",1000,"pwr_loop",247.8818
+8,"sample size","t test",1000,"cppwr_loop",51.9225
+8,"sample size","Two proportions",1000,"pwr_loop",192.6967
+8,"sample size","Two proportions",1000,"cppwr_loop",23.2067
+8,"standard","Normal mean",10,"pwr_loop",0.19045
+8,"standard","Normal mean",10,"pwr_vector",0.0231
+8,"standard","Normal mean",10,"cppwr_grid",0.0074
+8,"standard","Normal mean",10,"cppwr_loop",0.16525
+8,"standard","t test",10,"pwr_loop",0.24845
+8,"standard","t test",10,"pwr_vector",0.0442
+8,"standard","t test",10,"cppwr_grid",0.0183
+8,"standard","t test",10,"cppwr_loop",0.2071
+8,"standard","One proportion",10000,"pwr_loop",206.3795
+8,"standard","One proportion",10000,"pwr_vector",2.3197
+8,"standard","One proportion",10000,"cppwr_grid",1.5075
+8,"standard","One proportion",10000,"cppwr_loop",175.6428
+8,"standard","One proportion",1e+05,"pwr_vector",23.9435
+8,"standard","One proportion",1e+05,"cppwr_grid",15.1978
+8,"different sig.level","Chi-squared",10000,"pwr_vector",73.9294
+8,"different sig.level","Chi-squared",10000,"cppwr_grid",6.9036
+8,"standard","Two proportions",10,"pwr_loop",0.18615
+8,"standard","Two proportions",10,"pwr_vector",0.02225
+8,"standard","Two proportions",10,"cppwr_grid",0.0072
+8,"standard","Two proportions",10,"cppwr_loop",0.16345
+8,"standard","Two proportions, unequal n",10000,"pwr_loop",231.5365
+8,"standard","Two proportions, unequal n",10000,"pwr_vector",2.7192
+8,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.6276
+8,"standard","Two proportions, unequal n",10000,"cppwr_loop",205.5438
+8,"standard","Linear model",100,"pwr_loop",1.8971
+8,"standard","Linear model",100,"pwr_vector",0.36765
+8,"standard","Linear model",100,"cppwr_grid",0.18945
+8,"standard","Linear model",100,"cppwr_loop",1.87865
+8,"standard","Chi-squared",10,"pwr_loop",0.22095
+8,"standard","Chi-squared",10,"pwr_vector",0.0855
+8,"standard","Chi-squared",10,"cppwr_grid",0.00815
+8,"standard","Chi-squared",10,"cppwr_loop",0.1709
+8,"standard","t test",100,"pwr_loop",2.5174
+8,"standard","t test",100,"pwr_vector",0.2377
+8,"standard","t test",100,"cppwr_grid",0.11405
+8,"standard","t test",100,"cppwr_loop",2.10955
+8,"sample size","Correlation",1000,"pwr_loop",252.4291
+8,"sample size","Correlation",1000,"cppwr_loop",38.5018
+8,"standard","Correlation",10000,"pwr_loop",229.7687
+8,"standard","Correlation",10000,"pwr_vector",9.8552
+8,"standard","Correlation",10000,"cppwr_grid",3.5702
+8,"standard","Correlation",10000,"cppwr_loop",177.9973
+8,"standard","Linear model",10,"pwr_loop",0.1926
+8,"standard","Linear model",10,"pwr_vector",0.054
+8,"standard","Linear model",10,"cppwr_grid",0.01945
+8,"standard","Linear model",10,"cppwr_loop",0.18185
+8,"standard","One proportion",100,"pwr_loop",1.9369
+8,"standard","One proportion",100,"pwr_vector",0.05685
+8,"standard","One proportion",100,"cppwr_grid",0.0245
+8,"standard","One proportion",100,"cppwr_loop",1.63615
+8,"different sig.level","Normal mean",10000,"pwr_vector",3.3973
+8,"different sig.level","Normal mean",10000,"cppwr_grid",2.0622
+8,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.6261
+8,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",2.0783
+8,"standard","One-way ANOVA",1e+05,"pwr_vector",330.5205
+8,"standard","One-way ANOVA",1e+05,"cppwr_grid",52.7767
+8,"standard","t test",10000,"pwr_loop",279.5544
+8,"standard","t test",10000,"pwr_vector",19.7813
+8,"standard","t test",10000,"cppwr_grid",5.4961
+8,"standard","t test",10000,"cppwr_loop",218.1486
+8,"different sig.level","Linear model",10000,"pwr_vector",33.8258
+8,"different sig.level","Linear model",10000,"cppwr_grid",17.1123
+8,"standard","Linear model",10000,"pwr_loop",210.0052
+8,"standard","Linear model",10000,"pwr_vector",33.9254
+8,"standard","Linear model",10000,"cppwr_grid",11.5195
+8,"standard","Linear model",10000,"cppwr_loop",186.9366
+8,"standard","Two proportions, unequal n",1,"pwr_loop",0.029
+8,"standard","Two proportions, unequal n",1,"pwr_vector",0.02055
+8,"standard","Two proportions, unequal n",1,"cppwr_grid",0.0058
+8,"standard","Two proportions, unequal n",1,"cppwr_loop",0.02835
+8,"sample size","Chi-squared",1000,"pwr_loop",284.0003
+8,"sample size","Chi-squared",1000,"cppwr_loop",31.5883
+8,"standard","Two proportions",100,"pwr_loop",1.8957
+8,"standard","Two proportions",100,"pwr_vector",0.04845
+8,"standard","Two proportions",100,"cppwr_grid",0.0251
+8,"standard","Two proportions",100,"cppwr_loop",1.55195
+8,"standard","Correlation",1,"pwr_loop",0.0282
+8,"standard","Correlation",1,"pwr_vector",0.0202
+8,"standard","Correlation",1,"cppwr_grid",0.00585
+8,"standard","Correlation",1,"cppwr_loop",0.02575
+8,"standard","t test, unequal n",1000,"pwr_loop",23.3184
+8,"standard","t test, unequal n",1000,"pwr_vector",1.9159
+8,"standard","t test, unequal n",1000,"cppwr_grid",0.7218
+8,"standard","t test, unequal n",1000,"cppwr_loop",19.558
+8,"standard","t test, unequal n",1,"pwr_loop",0.0314
+8,"standard","t test, unequal n",1,"pwr_vector",0.02275
+8,"standard","t test, unequal n",1,"cppwr_grid",0.0067
+8,"standard","t test, unequal n",1,"cppwr_loop",0.0296
+8,"standard","t test, unequal n",10,"pwr_loop",0.2263
+8,"standard","t test, unequal n",10,"pwr_vector",0.041
+8,"standard","t test, unequal n",10,"cppwr_grid",0.01695
+8,"standard","t test, unequal n",10,"cppwr_loop",0.1944
+8,"standard","One-way ANOVA",100,"pwr_loop",1.9138
+8,"standard","One-way ANOVA",100,"pwr_vector",0.3483
+8,"standard","One-way ANOVA",100,"cppwr_grid",0.1567
+8,"standard","One-way ANOVA",100,"cppwr_loop",1.80465
+9,"standard","One proportion",100,"pwr_loop",1.85685
+9,"standard","One proportion",100,"pwr_vector",0.04515
+9,"standard","One proportion",100,"cppwr_grid",0.0233
+9,"standard","One proportion",100,"cppwr_loop",1.4837
+9,"standard","Normal mean",1,"pwr_loop",0.02635
+9,"standard","Normal mean",1,"pwr_vector",0.0188
+9,"standard","Normal mean",1,"cppwr_grid",0.0052
+9,"standard","Normal mean",1,"cppwr_loop",0.02515
+9,"standard","Two proportions",1000,"pwr_loop",19.1834
+9,"standard","Two proportions",1000,"pwr_vector",0.3039
+9,"standard","Two proportions",1000,"cppwr_grid",0.1705
+9,"standard","Two proportions",1000,"cppwr_loop",17.7294
+9,"standard","Two proportions",10000,"pwr_loop",228.9457
+9,"standard","Two proportions",10000,"pwr_vector",2.8564
+9,"standard","Two proportions",10000,"cppwr_grid",1.7503
+9,"standard","Two proportions",10000,"cppwr_loop",187.4697
+9,"different sig.level","Chi-squared",10000,"pwr_vector",80.8819
+9,"different sig.level","Chi-squared",10000,"cppwr_grid",7.304
+9,"sample size","Two proportions",1000,"pwr_loop",206.2829
+9,"sample size","Two proportions",1000,"cppwr_loop",21.8566
+9,"standard","Correlation",1,"pwr_loop",0.02855
+9,"standard","Correlation",1,"pwr_vector",0.0208
+9,"standard","Correlation",1,"cppwr_grid",0.00595
+9,"standard","Correlation",1,"cppwr_loop",0.02645
+9,"standard","Correlation",10,"pwr_loop",0.2123
+9,"standard","Correlation",10,"pwr_vector",0.03485
+9,"standard","Correlation",10,"cppwr_grid",0.01475
+9,"standard","Correlation",10,"cppwr_loop",0.18
+9,"sample size","One-way ANOVA",1000,"pwr_loop",271.9811
+9,"sample size","One-way ANOVA",1000,"cppwr_loop",73.9125
+9,"standard","One proportion",10,"pwr_loop",0.1783
+9,"standard","One proportion",10,"pwr_vector",0.0205
+9,"standard","One proportion",10,"cppwr_grid",0.00675
+9,"standard","One proportion",10,"cppwr_loop",0.158
+9,"standard","t test",10000,"pwr_loop",285.9688
+9,"standard","t test",10000,"pwr_vector",19.5909
+9,"standard","t test",10000,"cppwr_grid",5.5176
+9,"standard","t test",10000,"cppwr_loop",222.4977
+9,"standard","Normal mean",100,"pwr_loop",1.7863
+9,"standard","Normal mean",100,"pwr_vector",0.04975
+9,"standard","Normal mean",100,"cppwr_grid",0.02275
+9,"standard","Normal mean",100,"cppwr_loop",1.5199
+9,"different sig.level","Two proportions",10000,"pwr_vector",3.5297
+9,"different sig.level","Two proportions",10000,"cppwr_grid",2.0734
+9,"standard","Two proportions, unequal n",1,"pwr_loop",0.02925
+9,"standard","Two proportions, unequal n",1,"pwr_vector",0.02045
+9,"standard","Two proportions, unequal n",1,"cppwr_grid",0.0056
+9,"standard","Two proportions, unequal n",1,"cppwr_loop",0.0286
+9,"standard","t test, unequal n",100,"pwr_loop",2.2315
+9,"standard","t test, unequal n",100,"pwr_vector",0.2262
+9,"standard","t test, unequal n",100,"cppwr_grid",0.104
+9,"standard","t test, unequal n",100,"cppwr_loop",1.8751
+9,"standard","Two proportions, unequal n",10,"pwr_loop",0.19845
+9,"standard","Two proportions, unequal n",10,"pwr_vector",0.0236
+9,"standard","Two proportions, unequal n",10,"cppwr_grid",0.0072
+9,"standard","Two proportions, unequal n",10,"cppwr_loop",0.1797
+9,"standard","Two proportions",1e+05,"pwr_vector",25.8495
+9,"standard","Two proportions",1e+05,"cppwr_grid",16.0342
+9,"standard","t test",1,"pwr_loop",0.0341
+9,"standard","t test",1,"pwr_vector",0.02545
+9,"standard","t test",1,"cppwr_grid",0.0081
+9,"standard","t test",1,"cppwr_loop",0.0312
+9,"sample size","t test",1000,"pwr_loop",253.1199
+9,"sample size","t test",1000,"cppwr_loop",55.2913
+9,"standard","Correlation",1000,"pwr_loop",21.4798
+9,"standard","Correlation",1000,"pwr_vector",1.0623
+9,"standard","Correlation",1000,"cppwr_grid",0.533
+9,"standard","Correlation",1000,"cppwr_loop",17.3533
+9,"standard","t test",10,"pwr_loop",0.2363
+9,"standard","t test",10,"pwr_vector",0.04255
+9,"standard","t test",10,"cppwr_grid",0.01835
+9,"standard","t test",10,"cppwr_loop",0.1988
+9,"different sig.level","Correlation",10000,"pwr_vector",9.5857
+9,"different sig.level","Correlation",10000,"cppwr_grid",8.6774
+9,"standard","Linear model",1,"pwr_loop",0.0259
+9,"standard","Linear model",1,"pwr_vector",0.01795
+9,"standard","Linear model",1,"cppwr_grid",0.004
+9,"standard","Linear model",1,"cppwr_loop",0.0245
+9,"standard","Linear model",10,"pwr_loop",0.1838
+9,"standard","Linear model",10,"pwr_vector",0.04845
+9,"standard","Linear model",10,"cppwr_grid",0.01995
+9,"standard","Linear model",10,"cppwr_loop",0.17855
+9,"standard","One-way ANOVA",10000,"pwr_loop",211.944
+9,"standard","One-way ANOVA",10000,"pwr_vector",34.0513
+9,"standard","One-way ANOVA",10000,"cppwr_grid",6.3684
+9,"standard","One-way ANOVA",10000,"cppwr_loop",191.2433
+9,"standard","One-way ANOVA",100,"pwr_loop",1.83055
+9,"standard","One-way ANOVA",100,"pwr_vector",0.34725
+9,"standard","One-way ANOVA",100,"cppwr_grid",0.1623
+9,"standard","One-way ANOVA",100,"cppwr_loop",1.6829
+9,"standard","Correlation",100,"pwr_loop",2.0587
+9,"standard","Correlation",100,"pwr_vector",0.11755
+9,"standard","Correlation",100,"cppwr_grid",0.08545
+9,"standard","Correlation",100,"cppwr_loop",1.72985
+9,"standard","Normal mean",1000,"pwr_loop",17.9828
+9,"standard","Normal mean",1000,"pwr_vector",0.2607
+9,"standard","Normal mean",1000,"cppwr_grid",0.1639
+9,"standard","Normal mean",1000,"cppwr_loop",17.0948
+9,"standard","Normal mean",1e+05,"pwr_vector",24.8055
+9,"standard","Normal mean",1e+05,"cppwr_grid",15.1864
+9,"different sig.level","One proportion",10000,"pwr_vector",3.2081
+9,"different sig.level","One proportion",10000,"cppwr_grid",1.9392
+9,"standard","Correlation",10000,"pwr_loop",238.8756
+9,"standard","Correlation",10000,"pwr_vector",9.822
+9,"standard","Correlation",10000,"cppwr_grid",3.7133
+9,"standard","Correlation",10000,"cppwr_loop",189.247
+9,"standard","Two proportions",10,"pwr_loop",0.1844
+9,"standard","Two proportions",10,"pwr_vector",0.0224
+9,"standard","Two proportions",10,"cppwr_grid",0.0075
+9,"standard","Two proportions",10,"cppwr_loop",0.16225
+9,"standard","Linear model",100,"pwr_loop",1.8744
+9,"standard","Linear model",100,"pwr_vector",0.36295
+9,"standard","Linear model",100,"cppwr_grid",0.1775
+9,"standard","Linear model",100,"cppwr_loop",1.82775
+9,"different sig.level","t test",10000,"pwr_vector",20.5849
+9,"different sig.level","t test",10000,"cppwr_grid",11.6188
+9,"standard","Chi-squared",100,"pwr_loop",2.0391
+9,"standard","Chi-squared",100,"pwr_vector",0.64355
+9,"standard","Chi-squared",100,"cppwr_grid",0.0414
+9,"standard","Chi-squared",100,"cppwr_loop",1.71565
+9,"different sig.level","t test, unequal n",10000,"pwr_vector",20.3191
+9,"different sig.level","t test, unequal n",10000,"cppwr_grid",10.3987
+9,"standard","One-way ANOVA",1000,"pwr_loop",19.5677
+9,"standard","One-way ANOVA",1000,"pwr_vector",3.3273
+9,"standard","One-way ANOVA",1000,"cppwr_grid",1.0355
+9,"standard","One-way ANOVA",1000,"cppwr_loop",17.9252
+9,"sample size","Correlation",1000,"pwr_loop",263.9947
+9,"sample size","Correlation",1000,"cppwr_loop",39.6606
+9,"standard","One proportion",1000,"pwr_loop",19.6865
+9,"standard","One proportion",1000,"pwr_vector",0.2587
+9,"standard","One proportion",1000,"cppwr_grid",0.1668
+9,"standard","One proportion",1000,"cppwr_loop",16.5329
+9,"standard","Two proportions, unequal n",100,"pwr_loop",2.0323
+9,"standard","Two proportions, unequal n",100,"pwr_vector",0.0569
+9,"standard","Two proportions, unequal n",100,"cppwr_grid",0.02555
+9,"standard","Two proportions, unequal n",100,"cppwr_loop",1.8485
+9,"sample size","One proportion",1000,"pwr_loop",188.7726
+9,"sample size","One proportion",1000,"cppwr_loop",21.8565
+9,"one-sided","t test, unequal n",10000,"pwr_vector",12.481
+9,"one-sided","t test, unequal n",10000,"cppwr_grid",10.105
+9,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.7444
+9,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",2.0606
+9,"standard","Two proportions, unequal n",1e+05,"pwr_vector",27.3646
+9,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",16.4297
+9,"standard","Chi-squared",10,"pwr_loop",0.1816
+9,"standard","Chi-squared",10,"pwr_vector",0.0513
+9,"standard","Chi-squared",10,"cppwr_grid",0.009
+9,"standard","Chi-squared",10,"cppwr_loop",0.1652
+9,"standard","Linear model",1e+05,"pwr_vector",335.5177
+9,"standard","Linear model",1e+05,"cppwr_grid",95.2787
+9,"standard","Normal mean",10000,"pwr_loop",204.7498
+9,"standard","Normal mean",10000,"pwr_vector",2.3714
+9,"standard","Normal mean",10000,"cppwr_grid",1.5212
+9,"standard","Normal mean",10000,"cppwr_loop",189.9966
+9,"standard","Chi-squared",1000,"pwr_loop",24.8127
+9,"standard","Chi-squared",1000,"pwr_vector",7.7028
+9,"standard","Chi-squared",1000,"cppwr_grid",0.3767
+9,"standard","Chi-squared",1000,"cppwr_loop",17.9701
+9,"sample size","Normal mean",1000,"pwr_loop",197.3451
+9,"sample size","Normal mean",1000,"cppwr_loop",23.7534
+9,"standard","Linear model",10000,"pwr_loop",210.1381
+9,"standard","Linear model",10000,"pwr_vector",35.3554
+9,"standard","Linear model",10000,"cppwr_grid",12.3358
+9,"standard","Linear model",10000,"cppwr_loop",193.9683
+9,"different sig.level","Linear model",10000,"pwr_vector",35.3746
+9,"different sig.level","Linear model",10000,"cppwr_grid",17.4456
+9,"different sig.level","One-way ANOVA",10000,"pwr_vector",34.8185
+9,"different sig.level","One-way ANOVA",10000,"cppwr_grid",15.9255
+9,"standard","One-way ANOVA",1,"pwr_loop",0.02585
+9,"standard","One-way ANOVA",1,"pwr_vector",0.0179
+9,"standard","One-way ANOVA",1,"cppwr_grid",0.0056
+9,"standard","One-way ANOVA",1,"cppwr_loop",0.0258
+9,"standard","Chi-squared",1,"pwr_loop",0.03065
+9,"standard","Chi-squared",1,"pwr_vector",0.02535
+9,"standard","Chi-squared",1,"cppwr_grid",0.0047
+9,"standard","Chi-squared",1,"cppwr_loop",0.02975
+9,"sample size","Chi-squared",1000,"pwr_loop",271.2754
+9,"sample size","Chi-squared",1000,"cppwr_loop",30.1794
+9,"standard","Two proportions",1,"pwr_loop",0.0284
+9,"standard","Two proportions",1,"pwr_vector",0.01965
+9,"standard","Two proportions",1,"cppwr_grid",0.0054
+9,"standard","Two proportions",1,"cppwr_loop",0.0263
+9,"standard","t test",100,"pwr_loop",2.4261
+9,"standard","t test",100,"pwr_vector",0.22255
+9,"standard","t test",100,"cppwr_grid",0.1044
+9,"standard","t test",100,"cppwr_loop",1.9277
+9,"one-sided","t test",10000,"pwr_vector",12.4784
+9,"one-sided","t test",10000,"cppwr_grid",9.6027
+9,"standard","t test, unequal n",1e+05,"pwr_vector",200.9604
+9,"standard","t test, unequal n",1e+05,"cppwr_grid",55.6185
+9,"standard","t test, unequal n",10,"pwr_loop",0.2391
+9,"standard","t test, unequal n",10,"pwr_vector",0.0433
+9,"standard","t test, unequal n",10,"cppwr_grid",0.0183
+9,"standard","t test, unequal n",10,"cppwr_loop",0.2118
+9,"standard","Two proportions, unequal n",10000,"pwr_loop",224.1568
+9,"standard","Two proportions, unequal n",10000,"pwr_vector",2.7179
+9,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.5598
+9,"standard","Two proportions, unequal n",10000,"cppwr_loop",209.5151
+9,"standard","One proportion",1e+05,"pwr_vector",23.7891
+9,"standard","One proportion",1e+05,"cppwr_grid",16.3834
+9,"standard","Two proportions, unequal n",1000,"pwr_loop",20.524
+9,"standard","Two proportions, unequal n",1000,"pwr_vector",0.3182
+9,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.1742
+9,"standard","Two proportions, unequal n",1000,"cppwr_loop",18.6262
+9,"standard","One-way ANOVA",10,"pwr_loop",0.1988
+9,"standard","One-way ANOVA",10,"pwr_vector",0.0555
+9,"standard","One-way ANOVA",10,"cppwr_grid",0.0255
+9,"standard","One-way ANOVA",10,"cppwr_loop",0.1932
+9,"standard","One proportion",1,"pwr_loop",0.02605
+9,"standard","One proportion",1,"pwr_vector",0.0185
+9,"standard","One proportion",1,"cppwr_grid",0.0052
+9,"standard","One proportion",1,"cppwr_loop",0.0251
+9,"standard","Linear model",1000,"pwr_loop",20.0032
+9,"standard","Linear model",1000,"pwr_vector",3.3977
+9,"standard","Linear model",1000,"cppwr_grid",1.5648
+9,"standard","Linear model",1000,"cppwr_loop",18.7738
+9,"standard","t test, unequal n",1000,"pwr_loop",23.1497
+9,"standard","t test, unequal n",1000,"pwr_vector",1.9294
+9,"standard","t test, unequal n",1000,"cppwr_grid",0.7634
+9,"standard","t test, unequal n",1000,"cppwr_loop",19.5914
+9,"sample size","Linear model",1000,"pwr_loop",234.3235
+9,"sample size","Linear model",1000,"cppwr_loop",88.1538
+9,"standard","One-way ANOVA",1e+05,"pwr_vector",332.6045
+9,"standard","One-way ANOVA",1e+05,"cppwr_grid",54.9289
+9,"standard","One proportion",10000,"pwr_loop",211.9327
+9,"standard","One proportion",10000,"pwr_vector",2.4053
+9,"standard","One proportion",10000,"cppwr_grid",1.4907
+9,"standard","One proportion",10000,"cppwr_loop",187.8259
+9,"standard","Correlation",1e+05,"pwr_vector",99.4085
+9,"standard","Correlation",1e+05,"cppwr_grid",34.7902
+9,"standard","t test, unequal n",10000,"pwr_loop",246.0336
+9,"standard","t test, unequal n",10000,"pwr_vector",19.9483
+9,"standard","t test, unequal n",10000,"cppwr_grid",5.8198
+9,"standard","t test, unequal n",10000,"cppwr_loop",197.0199
+9,"standard","Chi-squared",1e+05,"pwr_vector",737.3303
+9,"standard","Chi-squared",1e+05,"cppwr_grid",31.7875
+9,"standard","Normal mean",10,"pwr_loop",0.1815
+9,"standard","Normal mean",10,"pwr_vector",0.0218
+9,"standard","Normal mean",10,"cppwr_grid",0.0072
+9,"standard","Normal mean",10,"cppwr_loop",0.1593
+9,"different sig.level","Normal mean",10000,"pwr_vector",3.1275
+9,"different sig.level","Normal mean",10000,"cppwr_grid",1.8782
+9,"standard","t test",1e+05,"pwr_vector",189.0982
+9,"standard","t test",1e+05,"cppwr_grid",52.1449
+9,"standard","t test",1000,"pwr_loop",26.5916
+9,"standard","t test",1000,"pwr_vector",1.9079
+9,"standard","t test",1000,"cppwr_grid",0.6799
+9,"standard","t test",1000,"cppwr_loop",20.0938
+9,"standard","Chi-squared",10000,"pwr_loop",245.1664
+9,"standard","Chi-squared",10000,"pwr_vector",77.2524
+9,"standard","Chi-squared",10000,"cppwr_grid",3.2009
+9,"standard","Chi-squared",10000,"cppwr_loop",182.4839
+9,"standard","Two proportions",100,"pwr_loop",1.97645
+9,"standard","Two proportions",100,"pwr_vector",0.05635
+9,"standard","Two proportions",100,"cppwr_grid",0.02525
+9,"standard","Two proportions",100,"cppwr_loop",1.66755
+9,"standard","t test, unequal n",1,"pwr_loop",0.0324
+9,"standard","t test, unequal n",1,"pwr_vector",0.0236
+9,"standard","t test, unequal n",1,"cppwr_grid",0.0072
+9,"standard","t test, unequal n",1,"cppwr_loop",0.032
+10,"standard","t test, unequal n",10000,"pwr_loop",262.5193
+10,"standard","t test, unequal n",10000,"pwr_vector",20.8955
+10,"standard","t test, unequal n",10000,"cppwr_grid",6.3681
+10,"standard","t test, unequal n",10000,"cppwr_loop",216.9558
+10,"standard","Two proportions",100,"pwr_loop",1.9985
+10,"standard","Two proportions",100,"pwr_vector",0.0562
+10,"standard","Two proportions",100,"cppwr_grid",0.0255
+10,"standard","Two proportions",100,"cppwr_loop",1.69645
+10,"standard","Correlation",1,"pwr_loop",0.03045
+10,"standard","Correlation",1,"pwr_vector",0.02215
+10,"standard","Correlation",1,"cppwr_grid",0.00655
+10,"standard","Correlation",1,"cppwr_loop",0.029
+10,"standard","t test, unequal n",10,"pwr_loop",0.23555
+10,"standard","t test, unequal n",10,"pwr_vector",0.04355
+10,"standard","t test, unequal n",10,"cppwr_grid",0.01735
+10,"standard","t test, unequal n",10,"cppwr_loop",0.211
+10,"standard","t test, unequal n",1e+05,"pwr_vector",196.8496
+10,"standard","t test, unequal n",1e+05,"cppwr_grid",54.9496
+10,"different sig.level","Linear model",10000,"pwr_vector",34.9135
+10,"different sig.level","Linear model",10000,"cppwr_grid",16.7059
+10,"standard","t test",10,"pwr_loop",0.24775
+10,"standard","t test",10,"pwr_vector",0.04335
+10,"standard","t test",10,"cppwr_grid",0.01725
+10,"standard","t test",10,"cppwr_loop",0.2019
+10,"standard","Normal mean",1e+05,"pwr_vector",23.4485
+10,"standard","Normal mean",1e+05,"cppwr_grid",15.9888
+10,"standard","Chi-squared",10000,"pwr_loop",238.8207
+10,"standard","Chi-squared",10000,"pwr_vector",75.6734
+10,"standard","Chi-squared",10000,"cppwr_grid",3.1894
+10,"standard","Chi-squared",10000,"cppwr_loop",183.2745
+10,"sample size","Two proportions",1000,"pwr_loop",189.4599
+10,"sample size","Two proportions",1000,"cppwr_loop",22.0457
+10,"standard","t test",1,"pwr_loop",0.03325
+10,"standard","t test",1,"pwr_vector",0.02515
+10,"standard","t test",1,"cppwr_grid",0.0079
+10,"standard","t test",1,"cppwr_loop",0.03025
+10,"standard","Two proportions, unequal n",1e+05,"pwr_vector",26.7463
+10,"standard","Two proportions, unequal n",1e+05,"cppwr_grid",16.2013
+10,"sample size","Normal mean",1000,"pwr_loop",186.0385
+10,"sample size","Normal mean",1000,"cppwr_loop",22.4178
+10,"standard","One-way ANOVA",1000,"pwr_loop",19.838
+10,"standard","One-way ANOVA",1000,"pwr_vector",3.479
+10,"standard","One-way ANOVA",1000,"cppwr_grid",1.0144
+10,"standard","One-way ANOVA",1000,"cppwr_loop",18.0922
+10,"standard","One-way ANOVA",100,"pwr_loop",1.89475
+10,"standard","One-way ANOVA",100,"pwr_vector",0.377
+10,"standard","One-way ANOVA",100,"cppwr_grid",0.16715
+10,"standard","One-way ANOVA",100,"cppwr_loop",1.82735
+10,"standard","Two proportions",10,"pwr_loop",0.18525
+10,"standard","Two proportions",10,"pwr_vector",0.02245
+10,"standard","Two proportions",10,"cppwr_grid",0.00725
+10,"standard","Two proportions",10,"cppwr_loop",0.16365
+10,"different sig.level","Chi-squared",10000,"pwr_vector",75.0918
+10,"different sig.level","Chi-squared",10000,"cppwr_grid",6.783
+10,"standard","One-way ANOVA",1e+05,"pwr_vector",329.2178
+10,"standard","One-way ANOVA",1e+05,"cppwr_grid",53.7336
+10,"standard","t test",100,"pwr_loop",2.43475
+10,"standard","t test",100,"pwr_vector",0.2231
+10,"standard","t test",100,"cppwr_grid",0.1048
+10,"standard","t test",100,"cppwr_loop",1.9797
+10,"sample size","Chi-squared",1000,"pwr_loop",272.2767
+10,"sample size","Chi-squared",1000,"cppwr_loop",29.0826
+10,"standard","Chi-squared",100,"pwr_loop",2.0576
+10,"standard","Chi-squared",100,"pwr_vector",0.67925
+10,"standard","Chi-squared",100,"cppwr_grid",0.039
+10,"standard","Chi-squared",100,"cppwr_loop",1.5378
+10,"standard","t test, unequal n",1,"pwr_loop",0.0293
+10,"standard","t test, unequal n",1,"pwr_vector",0.0214
+10,"standard","t test, unequal n",1,"cppwr_grid",0.0063
+10,"standard","t test, unequal n",1,"cppwr_loop",0.0278
+10,"standard","Correlation",1000,"pwr_loop",20.4715
+10,"standard","Correlation",1000,"pwr_vector",0.9698
+10,"standard","Correlation",1000,"cppwr_grid",0.5177
+10,"standard","Correlation",1000,"cppwr_loop",17.169
+10,"standard","One-way ANOVA",1,"pwr_loop",0.02595
+10,"standard","One-way ANOVA",1,"pwr_vector",0.0181
+10,"standard","One-way ANOVA",1,"cppwr_grid",0.0042
+10,"standard","One-way ANOVA",1,"cppwr_loop",0.0253
+10,"standard","Two proportions, unequal n",100,"pwr_loop",2.0015
+10,"standard","Two proportions, unequal n",100,"pwr_vector",0.0534
+10,"standard","Two proportions, unequal n",100,"cppwr_grid",0.02385
+10,"standard","Two proportions, unequal n",100,"cppwr_loop",1.72025
+10,"different sig.level","t test",10000,"pwr_vector",19.8663
+10,"different sig.level","t test",10000,"cppwr_grid",10.8657
+10,"standard","Two proportions",1,"pwr_loop",0.02605
+10,"standard","Two proportions",1,"pwr_vector",0.01865
+10,"standard","Two proportions",1,"cppwr_grid",0.0051
+10,"standard","Two proportions",1,"cppwr_loop",0.0249
+10,"standard","One proportion",1,"pwr_loop",0.0263
+10,"standard","One proportion",1,"pwr_vector",0.0186
+10,"standard","One proportion",1,"cppwr_grid",0.0051
+10,"standard","One proportion",1,"cppwr_loop",0.02505
+10,"one-sided","t test, unequal n",10000,"pwr_vector",12.0004
+10,"one-sided","t test, unequal n",10000,"cppwr_grid",9.6378
+10,"different sig.level","Two proportions",10000,"pwr_vector",3.1753
+10,"different sig.level","Two proportions",10000,"cppwr_grid",1.9388
+10,"standard","Correlation",10,"pwr_loop",0.20105
+10,"standard","Correlation",10,"pwr_vector",0.02955
+10,"standard","Correlation",10,"cppwr_grid",0.0137
+10,"standard","Correlation",10,"cppwr_loop",0.1739
+10,"standard","Linear model",100,"pwr_loop",1.81855
+10,"standard","Linear model",100,"pwr_vector",0.34905
+10,"standard","Linear model",100,"cppwr_grid",0.1685
+10,"standard","Linear model",100,"cppwr_loop",1.70235
+10,"standard","Normal mean",10000,"pwr_loop",209.5025
+10,"standard","Normal mean",10000,"pwr_vector",2.4479
+10,"standard","Normal mean",10000,"cppwr_grid",1.5259
+10,"standard","Normal mean",10000,"cppwr_loop",182.4728
+10,"standard","Chi-squared",10,"pwr_loop",0.24645
+10,"standard","Chi-squared",10,"pwr_vector",0.10465
+10,"standard","Chi-squared",10,"cppwr_grid",0.0098
+10,"standard","Chi-squared",10,"cppwr_loop",0.17585
+10,"standard","One proportion",1000,"pwr_loop",20.6841
+10,"standard","One proportion",1000,"pwr_vector",0.2934
+10,"standard","One proportion",1000,"cppwr_grid",0.1686
+10,"standard","One proportion",1000,"cppwr_loop",17.3629
+10,"sample size","Linear model",1000,"pwr_loop",242.9926
+10,"sample size","Linear model",1000,"cppwr_loop",85.5015
+10,"standard","Linear model",1,"pwr_loop",0.02525
+10,"standard","Linear model",1,"pwr_vector",0.01715
+10,"standard","Linear model",1,"cppwr_grid",0.0047
+10,"standard","Linear model",1,"cppwr_loop",0.0257
+10,"standard","Two proportions",1e+05,"pwr_vector",25.6557
+10,"standard","Two proportions",1e+05,"cppwr_grid",16.5984
+10,"standard","Normal mean",1,"pwr_loop",0.02685
+10,"standard","Normal mean",1,"pwr_vector",0.01875
+10,"standard","Normal mean",1,"cppwr_grid",0.0053
+10,"standard","Normal mean",1,"cppwr_loop",0.0256
+10,"standard","One proportion",10000,"pwr_loop",208.7897
+10,"standard","One proportion",10000,"pwr_vector",2.3774
+10,"standard","One proportion",10000,"cppwr_grid",1.5414
+10,"standard","One proportion",10000,"cppwr_loop",190.3466
+10,"standard","Normal mean",10,"pwr_loop",0.1915
+10,"standard","Normal mean",10,"pwr_vector",0.02265
+10,"standard","Normal mean",10,"cppwr_grid",0.00735
+10,"standard","Normal mean",10,"cppwr_loop",0.16935
+10,"different sig.level","One proportion",10000,"pwr_vector",3.4022
+10,"different sig.level","One proportion",10000,"cppwr_grid",2.0264
+10,"one-sided","t test",10000,"pwr_vector",13.3635
+10,"one-sided","t test",10000,"cppwr_grid",9.9232
+10,"standard","Two proportions, unequal n",10000,"pwr_loop",229.6303
+10,"standard","Two proportions, unequal n",10000,"pwr_vector",2.7701
+10,"standard","Two proportions, unequal n",10000,"cppwr_grid",1.6494
+10,"standard","Two proportions, unequal n",10000,"cppwr_loop",217.7816
+10,"standard","Correlation",1e+05,"pwr_vector",101.2294
+10,"standard","Correlation",1e+05,"cppwr_grid",35.7633
+10,"different sig.level","Normal mean",10000,"pwr_vector",3.569
+10,"different sig.level","Normal mean",10000,"cppwr_grid",2.1142
+10,"standard","t test",1e+05,"pwr_vector",205.5905
+10,"standard","t test",1e+05,"cppwr_grid",50.8748
+10,"standard","Normal mean",100,"pwr_loop",1.91565
+10,"standard","Normal mean",100,"pwr_vector",0.05025
+10,"standard","Normal mean",100,"cppwr_grid",0.0219
+10,"standard","Normal mean",100,"cppwr_loop",1.5167
+10,"different sig.level","One-way ANOVA",10000,"pwr_vector",34.9582
+10,"different sig.level","One-way ANOVA",10000,"cppwr_grid",16.2122
+10,"standard","t test",10000,"pwr_loop",291.9681
+10,"standard","t test",10000,"pwr_vector",20.2406
+10,"standard","t test",10000,"cppwr_grid",5.3867
+10,"standard","t test",10000,"cppwr_loop",218.4391
+10,"standard","Two proportions",10000,"pwr_loop",219.1864
+10,"standard","Two proportions",10000,"pwr_vector",2.5945
+10,"standard","Two proportions",10000,"cppwr_grid",1.6231
+10,"standard","Two proportions",10000,"cppwr_loop",185.4769
+10,"standard","Chi-squared",1000,"pwr_loop",23.5559
+10,"standard","Chi-squared",1000,"pwr_vector",7.7244
+10,"standard","Chi-squared",1000,"cppwr_grid",0.3399
+10,"standard","Chi-squared",1000,"cppwr_loop",18.1246
+10,"standard","One proportion",1e+05,"pwr_vector",24.6311
+10,"standard","One proportion",1e+05,"cppwr_grid",15.5827
+10,"different sig.level","t test, unequal n",10000,"pwr_vector",20.9242
+10,"different sig.level","t test, unequal n",10000,"cppwr_grid",10.5468
+10,"sample size","Correlation",1000,"pwr_loop",255.0612
+10,"sample size","Correlation",1000,"cppwr_loop",39.4389
+10,"standard","Correlation",10000,"pwr_loop",255.1473
+10,"standard","Correlation",10000,"pwr_vector",10.6883
+10,"standard","Correlation",10000,"cppwr_grid",3.7549
+10,"standard","Correlation",10000,"cppwr_loop",195.8853
+10,"standard","Chi-squared",1,"pwr_loop",0.02575
+10,"standard","Chi-squared",1,"pwr_vector",0.01715
+10,"standard","Chi-squared",1,"cppwr_grid",0.0046
+10,"standard","Chi-squared",1,"cppwr_loop",0.0277
+10,"standard","Linear model",1e+05,"pwr_vector",334.7353
+10,"standard","Linear model",1e+05,"cppwr_grid",100.56
+10,"standard","One proportion",10,"pwr_loop",0.17805
+10,"standard","One proportion",10,"pwr_vector",0.02175
+10,"standard","One proportion",10,"cppwr_grid",0.0071
+10,"standard","One proportion",10,"cppwr_loop",0.158
+10,"standard","One-way ANOVA",10000,"pwr_loop",212.8711
+10,"standard","One-way ANOVA",10000,"pwr_vector",35.3448
+10,"standard","One-way ANOVA",10000,"cppwr_grid",6.0652
+10,"standard","One-way ANOVA",10000,"cppwr_loop",190.1682
+10,"standard","Linear model",1000,"pwr_loop",19.4646
+10,"standard","Linear model",1000,"pwr_vector",3.4345
+10,"standard","Linear model",1000,"cppwr_grid",1.6528
+10,"standard","Linear model",1000,"cppwr_loop",18.1178
+10,"standard","Two proportions, unequal n",1000,"pwr_loop",21.8545
+10,"standard","Two proportions, unequal n",1000,"pwr_vector",0.2893
+10,"standard","Two proportions, unequal n",1000,"cppwr_grid",0.1852
+10,"standard","Two proportions, unequal n",1000,"cppwr_loop",18.19
+10,"standard","Chi-squared",1e+05,"pwr_vector",738.9505
+10,"standard","Chi-squared",1e+05,"cppwr_grid",30.2138
+10,"standard","Linear model",10000,"pwr_loop",198.9694
+10,"standard","Linear model",10000,"pwr_vector",34.4517
+10,"standard","Linear model",10000,"cppwr_grid",11.8346
+10,"standard","Linear model",10000,"cppwr_loop",192.695
+10,"different sig.level","Two proportions, unequal n",10000,"pwr_vector",3.5644
+10,"different sig.level","Two proportions, unequal n",10000,"cppwr_grid",2.1326
+10,"standard","Two proportions",1000,"pwr_loop",20.4149
+10,"standard","Two proportions",1000,"pwr_vector",0.3116
+10,"standard","Two proportions",1000,"cppwr_grid",0.1793
+10,"standard","Two proportions",1000,"cppwr_loop",16.9244
+10,"standard","Linear model",10,"pwr_loop",0.1827
+10,"standard","Linear model",10,"pwr_vector",0.0451
+10,"standard","Linear model",10,"cppwr_grid",0.0205
+10,"standard","Linear model",10,"cppwr_loop",0.1792
+10,"standard","One proportion",100,"pwr_loop",1.9211
+10,"standard","One proportion",100,"pwr_vector",0.0472
+10,"standard","One proportion",100,"cppwr_grid",0.02525
+10,"standard","One proportion",100,"cppwr_loop",1.6605
+10,"standard","Normal mean",1000,"pwr_loop",18.1098
+10,"standard","Normal mean",1000,"pwr_vector",0.2673
+10,"standard","Normal mean",1000,"cppwr_grid",0.1624
+10,"standard","Normal mean",1000,"cppwr_loop",17.5328
+10,"standard","t test",1000,"pwr_loop",25.5011
+10,"standard","t test",1000,"pwr_vector",2.0626
+10,"standard","t test",1000,"cppwr_grid",0.7066
+10,"standard","t test",1000,"cppwr_loop",21.7408
+10,"standard","Two proportions, unequal n",10,"pwr_loop",0.203
+10,"standard","Two proportions, unequal n",10,"pwr_vector",0.02445
+10,"standard","Two proportions, unequal n",10,"cppwr_grid",0.00785
+10,"standard","Two proportions, unequal n",10,"cppwr_loop",0.1826
+10,"different sig.level","Correlation",10000,"pwr_vector",9.8656
+10,"different sig.level","Correlation",10000,"cppwr_grid",8.6368
+10,"standard","Two proportions, unequal n",1,"pwr_loop",0.02835
+10,"standard","Two proportions, unequal n",1,"pwr_vector",0.02035
+10,"standard","Two proportions, unequal n",1,"cppwr_grid",0.0055
+10,"standard","Two proportions, unequal n",1,"cppwr_loop",0.02745
+10,"standard","One-way ANOVA",10,"pwr_loop",0.19705
+10,"standard","One-way ANOVA",10,"pwr_vector",0.05045
+10,"standard","One-way ANOVA",10,"cppwr_grid",0.0193
+10,"standard","One-way ANOVA",10,"cppwr_loop",0.18305
+10,"sample size","One proportion",1000,"pwr_loop",198.4918
+10,"sample size","One proportion",1000,"cppwr_loop",22.1684
+10,"standard","t test, unequal n",100,"pwr_loop",2.25155
+10,"standard","t test, unequal n",100,"pwr_vector",0.2292
+10,"standard","t test, unequal n",100,"cppwr_grid",0.1045
+10,"standard","t test, unequal n",100,"cppwr_loop",1.7913
+10,"standard","Correlation",100,"pwr_loop",1.9823
+10,"standard","Correlation",100,"pwr_vector",0.11905
+10,"standard","Correlation",100,"cppwr_grid",0.08075
+10,"standard","Correlation",100,"cppwr_loop",1.71795
+10,"sample size","t test",1000,"pwr_loop",250.7555
+10,"sample size","t test",1000,"cppwr_loop",56.8235
+10,"standard","t test, unequal n",1000,"pwr_loop",22.8628
+10,"standard","t test, unequal n",1000,"pwr_vector",1.9193
+10,"standard","t test, unequal n",1000,"cppwr_grid",0.7864
+10,"standard","t test, unequal n",1000,"cppwr_loop",19.7494
+10,"sample size","One-way ANOVA",1000,"pwr_loop",274.0045
+10,"sample size","One-way ANOVA",1000,"cppwr_loop",73.0793
