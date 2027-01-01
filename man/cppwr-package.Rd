@@ -42,11 +42,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Donald Szlosek \email{donald.szlosek@gmail.com}
+\strong{Maintainer}: Donald Szlosek \email{donald.szlosek@gmail.com} (\href{https://orcid.org/0000-0001-8096-7366}{ORCID})
 
 Authors:
 \itemize{
-  \item Donald Szlosek \email{donald.szlosek@gmail.com}
+  \item Donald Szlosek \email{donald.szlosek@gmail.com} (\href{https://orcid.org/0000-0001-8096-7366}{ORCID})
 }
 
 }

@@ -8,11 +8,13 @@ tags:
   - study design
 authors:
   - name: Donald Szlosek
+    orcid: 0000-0001-8096-7366
+    email: dszlose1@jh.edu
+    corresponding: true
     affiliation: 1
-    # TODO: add your ORCID iD, e.g. orcid: 0000-0000-0000-0000
 affiliations:
   - index: 1
-    name: "TODO: institution, country"
+    name: "Applied and Computational Mathematics, Whiting School of Engineering, Johns Hopkins University, United States"
 date: 1 January 2027
 bibliography: paper.bib
 ---
@@ -83,7 +85,9 @@ The comparison above can be rerun from one notebook in the repository, `paper/02
 
 # AI usage disclosure
 
-Claude Opus 5.6 (Anthropic), used through Claude Code, assisted with this project. It was used to fix errors in the C++ and R code, make the C++ faster, add the remaining `pwr` functions and McNemar's test, write tests and documentation, check citations, write and run the comparison above, and draft this paper. AI-assisted code was checked with the automated tests, the comparison with `pwr`, published worked examples and simulation. **[TODO: name any other AI tools used, including for the original package code and the 018 benchmark notebook. Once it is true, state that you reviewed, edited and validated all AI-assisted material and made the core design decisions.]**
+The author started this project before generative AI coding tools were available. Early C++ versions of the effect size for proportions and of McNemar's test, written by the author, date from 2019 and 2020.
+
+Claude Opus 5.6 (Anthropic), used through Claude Code, assisted with the later work. It was used to fix errors in the C++ and R code, make the C++ faster, add the remaining `pwr` functions and McNemar's test to the package, write tests and documentation, check citations, write and run the comparison above, and draft this paper. AI-assisted code was checked with the automated tests, the comparison with `pwr`, published worked examples and simulation. **[TODO: say who or what wrote the 2025 prototypes and the July 2026 package code, naming any AI tool and version. Once it is true, state that the author reviewed, edited and validated all AI-assisted material and made the core design decisions.]**
 
 # Acknowledgements
 
