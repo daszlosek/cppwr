@@ -1,0 +1,24 @@
+Package: cppwr
+Type: Package
+Title: Fast Power Analysis via 'C++' and 'Boost.Math'
+Version: 0.1.0
+Authors@R: person("Donald", "Szlosek", email = "donald.szlosek@gmail.com", role = c("aut", "cre"))
+Description: A 'C++' reimplementation of the power analysis functions in the 'pwr'
+    package, which follow Cohen (1988, ISBN:978-0-8058-0283-2). Every distribution,
+    quantile and root is computed in 'C++' with 'Boost.Math'. Computes power, or
+    solves for sample size, effect size or significance level, for tests of means,
+    proportions, correlations, contingency tables, analysis of variance and linear
+    models. Adds McNemar's test for paired proportions, following Connor (1987)
+    <doi:10.2307/2531961>, and grid functions that evaluate many scenarios in one
+    compiled loop.
+License: MIT + file LICENSE
+URL: https://github.com/daszlosek/cppwr
+BugReports: https://github.com/daszlosek/cppwr/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+LinkingTo: Rcpp, BH
+Imports: Rcpp, graphics
+Suggests: pwr, dplyr, ggplot2, knitr, rmarkdown, testthat (>= 3.0.0), codetools, scales
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0

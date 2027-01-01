@@ -1,0 +1,10 @@
+^build\.R$
+^.*\.Rproj$
+^\.Rproj\.user$
+^README\.Rmd$
+^paper$
+^LICENSE\.md$
+^\.git$
+^\.gitignore$
+^.*\.Rcheck$
+^.*\.tar\.gz$

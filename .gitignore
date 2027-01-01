@@ -1,0 +1,15 @@
+# R and RStudio
+.Rproj.user
+.Rhistory
+.RData
+*.Rcheck/
+*.tar.gz
+
+# compiled files, rebuilt on install
+*.o
+*.so
+*.dll
+
+# rendered output and reference PDFs
+*.pdf
+paper/*.html

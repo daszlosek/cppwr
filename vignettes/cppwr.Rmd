@@ -1,0 +1,224 @@
+---
+title: "Power analysis with cppwr"
+author: "Donald Szlosek"
+output:
+  rmarkdown::html_vignette:
+    toc: true
+bibliography: references.bib
+link-citations: true
+vignette: >
+  %\VignetteIndexEntry{Power analysis with cppwr}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include=FALSE}
+has_pkgs <- all(sapply(c("dplyr","ggplot2","scales","pwr"), requireNamespace, quietly = TRUE))
+
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>", eval = has_pkgs,
+                      fig.width = 6, fig.height = 3.8, fig.align = "center")
+```
+
+`cppwr` computes power, or finds the sample size, effect size or significance
+level needed to reach a given power. It covers every test in the `pwr` package
+[@champely2020], which follows @cohen1988, and adds McNemar's test for paired
+proportions. All of the statistical computation is done in C++.
+
+```{r packages, message=FALSE}
+library(cppwr)
+library(dplyr)
+library(ggplot2)
+```
+
+# Start here
+
+Each test links a sample size, an effect size, a significance level and a power.
+Leave one of them out and the function computes it.
+
+How many people per group does a two-sample t-test need to detect a medium effect
+(d = 0.5) with 80% power?
+
+```{r solve n}
+cppwr_t_test(d = 0.5, power = 0.8)
+```
+
+Round up: 64 per group. Give `n` instead, and you get the power.
+
+```{r solve power}
+cppwr_t_test(d = 0.5, n = 50)$power
+```
+
+To find the smallest effect you could detect, leave out `d`.
+
+```{r solve effect}
+cppwr_t_test(n = 50, power = 0.8)$d
+```
+
+`sig.level` defaults to 0.05, so solving for it needs an explicit
+`sig.level = NULL`. Tests are two-sided unless you set `alternative` to `"less"`
+or `"greater"`.
+
+# Choosing a test
+
+| Design | Function | Effect size | Main sources |
+|:--|:--|:-:|:--|
+| One mean, two means or paired means | `cppwr_t_test()` | d | @student1908; @johnson1940; @owen1965 |
+| Two means, unequal groups | `cppwr_t2n_test()` | d | as above |
+| One mean, known variance | `cppwr_norm_test()` | d | @neyman1933 |
+| Two proportions | `cppwr_2p_test()` | h | @fisher1922 |
+| Two proportions, unequal groups | `cppwr_2p2n_test()` | h | @fisher1922 |
+| One proportion | `cppwr_p_test()` | h | @fisher1922 |
+| Two paired proportions | `cppwr_mcnemar_test()` | p10, p01 | @mcnemar1947; @connor1987 |
+| Correlation | `cppwr_r_test()` | r | @fisher1915; @fisher1921 |
+| Goodness of fit or contingency table | `cppwr_chisq_test()` | w | @pearson1900; @patnaik1949 |
+| Balanced one-way ANOVA | `cppwr_anova_test()` | f | @tang1938; @patnaik1949 |
+| Linear model | `cppwr_f2_test()` | f2 | @patnaik1949 |
+
+Apart from McNemar's test and the test with known variance, the effect sizes and
+the way each test is set up come from @cohen1988.
+
+# Effect sizes
+
+The best effect size comes from earlier data or from the smallest difference that
+would matter in practice. Helper functions convert proportions into h and w.
+
+```{r effect sizes}
+# two proportions, 65% vs 50%
+cppwr_es_h(0.65, 0.50)
+
+# 2 x 3 table of sex by political preference (Cohen 1988, Table 7.2.1)
+sex_by_party <- rbind(men   = c(0.22, 0.35, 0.03),
+                      women = c(0.23, 0.10, 0.07))
+
+cppwr_es_w2(sex_by_party)
+```
+
+When nothing better is available, @cohen1988 offers conventional values. He
+proposed them as a fallback, not a target.
+
+```{r conventions, echo=FALSE}
+convention_key <- tibble(test = c("t","r","p","chisq","anov","f2"),
+                         Measure = c("d","r","h","w","f","f2"),
+                         Used_for = c("means","correlation","proportions","chi-squared","ANOVA","linear model"),
+                         Pages = c("25-26","79-80","184-185","224-225","285-287","413-414"))
+
+convention_key %>% rowwise() %>%
+                   mutate(Small = cppwr_cohen_es(test,"small")$effect.size,
+                          Medium = cppwr_cohen_es(test,"medium")$effect.size,
+                          Large = cppwr_cohen_es(test,"large")$effect.size) %>%
+                   ungroup() %>%
+                   dplyr::select(Measure, `Used for` = Used_for, Small, Medium, Large, `Cohen (1988), pp.` = Pages) %>%
+                   knitr::kable()
+```
+
+The names work directly: `cppwr_t_test(d = "medium", power = 0.8)`.
+
+# Comparing scenarios
+
+`plot()` draws the power curve around a result and marks its sample size.
+
+```{r power curve, fig.alt="Power curve for a two-sample t-test with d = 0.5, rising with sample size and marked at 64 per group."}
+plot(cppwr_t_test(d = 0.5, power = 0.8))
+```
+
+When computing power, inputs can be vectors, so several scenarios fit in one call.
+
+```{r scenarios, fig.alt="Power by sample size per group for d of 0.3, 0.5 and 0.8. Larger effects reach 80 percent power with fewer participants."}
+scenarios <- expand.grid(n = 5:200, d = c(0.3,0.5,0.8)) %>%
+             mutate(power = cppwr_t_test(d = d, n = n)$power,
+                    effect = paste("d =", d))
+
+ggplot(scenarios, aes(x = n, y = power, color = effect, linetype = effect)) +
+  geom_hline(yintercept = 0.8, color = "grey60", linewidth = 0.3) +
+  geom_line(linewidth = 0.7) +
+  scale_y_continuous("Power", labels = scales::percent, limits = c(0,1), expand = c(0,0)) +
+  scale_x_continuous("Sample size per group") +
+  scale_color_manual(values = c("black","red","steelblue")) +
+  scale_linetype_manual(values = c("solid","longdash","dotdash")) +
+  theme_bw() +
+  theme(legend.title = element_blank(),
+        legend.position = "bottom",
+        text = element_text(family = "serif"))
+```
+
+For very large grids, the `cppwr_grid_*()` functions return a plain vector of
+powers from a single compiled loop, for example
+`cppwr_grid_t(scenarios$d, scenarios$n)`.
+
+# Paired proportions
+
+McNemar's test [@mcnemar1947] compares two proportions measured on the same people,
+such as two diagnostic tests. Only the pairs that disagree matter: `p10` is the
+probability of being positive on the first measurement only, and `p01` on the second
+only.
+
+```{r mcnemar}
+cppwr_mcnemar_test(p10 = 0.20, p01 = 0.30, power = 0.9)
+```
+
+That is 522 pairs, counting all pairs and not just the ones that disagree. The
+method is the normal approximation of @connor1987 for the test *without* a continuity
+correction, so analyse the data with `mcnemar.test(..., correct = FALSE)` to match.
+
+# Does it give the right answers?
+
+The table compares `cppwr` with worked examples in @cohen1988. He read his answers
+from printed tables, often interpolating between entries.
+
+```{r cohen check, echo=FALSE}
+w_71 <- cppwr_es_w1(rep(0.25,4), c(0.375,rep(0.625/3,3)))
+
+cohen_check <- tribble(
+  ~Example, ~Test,                       ~Result, ~Cohen, ~cppwr,
+  "2.1 (p. 40)",  "Two-sample t-test",        "power", 0.47, cppwr_t_test(d = 0.5, n = 30)$power,
+  "3.1 (p. 96)",  "Correlation",              "power", 0.57, cppwr_r_test(r = 0.3, n = 50)$power,
+  "6.1 (p. 198)", "Two proportions",          "power", 0.60, cppwr_2p_test(h = 0.3, n = 80, alternative = "greater")$power,
+  "6.5 (p. 203)", "One proportion",           "power", 0.34, cppwr_p_test(h = 0.2, n = 60)$power,
+  "7.1 (p. 249)", "Goodness of fit",          "power", 0.67, cppwr_chisq_test(w = w_71, N = 100, df = 3)$power,
+  "7.3 (p. 251)", "Contingency table",        "power", 0.85, cppwr_chisq_test(w = 0.346, N = 140, df = 2, sig.level = 0.01)$power,
+  "8.1 (p. 357)", "ANOVA",                    "power", 0.53, cppwr_anova_test(k = 4, n = 20, f = 0.28)$power,
+  "9.1 (p. 424)", "Multiple regression",      "power", 0.67, cppwr_f2_test(u = 5, v = 89, f2 = 0.1/0.9)$power,
+  "2.9 (p. 58)",  "Two-sample t-test",        "n",     651,  ceiling(cppwr_t_test(d = 0.2, power = 0.95)$n),
+  "3.4 (p. 100)", "Correlation",              "n",     85,   ceiling(cppwr_r_test(r = 0.3, power = 0.8)$n))
+
+cohen_check %>% mutate(across(c(Cohen,cppwr), ~ ifelse(Result == "n", sprintf("%.0f",.x), sprintf("%.3f",.x))),
+                       Cohen = ifelse(Result == "n", Cohen, sub("0$","",Cohen))) %>%
+                knitr::kable(align = "lllrr")
+```
+
+Example 7.3 differs most, because power curves sharply between the two table entries
+Cohen interpolated. He warns that interpolating can be off by 0.05 to 0.10 in such
+cases (p. 549).
+
+Power also agrees with `pwr`:
+
+```{r pwr check}
+n <- 10:200
+
+c(t_test = max(abs(cppwr_t_test(d = 0.4, n = n)$power - pwr::pwr.t.test(d = 0.4, n = n)$power)),
+  anova  = max(abs(cppwr_anova_test(k = 4, f = 0.2, n = n)$power - pwr::pwr.anova.test(k = 4, f = 0.2, n = n)$power)),
+  chisq  = max(abs(cppwr_chisq_test(w = 0.2, df = 3, N = n)$power - pwr::pwr.chisq.test(w = 0.2, df = 3, N = n)$power)))
+```
+
+Solved values can differ from `pwr` around the fourth or fifth digit, because its
+solver stops earlier. One-sided correlation tests also differ when `sig.level` is
+above 0.5, where `pwr` is incorrect.
+
+# How it is computed
+
+Before computers, power came from tables and approximations. For the t-test, for
+example, Cohen (1988, p. 544) used a formula from @dixon1957. `cppwr` instead
+evaluates the noncentral t, F and chi-squared distributions directly, using the
+Boost.Math C++ library, whose algorithms include that of @benton2003. Three tests
+still rest on a normal approximation:
+
+* **Proportions** use the arcsine transformation `h = 2 asin(sqrt(p1)) - 2 asin(sqrt(p2))`
+  [@fisher1922].
+* **Correlation** uses Fisher's z transformation with a small bias term, *r* / (2(*n* - 1))
+  [@fisher1921; @cohen1988, eq. 12.3.3].
+* **McNemar's test** uses the formula of @connor1987.
+
+Missing values are found with a bracketing root finder, TOMS Algorithm 748
+[@alefeld1995].
+
+# References

@@ -1,0 +1,13 @@
+"case","test","pwr_vector","cppwr_grid","speedup_vs_pwr_vector"
+"Different sig.level every row","Two proportions",3.3187,1.9415,1.70934844192635
+"Different sig.level every row","Two proportions, unequal n",4.6262,1.9511,2.3710727282046
+"Different sig.level every row","One proportion",3.1474,2.1825,1.44210767468499
+"Different sig.level every row","Normal mean",3.6168,2.124,1.70282485875706
+"Different sig.level every row","Correlation",9.2614,8.1267,1.13962617052432
+"Different sig.level every row","One-way ANOVA",39.195,18.9805,2.06501409341166
+"Different sig.level every row","Chi-squared",91.3711,7.2437,12.6138713640819
+"Different sig.level every row","Linear model",38.7345,18.9258,2.04665060393748
+"Different sig.level every row","t test",22.4646,12.3414,1.82026350333025
+"Different sig.level every row","t test, unequal n",20.9204,11.4182,1.83219771943038
+"One-sided","t test, one-sided",13.3181,9.9138,1.34339002198955
+"One-sided","t test, unequal n, one-sided",15.4509,12.4782,1.23823147569361

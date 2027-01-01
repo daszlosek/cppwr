@@ -1,0 +1,25 @@
+"test","alternative","n","n_missing","max_abs_diff"
+"Two proportions","two.sided",10000,0,6.66133814775094e-16
+"Two proportions","less",10000,0,2.77555756156289e-17
+"Two proportions","greater",10000,0,3.33066907387547e-16
+"Two proportions, unequal n","two.sided",10000,0,5.55111512312578e-16
+"Two proportions, unequal n","less",10000,0,2.77555756156289e-17
+"Two proportions, unequal n","greater",10000,0,2.22044604925031e-16
+"One proportion","two.sided",10000,0,4.44089209850063e-16
+"One proportion","less",10000,0,2.77555756156289e-17
+"One proportion","greater",10000,0,2.22044604925031e-16
+"Normal mean","two.sided",10000,0,4.44089209850063e-16
+"Normal mean","less",10000,0,2.42861286636753e-17
+"Normal mean","greater",10000,0,2.22044604925031e-16
+"Correlation","two.sided",10000,0,7.66053886991358e-15
+"Correlation","less",10000,0,6.07153216591882e-16
+"Correlation","greater",10000,0,6.32827124036339e-15
+"One-way ANOVA",NA,10000,0,9.84263621994774e-10
+"Chi-squared",NA,10000,0,8.88178419700125e-16
+"Linear model",NA,10000,0,9.16485248803056e-10
+"t test","two.sided",10000,0,1.00974784089658e-12
+"t test","less",10000,0,4.60541327296227e-13
+"t test","greater",10000,0,5.60218538225854e-13
+"t test, unequal n","two.sided",10000,0,9.92400606136812e-13
+"t test, unequal n","less",10000,0,4.73020927982404e-13
+"t test, unequal n","greater",10000,0,5.41400257958458e-13

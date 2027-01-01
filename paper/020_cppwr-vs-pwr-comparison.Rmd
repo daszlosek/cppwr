@@ -1,0 +1,350 @@
+---
+project: "DAS0008"
+title: "cppwr vs pwr comparison"
+subtitle: "Agreement, speed and sample size solutions"
+author: "Donald Szlosek"
+date: "`r format(Sys.time(), '%d %b, %Y')`"
+output: 
+  html_document:
+    df_print: paged
+params:
+  nb_id: "020"
+---
+
+Follows on from 018, but uses the installed cppwr package instead of the C++ pasted into the notebook. 018 only timed pwr inside `mapply()`. pwr takes vectors too, so here it is timed both ways.
+
+```{r setup, message=FALSE, warning=FALSE}
+pacman::p_load(tidyverse, magrittr, here, microbenchmark, pwr, cppwr)
+
+# one set of random scenarios per test, same ranges as 018
+make_scenarios <- function(n_rows) {
+  
+  dbl <- function(lower, upper) runif(n_rows, lower, upper)
+  int <- function(lower, upper) sample(lower:upper, n_rows, replace = TRUE)
+  
+  scenarios <- list(`Two proportions`              = list(h = dbl(0.05,1.2), n = int(10,500)),
+                    `Two proportions, unequal n`   = list(h = dbl(0.05,1.2), n1 = int(10,500), n2 = int(10,500)),
+                    `One proportion`               = list(h = dbl(0.05,1.2), n = int(10,500)),
+                    `Normal mean`                  = list(d = dbl(0.05,1), n = int(10,500)),
+                    `Correlation`                  = list(n = int(10,500), r = dbl(0.05,0.8)),
+                    `One-way ANOVA`                = list(f = dbl(0.05,0.6), k = int(2,6), n = int(5,100)),
+                    `Chi-squared`                  = list(w = dbl(0.05,0.8), N = int(20,500), df = int(1,6)),
+                    `Linear model`                 = list(u = int(1,8), v = int(20,500), f2 = dbl(0.02,0.5)),
+                    `t test`                       = list(d = dbl(0.05,1), n = int(5,300)),
+                    `t test, unequal n`            = list(d = dbl(0.05,1), n1 = int(5,300), n2 = int(5,300)))
+  
+  return(scenarios)
+}
+
+# solve_for is the sample size argument, NA where there are two of them
+test_key <- tibble(test      = names(make_scenarios(1)),
+                   pwr_fn    = list(pwr.2p.test, pwr.2p2n.test, pwr.p.test, pwr.norm.test, pwr.r.test,
+                                    pwr.anova.test, pwr.chisq.test, pwr.f2.test, pwr.t.test, pwr.t2n.test),
+                   cppwr_fn = list(cppwr_2p_test, cppwr_2p2n_test, cppwr_p_test, cppwr_norm_test, cppwr_r_test,
+                                    cppwr_anova_test, cppwr_chisq_test, cppwr_f2_test, cppwr_t_test, cppwr_t2n_test),
+                   grid_fn   = list(cppwr_grid_2p, cppwr_grid_2p2n, cppwr_grid_p, cppwr_grid_norm, cppwr_grid_r,
+                                    cppwr_grid_anova, cppwr_grid_chisq, cppwr_grid_f2, cppwr_grid_t, cppwr_grid_t2n),
+                   solve_for = c("n",NA,"n","n","n","n","N","v","n",NA),
+                   one_sided = !(test %in% c("One-way ANOVA","Chi-squared","Linear model")))
+
+loop_power <- function(fn, x) {
+  
+  return(unname(do.call(mapply, c(list(FUN = function(...) fn(...)$power), x))))
+}
+```
+
+```{r scenarios}
+set.seed(2027)
+
+n_scenarios <- 10000
+scenarios <- make_scenarios(n_scenarios)
+```
+
+# Agreement
+
+```{r agreement}
+agreement_df <- map_df(seq_len(nrow(test_key)), function(i) {
+  
+  alt_vct <- if (test_key$one_sided[i]) c("two.sided","less","greater") else NA_character_
+  
+  map_df(alt_vct, function(alt) {
+    
+    args <- scenarios[[test_key$test[i]]]
+    if (!is.na(alt)) args$alternative <- alt
+    
+    pwr_power  <- do.call(test_key$pwr_fn[[i]], args)$power
+    grid_power <- do.call(test_key$grid_fn[[i]], args)
+    
+    tibble(test = test_key$test[i],
+           alternative = alt,
+           n = length(grid_power),
+           n_missing = sum(is.na(pwr_power) | is.na(grid_power)),
+           max_abs_diff = max(abs(pwr_power - grid_power)))
+  })
+})
+
+agreement_df
+```
+
+# Speed
+
+Four ways to get the same powers, for 1 to 100,000 scenarios. Loops stop at 10,000 as their time just grows in step with the number of calls. Medians are reported.
+
+cppwr remembers critical values it has already worked out, so repeating the same call would flatter it. Every timing therefore uses a new significance level close to 0.05.
+
+```{r speed}
+size_vct <- c(1,10,100,1000,10000,100000)
+speed_scenarios <- make_scenarios(max(size_vct))
+
+time_methods <- function(i, size) {
+  
+  args <- map(speed_scenarios[[test_key$test[i]]], ~ .x[seq_len(size)])
+  
+  # methods are run in random order within one benchmark, so a busy moment on the computer hits all of them
+  n_repeats <- case_when(size <= 100 ~ 100, size <= 1000 ~ 20, size <= 10000 ~ 11, TRUE ~ 7)
+  
+  method_list <- alist(pwr_vector  = do.call(test_key$pwr_fn[[i]], args)$power,
+                       cppwr_grid = do.call(test_key$grid_fn[[i]], args),
+                       pwr_loop    = loop_power(test_key$pwr_fn[[i]], args),
+                       cppwr_loop = loop_power(test_key$cppwr_fn[[i]], args))
+  
+  if (size > 10000) method_list <- method_list[c("pwr_vector","cppwr_grid")]
+  
+  timings <- microbenchmark(list = method_list, times = n_repeats, 
+                            setup = args$sig.level <- runif(1,0.045,0.055)) %>% as_tibble()
+  
+  output <- timings %>% group_by(method = as.character(expr)) %>% 
+              summarise(repeats = n(),
+                        median_ms = median(time)/1e6,
+                        q1_ms = quantile(time,0.25)/1e6,
+                        q3_ms = quantile(time,0.75)/1e6, .groups = "drop") %>%
+              mutate(test = test_key$test[i], scenarios = size, .before = 1)
+  
+  return(output)
+}
+
+tictoc::tic()
+
+speed_df <- map_df(size_vct, function(size) map_df(seq_len(nrow(test_key)), function(i) time_methods(i, size)))
+
+tictoc::toc()
+
+speed_wide <- speed_df %>% dplyr::select(test,scenarios,method,median_ms) %>%
+                           pivot_wider(., names_from = method, values_from = median_ms) %>%
+                           mutate(speedup_vs_pwr_loop   = pwr_loop/cppwr_grid,
+                                  speedup_vs_pwr_vector = pwr_vector/cppwr_grid,
+                                  speedup_one_at_a_time = pwr_loop/cppwr_loop)
+
+speed_wide
+```
+
+Summary table at 10,000 scenarios, with tests that behave alike grouped together.
+
+```{r speed summary table}
+group_key <- tibble(test  = test_key$test,
+                    group = c(rep("Proportions and normal mean",4),"Correlation","ANOVA and linear model",
+                              "Chi-squared","ANOVA and linear model","t tests","t tests"),
+                    pwr_names = c(rep("2p, 2p2n, p, norm",4),"r","anova, f2","chisq","anova, f2","t, t2n","t, t2n"))
+
+range_label <- function(x) {
+  
+  x <- ifelse(x >= 10, round(x), signif(x,2))
+  
+  return(ifelse(min(x) == max(x), paste0(min(x),"x"), paste0(min(x)," - ",max(x),"x")))
+}
+
+speed_summary <- speed_wide %>% filter(scenarios == 10000) %>% left_join(.,group_key, by = "test") %>%
+                   group_by(group,pwr_names) %>%
+                   summarise(vs_pwr_loop = range_label(speedup_vs_pwr_loop),
+                             vs_pwr_vector = range_label(speedup_vs_pwr_vector),
+                             one_at_a_time = range_label(speedup_one_at_a_time),
+                             pwr_loop_ms = range_label(pwr_loop) %>% str_remove("x"),
+                             pwr_vector_ms = range_label(pwr_vector) %>% str_remove("x"),
+                             cppwr_grid_ms = range_label(cppwr_grid) %>% str_remove("x"),
+                             sort_by = max(speedup_vs_pwr_loop), .groups = "drop") %>%
+                   arrange(-sort_by) %>% dplyr::select(-sort_by)
+
+knitr::kable(speed_summary)
+```
+
+# Hardest cases for cppwr
+
+A different significance level on every row, so no critical value can be reused. One-sided t tests are also timed as the two-sided shortcut does not apply.
+
+```{r worst case}
+worst_df <- map_df(seq_len(nrow(test_key)) %>% set_names(test_key$test), function(i) {
+  
+  args <- map(speed_scenarios[[test_key$test[i]]], ~ .x[seq_len(10000)])
+  
+  microbenchmark(pwr_vector  = do.call(test_key$pwr_fn[[i]], args)$power,
+                 cppwr_grid = do.call(test_key$grid_fn[[i]], args),
+                 times = 11,
+                 setup = args$sig.level <- runif(10000,0.001,0.2)) %>% as_tibble() %>% 
+    group_by(method = as.character(expr)) %>% summarise(ms = median(time)/1e6, .groups = "drop") %>%
+    pivot_wider(., names_from = method, values_from = ms)
+}, .id = "test")
+
+one_sided_df <- map_df(which(str_detect(test_key$test,"^t test")), function(i) {
+  
+  args <- map(speed_scenarios[[test_key$test[i]]], ~ .x[seq_len(10000)])
+  args$alternative <- "greater"
+  
+  microbenchmark(pwr_vector  = do.call(test_key$pwr_fn[[i]], args)$power,
+                 cppwr_grid = do.call(test_key$grid_fn[[i]], args),
+                 times = 11,
+                 setup = args$sig.level <- runif(1,0.045,0.055)) %>% as_tibble() %>% 
+    group_by(method = as.character(expr)) %>% summarise(ms = median(time)/1e6, .groups = "drop") %>%
+    pivot_wider(., names_from = method, values_from = ms) %>%
+    mutate(test = paste0(test_key$test[i],", one-sided"))
+})
+
+hard_cases_df <- bind_rows(worst_df %>% mutate(case = "Different sig.level every row"),
+                           one_sided_df %>% mutate(case = "One-sided")) %>%
+                   mutate(speedup_vs_pwr_vector = pwr_vector/cppwr_grid) %>% 
+                   dplyr::select(case,test,pwr_vector,cppwr_grid,speedup_vs_pwr_vector)
+
+hard_cases_df
+```
+
+# Solving for sample size
+
+Neither package is vectorized when solving, so both are called once per scenario. The returned sample size is put back into pwr's own power function, and the gap from the power asked for is the error. Unequal n tests are left out as they have two sample sizes.
+
+```{r sample size}
+n_solve <- 1000
+
+solve_all <- function(fn, x, solve_for) {
+  
+  return(unname(do.call(mapply, c(list(FUN = function(...) {
+    tryCatch(fn(...)[[solve_for]], error = function(e) NA_real_)
+  }), x))))
+}
+
+solve_df <- map_df(which(!is.na(test_key$solve_for)), function(i) {
+  
+  solve_for <- test_key$solve_for[i]
+  
+  args <- make_scenarios(n_solve)[[test_key$test[i]]]
+  args[[solve_for]] <- NULL
+  args$power <- runif(n_solve,0.5,0.99)
+  
+  pwr_n    <- solve_all(test_key$pwr_fn[[i]], args, solve_for)
+  cppwr_n <- solve_all(test_key$cppwr_fn[[i]], args, solve_for)
+  
+  timing_args <- args
+  
+  timing <- microbenchmark(pwr    = solve_all(test_key$pwr_fn[[i]], timing_args, solve_for),
+                           cppwr = solve_all(test_key$cppwr_fn[[i]], timing_args, solve_for),
+                           times = 5,
+                           setup = timing_args$sig.level <- rep(runif(1,0.045,0.055), n_solve)) %>% as_tibble() %>%
+            group_by(expr) %>% summarise(ms = median(time)/1e6)
+  
+  # only scenarios both packages could solve
+  solved <- !is.na(pwr_n) & !is.na(cppwr_n)
+  
+  # pwr's own power at these sample sizes, minus the power asked for
+  power_gap <- function(n_vct) {
+    check_args <- args[names(args) != "power"]
+    check_args[[solve_for]] <- n_vct
+    check_args <- map(check_args, ~ .x[solved])
+    return(do.call(test_key$pwr_fn[[i]], check_args)$power - args$power[solved])
+  }
+  
+  # the right whole number reaches the power asked for, and one fewer does not
+  # (below the smallest allowed n pwr gives an error, which also counts as not reaching it)
+  reaches_power <- function(n_vct) {
+    check_args <- args[names(args) != "power"]
+    check_args[[solve_for]] <- n_vct
+    return(coalesce(solve_all(test_key$pwr_fn[[i]], check_args, "power") >= args$power, FALSE))
+  }
+  wrong_whole_n <- function(n_vct) !reaches_power(ceiling(n_vct)) | reaches_power(ceiling(n_vct) - 1)
+  
+  tibble(test = test_key$test[i],
+         n = n_solve,
+         pwr_failed = sum(is.na(pwr_n)),
+         cppwr_failed = sum(is.na(cppwr_n)),
+         same_whole_n = sum(ceiling(pwr_n[solved]) == ceiling(cppwr_n[solved])),
+         solved_by_both = sum(solved),
+         pwr_wrong_n = sum(wrong_whole_n(pwr_n)),
+         cppwr_wrong_n = sum(wrong_whole_n(cppwr_n)),
+         pwr_max_error = max(abs(power_gap(pwr_n))),
+         cppwr_max_error = max(abs(power_gap(cppwr_n))),
+         pwr_ms = timing$ms[timing$expr == "pwr"],
+         cppwr_ms = timing$ms[timing$expr == "cppwr"],
+         speedup = pwr_ms/cppwr_ms)
+})
+
+solve_df
+```
+
+# McNemar
+
+pwr has no McNemar test, so check against simulated data instead.
+
+```{r mcnemar simulation}
+n_sims <- 20000
+
+mcnemar_df <- expand.grid(p10 = c(0.10,0.15,0.20,0.30), p01 = c(0.02,0.05,0.10), n = c(50,100,200)) %>%
+                as_tibble() %>% filter(p10 > p01) %>%
+                mutate(cppwr_power = cppwr_grid_mcnemar(p10, p01, n))
+
+mcnemar_df$simulated_power <- pmap_dbl(mcnemar_df %>% dplyr::select(p10,p01,n), function(p10, p01, n) {
+  
+  discordant <- rbinom(n_sims, n, p10 + p01)
+  only_10    <- rbinom(n_sims, discordant, p10/(p10 + p01))
+  
+  # uncorrected McNemar statistic, no discordant pairs counts as not rejecting
+  z <- ifelse(discordant == 0, 0, (2*only_10 - discordant)/sqrt(discordant))
+  
+  mean(abs(z) > qnorm(0.975))
+})
+
+mcnemar_df <- mcnemar_df %>% mutate(difference = cppwr_power - simulated_power)
+
+mcnemar_df
+mcnemar_df %>% summarise(n = n(), mean_abs = mean(abs(difference)), max_abs = max(abs(difference)))
+```
+
+# Save
+
+```{r figure, fig.width=7, fig.height=5}
+speedup_plot_df <- speed_wide %>% dplyr::select(test,scenarios,speedup_vs_pwr_loop,speedup_vs_pwr_vector) %>%
+                     pivot_longer(-c(test,scenarios)) %>% filter(!is.na(value)) %>%
+                     mutate(name = ifelse(name == "speedup_vs_pwr_loop","pwr called in a loop","pwr called with vectors"),
+                            test = factor(test, levels = test_key$test))
+
+speedup_plot <- ggplot(speedup_plot_df, aes(x = scenarios, y = value, color = name, shape = name)) +
+  geom_hline(yintercept = 1, linetype = "dashed") +
+  geom_line(linewidth = 0.4) +
+  geom_point(size = 1.5) +
+  facet_wrap(~ test, nrow = 2, labeller = label_wrap_gen(16)) +
+  scale_x_log10("Number of scenarios", breaks = c(1,100,10000), labels = scales::comma) +
+  scale_y_log10("Speedup of cppwr over pwr (log scale)", breaks = c(0.1,0.3,1,3,10,30,100), 
+                labels = function(x) paste0(x,"x")) +
+  scale_color_manual(values = c("black","red")) +
+  theme_bw() +
+  theme(legend.title = element_blank(),
+        legend.position = "bottom",
+        text = element_text(family = "serif"))
+
+speedup_plot
+```
+
+```{r save}
+dir.create(here::here("paper","results"), recursive = TRUE, showWarnings = FALSE)
+
+ggsave(speedup_plot, filename = here::here("paper","speedup.png"), 
+       dpi = 300, device = "png", height = 5, width = 7)
+
+write.csv(agreement_df, here::here("paper","results",paste0(params$nb_id,"_agreement.csv")), row.names = FALSE)
+write.csv(speed_wide, here::here("paper","results",paste0(params$nb_id,"_speed.csv")), row.names = FALSE)
+write.csv(speed_df, here::here("paper","results",paste0(params$nb_id,"_speed-raw.csv")), row.names = FALSE)
+write.csv(speed_summary, here::here("paper","results",paste0(params$nb_id,"_speed-summary.csv")), row.names = FALSE)
+write.csv(hard_cases_df, here::here("paper","results",paste0(params$nb_id,"_speed-hard-cases.csv")), row.names = FALSE)
+write.csv(solve_df, here::here("paper","results",paste0(params$nb_id,"_sample-size.csv")), row.names = FALSE)
+write.csv(mcnemar_df, here::here("paper","results",paste0(params$nb_id,"_mcnemar.csv")), row.names = FALSE)
+```
+
+```{r session information}
+sessionInfo()
+```
