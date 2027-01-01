@@ -85,9 +85,9 @@ The comparison above can be rerun from one notebook in the repository, `paper/02
 
 # AI usage disclosure
 
-The author started this project before generative AI coding tools were available. Early C++ versions of the effect size for proportions and of McNemar's test, written by the author, date from 2019 and 2020.
+The author wrote the original code: early C++ versions of the effect size for proportions and of McNemar's test in 2019 and 2020, prototypes of further tests in 2025, and the first full version of the package, covering all ten `pwr` tests, in July 2026.
 
-Claude Opus 5.6 (Anthropic), used through Claude Code, assisted with the later work. It was used to fix errors in the C++ and R code, make the C++ faster, add the remaining `pwr` functions and McNemar's test to the package, write tests and documentation, check citations, write and run the comparison above, and draft this paper. AI-assisted code was checked with the automated tests, the comparison with `pwr`, published worked examples and simulation. **[TODO: say who or what wrote the 2025 prototypes and the July 2026 package code, naming any AI tool and version. Once it is true, state that the author reviewed, edited and validated all AI-assisted material and made the core design decisions.]**
+Claude Opus 5.6 (Anthropic), used through Claude Code, assisted with the work after that. It was used to fix errors in the C++ and R code, make the C++ faster, add the remaining `pwr` functions and McNemar's test to the package, write tests and documentation, check citations, write and run the comparison above, and draft this paper. AI-assisted code was checked with the automated tests, the comparison with `pwr`, published worked examples and simulation. **[TODO: once it is true, state that the author reviewed, edited and validated all AI-assisted material and made the core design decisions.]**
 
 # Acknowledgements
 
