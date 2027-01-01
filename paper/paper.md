@@ -55,7 +55,7 @@ We compared `cppwr` 0.1.0 with `pwr` 1.3-0 in R 4.5.1 on a Windows laptop (Intel
 
 **Agreement.** Across all tests and, where available, all three alternative hypotheses, the largest difference in power was $9.8 \times 10^{-10}$. Both packages solved all 8,000 sample size problems. Putting each unrounded answer back into `pwr`'s own power function missed the target by up to $3.7 \times 10^{-6}$ for `pwr` and $8.6 \times 10^{-10}$ for `cppwr`. The whole-number sample sizes were the same every time, so the extra precision rarely matters in practice.
 
-**Speed of power calculations.** We timed the `cppwr` grid functions against `pwr` called once per scenario in a loop, and against `pwr` given all scenarios in one vector call. Because timings vary between runs, we repeated everything in 10 separate R sessions, each with new random scenarios and a random test order. We calculated the speedup within each session and report the median and full range across sessions. Each timing used a new significance level close to 5%, so that `cppwr` could not reuse critical values from an earlier run. \autoref{tab:results} shows the results for 10,000 scenarios.
+**Speed of power calculations.** We timed the `cppwr` grid functions against `pwr` called once per scenario in a loop, and against `pwr` given all scenarios in one vector call. Because timings vary between runs, we repeated everything in 10 separate R sessions, each with new random scenarios and a random test order. We calculated the speedup within each session and report the median and full range across sessions. Each timing used a new significance level close to 5%, so that `cppwr` could not reuse critical values from an earlier run. \autoref{tab:results} and \autoref{fig:time} show the results for 10,000 scenarios.
 
 : Speedup of the cppwr grid functions over pwr for 10,000 power calculations: median (range) over 10 R sessions and the tests in each row. Values above 1x mean cppwr is faster. Times are medians. \label{tab:results}
 
@@ -67,6 +67,8 @@ We compared `cppwr` 0.1.0 with `pwr` 1.3-0 in R 4.5.1 on a Windows laptop (Intel
 | t, t2n            | 46x (41–54)    | 3.4x (3.3–3.8) | 266 | 20  | 5.8 |
 | anova             | 35x (33–38)    | 5.7x (5.3–5.9) | 212 | 34 | 6.1 |
 | f2                | 18x (17–19)    | 2.9x (2.8–3.0) | 210 | 34 | 12 |
+
+![Time for 10,000 power calculations in pwr and cppwr, with pwr called in a loop (A) or given all scenarios in one vector call (B). Bars are medians and lines show the full range over 10 R sessions. The cppwr times are the same in both panels, which use different scales.\label{fig:time}](performance.png){ width=100% }
 
 `cppwr` was typically 18 to 137 times faster than a loop. Much of that comes from avoiding repeated function calls, which `pwr` users can also do by passing vectors. Against a vector call, `cppwr` was typically 1.6 to 24 times faster. It was faster for every test in every session, at every size from 1 to 100,000 scenarios (\autoref{fig:speed}).
 
