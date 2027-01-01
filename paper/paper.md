@@ -83,7 +83,7 @@ The comparison above can be rerun from one notebook in the repository, `paper/02
 
 # AI usage disclosure
 
-Claude Opus 5.6 (Anthropic), used through Claude Code, assisted with this project. It was used to fix errors in the C++ and R code, add the remaining `pwr` functions and McNemar's test, write tests and documentation, check citations, write and run the comparison above, and draft this paper. AI-assisted code was checked with the automated tests, the comparison with `pwr`, published worked examples and simulation. **[TODO: name any other AI tools used, including for the original package code and the 018 benchmark notebook. Once it is true, state that you reviewed, edited and validated all AI-assisted material and made the core design decisions.]**
+Claude Opus 5.6 (Anthropic), used through Claude Code, assisted with this project. It was used to fix errors in the C++ and R code, make the C++ faster, add the remaining `pwr` functions and McNemar's test, write tests and documentation, check citations, write and run the comparison above, and draft this paper. AI-assisted code was checked with the automated tests, the comparison with `pwr`, published worked examples and simulation. **[TODO: name any other AI tools used, including for the original package code and the 018 benchmark notebook. Once it is true, state that you reviewed, edited and validated all AI-assisted material and made the core design decisions.]**
 
 # Acknowledgements
 
